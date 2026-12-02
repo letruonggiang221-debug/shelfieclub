@@ -35,9 +35,11 @@ function write(rel, html) {
   fs.writeFileSync(file, html);
 }
 
+const brandMark = `<span class="brand-mark"><svg viewBox="0 0 120 120" width="36" height="36" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#7a2e4a"/><g fill="#faf6f1"><rect x="33" y="34" width="10" height="9" rx="2.5"/><rect x="35.5" y="42" width="5" height="6"/><rect x="26" y="47" width="24" height="37" rx="6"/><rect x="55" y="57" width="22" height="7" rx="2.5"/><rect x="56" y="65" width="20" height="19" rx="4"/><rect x="83" y="56" width="18" height="28" rx="4"/><rect x="91.25" y="48" width="1.5" height="8"/></g><path fill="#c8a24a" d="M92 33c4.2 5.3 6.4 8.9 6.4 12.2A6.4 6.4 0 0 1 92 51.6a6.4 6.4 0 0 1-6.4-6.4C85.6 41.9 87.8 38.3 92 33z"/><rect x="18" y="84" width="90" height="5" rx="2.5" fill="#c8a24a"/></svg></span>`;
+
 function layout({ title, description, canonical, body, image, jsonld, bodyClass = "" }) {
   const fullTitle = title === site.name ? `${site.name} – ${site.tagline}` : `${title} | ${site.name}`;
-  const ogImage = site.url + (image ? IMG + image : IMG + "cosmetics-pink.jpg");
+  const ogImage = site.url + (image ? IMG + image : IMG + "og-cover.png");
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -53,7 +55,10 @@ function layout({ title, description, canonical, body, image, jsonld, bodyClass 
 <meta property="og:url" content="${site.url}${canonical}">
 <meta property="og:image" content="${ogImage}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#7a2e4a">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
@@ -65,7 +70,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="${site.name} – home">
-      <span class="brand-mark">S</span><span class="brand-name">Shelfie<em>Club</em></span>
+      ${brandMark}<span class="brand-name">Shelfie<em>Club</em></span>
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
     <label for="nav-toggle" class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></label>
@@ -95,7 +100,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <a class="brand" href="/"><span class="brand-mark">S</span><span class="brand-name">Shelfie<em>Club</em></span></a>
+      <a class="brand" href="/">${brandMark}<span class="brand-name">Shelfie<em>Club</em></span></a>
       <p class="muted">${esc(site.tagline)}. Every product is used for real before we write about it; scores are the personal opinion of the Shelfie Club team.</p>
     </div>
     <div>
@@ -501,7 +506,7 @@ p{margin:0 0 1em}.muted{color:var(--muted)}.small{font-size:.9rem}.lead{font-siz
 .site-header{position:sticky;top:0;z-index:50;background:rgba(250,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .header-inner{display:flex;align-items:center;gap:20px;height:68px}
 .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink)}
-.brand-mark{width:36px;height:36px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:1.2rem}
+.brand-mark{width:36px;height:36px;display:grid;place-items:center;flex:none}.brand-mark svg{display:block;width:36px;height:36px}
 .brand-name{font-family:var(--serif);font-size:1.35rem;font-weight:700;letter-spacing:-.02em}.brand-name em{color:var(--accent);font-style:normal}
 .nav{display:flex;gap:4px;margin-left:auto}.nav a{padding:8px 14px;border-radius:999px;color:var(--ink2);font-weight:500}.nav a:hover{background:var(--bg2);color:var(--ink)}
 .search-btn{display:inline-flex;align-items:center;gap:8px;background:var(--bg2);border:0;border-radius:999px;padding:9px 14px;font-family:inherit;font-weight:600;color:var(--ink2);cursor:pointer}.search-btn:hover{background:var(--line)}
@@ -634,7 +639,7 @@ p{margin:0 0 1em}.muted{color:var(--muted)}.small{font-size:.9rem}.lead{font-siz
 .site-footer{background:#1f1815;color:#d8cfc8;margin-top:40px;padding:48px 0 0}
 .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:28px}
 @media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
-.site-footer .brand{color:#fff}.site-footer h4{color:#fff;font-family:var(--font);font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+.site-footer .brand{color:#fff}.site-footer .brand-name em{color:var(--gold)}.site-footer h4{color:#fff;font-family:var(--font);font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
 .site-footer a{color:#d8cfc8;display:block;margin-bottom:8px}.site-footer a:hover{color:#fff}.site-footer .brand{display:inline-flex;margin-bottom:12px}
 .site-footer .muted{color:#9f948c}
 .footer-bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #352c27;margin-top:36px;padding:18px 0;font-size:.85rem;color:#9f948c}.footer-bottom a{display:inline;margin:0}
@@ -706,8 +711,6 @@ const js = `
 })();
 `;
 
-const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#7a2e4a"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="38" fill="#fff">S</text></svg>`;
-
 // ---------- Write files ----------
 write("index.html", homePage());
 categories.forEach((c) => write(`${c.slug}/index.html`, categoryPage(c)));
@@ -726,7 +729,6 @@ write(
 );
 write("assets/css/style.css", css);
 write("assets/js/main.js", js);
-write("assets/img/favicon.svg", favicon);
 write(
   "search.json",
   JSON.stringify(
