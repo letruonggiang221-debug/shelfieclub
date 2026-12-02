@@ -1,41 +1,41 @@
 # Shelfie Club – shelfieclub.store
 
-Trang review mỹ phẩm, nước hoa và sáp thơm. Site tĩnh, sinh bằng Node, chạy trên GitHub Pages.
+Review site for skincare, makeup, fragrance, wax melts and candles. A static site generated with Node and hosted on GitHub Pages.
 
-## Cấu trúc
+## Structure
 
-- `src/data.js` – toàn bộ nội dung: thông tin site, chuyên mục và các bài review (tiêu đề, điểm, ưu nhược điểm, ảnh, video YouTube...).
-- `src/build.js` – script sinh HTML, CSS, JS, sitemap vào thư mục `dist/`.
-- `assets/img/` – ảnh dùng trong bài (ảnh minh hoạ từ Unsplash, giấy phép Unsplash).
-- `.github/workflows/deploy.yml` – mỗi lần push lên `main`, GitHub tự build và đưa lên Pages.
+- `src/data.js` – all content: site info, categories and every review (title, scores, pros/cons, photos, YouTube videos...).
+- `src/build.js` – the script that generates HTML, CSS, JS and the sitemap into `dist/`.
+- `assets/img/` – photos used in the articles (illustrative images from Unsplash, Unsplash License).
+- `.github/workflows/deploy.yml` – every push to `main` builds the site and publishes it to GitHub Pages.
 
-## Thêm hoặc sửa bài review
+## Adding or editing a review
 
-1. Mở `src/data.js` trên GitHub (nút bút chì) hoặc trên máy.
-2. Thêm một object mới vào mảng `reviews` theo mẫu các bài có sẵn:
-   - `slug`: đường dẫn bài, chữ thường, nối bằng dấu gạch ngang.
-   - `category`: `my-pham`, `nuoc-hoa` hoặc `sap-thom`.
-   - `rating`: 0–5, được chấm nửa điểm (4.5).
-   - `hero`, `gallery`: tên file ảnh trong `assets/img/`.
-   - `videos`: ID video YouTube (phần sau `v=` trong link).
-3. Commit. Sau 1–2 phút site tự cập nhật.
+1. Open `src/data.js` on GitHub (pencil icon) or on your computer.
+2. Add a new object to the `reviews` array, following the existing ones:
+   - `slug`: the URL path, lowercase, words joined by hyphens.
+   - `category`: `beauty`, `fragrance` or `home-scents`.
+   - `rating`: 0–5, half points allowed (4.5).
+   - `hero`, `gallery`: file names inside `assets/img/`.
+   - `videos`: YouTube video IDs (the part after `v=` in the link).
+3. Commit. The site updates itself within a minute or two.
 
-## Thêm ảnh hoặc video của riêng bạn
+## Adding your own photos or videos
 
-- Ảnh: tải lên thư mục `assets/img/` (nén dưới 300 KB mỗi ảnh để trang tải nhanh), rồi ghi tên file vào bài.
-- Video tự quay: đăng lên YouTube (có thể để "không công khai"), lấy ID video và thêm vào mảng `videos`.
+- Photos: upload to `assets/img/` (keep each under 300 KB so pages load fast), then reference the file name in the review.
+- Your own videos: upload to YouTube (unlisted is fine), copy the video ID and add it to the `videos` array.
 
-## Chạy thử trên máy
+## Running locally
 
 ```
 node src/build.js
 ```
 
-Kết quả nằm trong `dist/`. Mở `dist/index.html` bằng một server tĩnh bất kỳ (ví dụ `npx serve dist`).
+The output is in `dist/`. Serve it with any static server, for example `node src/serve.js dist` and open http://localhost:4173.
 
-## Tên miền
+## Domain
 
-File `CNAME` được sinh tự động với giá trị `shelfieclub.store`. DNS trỏ về GitHub Pages:
+The `CNAME` file is generated automatically with `shelfieclub.store`. DNS points to GitHub Pages:
 
 - A `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - CNAME `www` → `letruonggiang221-debug.github.io`
