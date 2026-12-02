@@ -1,0 +1,54 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>PNG export</title></head><body>
+<pre id="log"></pre>
+<script>
+// [svg file, png name, target width in px]
+const JOBS = [
+  ["logo-primary.svg", "logo-primary.png", 2400],
+  ["logo-primary-dark.svg", "logo-primary-dark.png", 2400],
+  ["logo-primary-on-plum.svg", "logo-primary-on-plum.png", 2400],
+  ["logo-primary-mono-plum.svg", "logo-primary-mono-plum.png", 2400],
+  ["logo-primary-mono-white.svg", "logo-primary-mono-white.png", 2400],
+  ["logo-stacked.svg", "logo-stacked.png", 1600],
+  ["logo-stacked-dark.svg", "logo-stacked-dark.png", 1600],
+  ["logo-stacked-on-plum.svg", "logo-stacked-on-plum.png", 1600],
+  ["logo-wordmark.svg", "logo-wordmark.png", 2000],
+  ["logo-wordmark-dark.svg", "logo-wordmark-dark.png", 2000],
+  ["logo-icon.svg", "logo-icon-1024.png", 1024],
+  ["logo-icon.svg", "logo-icon-512.png", 512],
+  ["logo-icon-mono-plum.svg", "logo-icon-mono-plum-1024.png", 1024],
+  ["logo-icon-mono-white.svg", "logo-icon-mono-white-1024.png", 1024],
+  ["favicon.svg", "favicon-32.png", 32],
+  ["favicon.svg", "favicon-192.png", 192],
+  ["favicon.svg", "favicon-512.png", 512],
+  ["social-avatar.svg", "apple-touch-icon-180.png", 180],
+  ["social-avatar.svg", "social-avatar-1024.png", 1024],
+  ["social-cover.svg", "social-cover-1200x630.png", 1200],
+  ["social-cover.svg", "social-cover-2400x1260.png", 2400],
+];
+const log = m => document.getElementById("log").textContent += m + "\n";
+async function render(svgFile, width) {
+  const svgText = await (await fetch("svg/" + svgFile)).text();
+  const blob = new Blob([svgText], { type: "image/svg+xml" });
+  const url = URL.createObjectURL(blob);
+  const img = new Image();
+  await new Promise((ok, err) => { img.onload = ok; img.onerror = err; img.src = url; });
+  const scale = width / img.naturalWidth;
+  const c = document.createElement("canvas");
+  c.width = Math.round(img.naturalWidth * scale); c.height = Math.round(img.naturalHeight * scale);
+  c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+  URL.revokeObjectURL(url);
+  return new Promise(ok => c.toBlob(b => ok({ blob: b, w: c.width, h: c.height }), "image/png"));
+}
+window.exportAll = async function () {
+  const out = [];
+  for (const [svg, png, w] of JOBS) {
+    try {
+      const r = await render(svg, w);
+      const res = await fetch("png/" + png, { method: "PUT", body: r.blob });
+      out.push(`${png} ${r.w}x${r.h} ${Math.round(r.blob.size / 1024)}KB ${res.status}`);
+    } catch (e) { out.push(`${png} FAILED ${e}`); }
+    log(out[out.length - 1]);
+  }
+  return out;
+};
+</script></body></html>
