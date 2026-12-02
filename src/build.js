@@ -1,5 +1,5 @@
-// Sinh toàn bộ site tĩnh từ src/data.js vào thư mục dist/ (ảnh lấy từ assets/img).
-// Chạy: node src/build.js
+// Generates the whole static site from src/data.js into dist/ (images are copied from assets/img).
+// Run: node src/build.js
 const fs = require("fs");
 const path = require("path");
 const { site, categories, reviews } = require("./data");
@@ -17,15 +17,16 @@ const esc = (s) =>
 const catOf = (slug) => categories.find((c) => c.slug === slug);
 const reviewUrl = (r) => `/review/${r.slug}/`;
 const catUrl = (c) => `/${c.slug}/`;
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const fmtDate = (iso) => {
   const [y, m, d] = iso.split("-");
-  return `${d}/${m}/${y}`;
+  return `${MONTHS[Number(m) - 1]} ${Number(d)}, ${y}`;
 };
 const byDate = (a, b) => (a.date < b.date ? 1 : -1);
 
 function stars(rating, size = "") {
   const pct = Math.round((rating / 5) * 100);
-  return `<span class="stars ${size}" aria-label="${rating} trên 5 sao" title="${rating}/5"><span class="stars-bg">★★★★★</span><span class="stars-fg" style="width:${pct}%">★★★★★</span></span>`;
+  return `<span class="stars ${size}" aria-label="${rating} out of 5 stars" title="${rating}/5"><span class="stars-bg">★★★★★</span><span class="stars-fg" style="width:${pct}%">★★★★★</span></span>`;
 }
 
 function write(rel, html) {
@@ -38,7 +39,7 @@ function layout({ title, description, canonical, body, image, jsonld, bodyClass 
   const fullTitle = title === site.name ? `${site.name} – ${site.tagline}` : `${title} | ${site.name}`;
   const ogImage = site.url + (image ? IMG + image : IMG + "cosmetics-pink.jpg");
   return `<!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -60,30 +61,30 @@ function layout({ title, description, canonical, body, image, jsonld, bodyClass 
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 </head>
 <body class="${bodyClass}">
-<a class="skip" href="#main">Bỏ qua điều hướng</a>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="${site.name} – trang chủ">
+    <a class="brand" href="/" aria-label="${site.name} – home">
       <span class="brand-mark">S</span><span class="brand-name">Shelfie<em>Club</em></span>
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
-    <label for="nav-toggle" class="nav-burger" aria-label="Mở menu"><span></span><span></span><span></span></label>
-    <nav class="nav" aria-label="Chính">
+    <label for="nav-toggle" class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></label>
+    <nav class="nav" aria-label="Main">
       ${categories.map((c) => `<a href="${catUrl(c)}">${c.name}</a>`).join("")}
-      <a href="/gioi-thieu/">Giới thiệu</a>
-      <a href="/lien-he/">Liên hệ</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
     </nav>
-    <button class="search-btn" type="button" data-search-open aria-label="Tìm kiếm">
+    <button class="search-btn" type="button" data-search-open aria-label="Search">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <span>Tìm</span>
+      <span>Search</span>
     </button>
   </div>
 </header>
 <div class="search-overlay" data-search hidden>
   <div class="search-box">
     <div class="search-row">
-      <input type="search" data-search-input placeholder="Tìm sản phẩm, thương hiệu, mùi hương..." autocomplete="off" aria-label="Tìm kiếm">
-      <button type="button" data-search-close aria-label="Đóng">✕</button>
+      <input type="search" data-search-input placeholder="Search products, brands, scents..." autocomplete="off" aria-label="Search">
+      <button type="button" data-search-close aria-label="Close">✕</button>
     </div>
     <div class="search-results" data-search-results></div>
   </div>
@@ -95,27 +96,27 @@ ${body}
   <div class="wrap footer-grid">
     <div>
       <a class="brand" href="/"><span class="brand-mark">S</span><span class="brand-name">Shelfie<em>Club</em></span></a>
-      <p class="muted">${esc(site.tagline)}. Mọi sản phẩm đều được dùng thật trước khi viết; điểm số là ý kiến cá nhân của đội ngũ Shelfie Club.</p>
+      <p class="muted">${esc(site.tagline)}. Every product is used for real before we write about it; scores are the personal opinion of the Shelfie Club team.</p>
     </div>
     <div>
-      <h4>Chuyên mục</h4>
+      <h4>Categories</h4>
       ${categories.map((c) => `<a href="${catUrl(c)}">${c.name}</a>`).join("")}
     </div>
     <div>
       <h4>Shelfie Club</h4>
-      <a href="/gioi-thieu/">Giới thiệu</a>
-      <a href="/chinh-sach/">Cách chấm điểm &amp; minh bạch</a>
-      <a href="/lien-he/">Liên hệ &amp; gửi sản phẩm</a>
+      <a href="/about/">About</a>
+      <a href="/how-we-review/">How we review &amp; disclosures</a>
+      <a href="/contact/">Contact &amp; product submissions</a>
     </div>
     <div>
-      <h4>Theo dõi</h4>
+      <h4>Get in touch</h4>
       <a href="mailto:${site.email}">${site.email}</a>
-      <p class="muted small">Ảnh minh hoạ từ Unsplash (giấy phép Unsplash). Video review nhúng từ YouTube thuộc về các tác giả tương ứng.</p>
+      <p class="muted small">Illustrative photos from Unsplash (Unsplash License). Embedded review videos are from YouTube and belong to their creators.</p>
     </div>
   </div>
   <div class="wrap footer-bottom">
     <span>© ${new Date().getFullYear()} ${site.name} · ${site.domain}</span>
-    <a href="/chinh-sach/">Tuyên bố tiếp thị liên kết</a>
+    <a href="/how-we-review/">Affiliate disclosure</a>
   </div>
 </footer>
 <script src="/assets/js/main.js" defer></script>
@@ -141,14 +142,14 @@ function card(r, { big = false } = {}) {
 
 function videoEmbed(id, title) {
   return `<div class="video" data-video="${id}">
-  <button type="button" class="video-poster" aria-label="Phát video: ${esc(title)}">
+  <button type="button" class="video-poster" aria-label="Play video: ${esc(title)}">
     <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
     <span class="play"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.5C4 2.3 2.3 4.8 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.5c2.9-.8 4.6-3.3 5.4-6.2C67.9 35 68 24 68 24s-.1-11-1.5-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg></span>
   </button>
 </div>`;
 }
 
-// ---------- Trang chủ ----------
+// ---------- Home ----------
 function homePage() {
   const sorted = [...reviews].sort(byDate);
   const featured = sorted[0];
@@ -158,28 +159,28 @@ function homePage() {
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="eyebrow">Review thật · Dùng thật · Chấm điểm rõ ràng</p>
-      <h1>Mỹ phẩm, nước hoa &amp; sáp thơm<br><em>đáng mua hay không?</em></h1>
-      <p class="lead">Shelfie Club dùng từng sản phẩm ít nhất 2 tuần, chụp ảnh thật, quay video và chấm điểm theo 5 tiêu chí trước khi nói với bạn có nên mua hay không.</p>
+      <p class="eyebrow">Real reviews · Real use · Clear scores</p>
+      <h1>Beauty, fragrance &amp; home scents:<br><em>worth buying or not?</em></h1>
+      <p class="lead">Shelfie Club uses every product for at least two weeks, takes real photos, records video and scores it on five criteria before telling you whether to buy it.</p>
       <div class="hero-cta">
         ${categories.map((c) => `<a class="btn btn-ghost" href="${catUrl(c)}">${c.icon} ${c.name}</a>`).join("")}
       </div>
       <div class="hero-stats">
-        <div><strong>${reviews.length}</strong><span>bài review chi tiết</span></div>
-        <div><strong>${reviews.reduce((n, r) => n + r.videos.length, 0)}</strong><span>video review</span></div>
-        <div><strong>5</strong><span>tiêu chí chấm điểm</span></div>
+        <div><strong>${reviews.length}</strong><span>in-depth reviews</span></div>
+        <div><strong>${reviews.reduce((n, r) => n + r.videos.length, 0)}</strong><span>video reviews</span></div>
+        <div><strong>5</strong><span>scoring criteria</span></div>
       </div>
     </div>
     <div class="hero-art">
-      <img class="art a1" src="${IMG}perfume-spray.jpg" alt="Nước hoa" width="600" height="800">
-      <img class="art a2" src="${IMG}the-ordinary.jpg" alt="Mỹ phẩm" width="600" height="600" loading="lazy">
-      <img class="art a3" src="${IMG}candle-jar-match.jpg" alt="Nến thơm" width="600" height="600" loading="lazy">
+      <img class="art a1" src="${IMG}perfume-spray.jpg" alt="Fragrance" width="600" height="800">
+      <img class="art a2" src="${IMG}the-ordinary.jpg" alt="Skincare" width="600" height="600" loading="lazy">
+      <img class="art a3" src="${IMG}candle-jar-match.jpg" alt="Scented candle" width="600" height="600" loading="lazy">
     </div>
   </div>
 </section>
 
 <section class="wrap section">
-  <div class="section-head"><h2>Review mới nhất</h2><p class="muted">Bài viết gần đây, mỗi bài kèm ảnh thật và video.</p></div>
+  <div class="section-head"><h2>Latest reviews</h2><p class="muted">Recent posts, each with real photos and video.</p></div>
   <div class="feature-grid">
     ${card(featured, { big: true })}
     <div class="cards cards-2">${latest.slice(0, 4).map((r) => card(r)).join("")}</div>
@@ -187,14 +188,14 @@ function homePage() {
 </section>
 
 <section class="wrap section">
-  <div class="section-head"><h2>Chuyên mục</h2></div>
+  <div class="section-head"><h2>Categories</h2></div>
   <div class="cat-grid">
     ${categories
       .map(
         (c) => `<a class="cat-tile" href="${catUrl(c)}" style="--bg:url(${IMG}${c.cover})">
       <span class="cat-icon">${c.icon}</span>
       <span class="cat-name">${c.name}</span>
-      <span class="cat-short">${esc(c.short)} · ${reviews.filter((r) => r.category === c.slug).length} bài</span>
+      <span class="cat-short">${esc(c.short)} · ${reviews.filter((r) => r.category === c.slug).length} reviews</span>
     </a>`
       )
       .join("")}
@@ -203,7 +204,7 @@ function homePage() {
 
 <section class="band">
   <div class="wrap">
-    <div class="section-head"><h2>Điểm cao nhất tháng này</h2><p class="muted">Những sản phẩm chúng tôi sẵn sàng mua lại bằng tiền túi.</p></div>
+    <div class="section-head"><h2>Top rated this month</h2><p class="muted">The products we would happily buy again with our own money.</p></div>
     <div class="cards cards-3">${top.map((r) => card(r)).join("")}</div>
   </div>
 </section>
@@ -211,31 +212,31 @@ function homePage() {
 <section class="wrap section how">
   <div class="how-grid">
     <div>
-      <h2>Cách chúng tôi review</h2>
-      <p>Không có review nào viết sau 1 ngày dùng. Mỗi sản phẩm được dùng tối thiểu 2 tuần (nước hoa: tối thiểu 10 lần xịt ở điều kiện khác nhau; nến &amp; sáp: đốt hết hoặc tối thiểu 20 giờ).</p>
-      <a class="btn" href="/chinh-sach/">Đọc tiêu chí chấm điểm</a>
+      <h2>How we review</h2>
+      <p>No review is written after a single day of use. Every product gets at least two weeks (fragrance: at least ten wears in different conditions; candles and melts: burned through, or at least twenty hours).</p>
+      <a class="btn" href="/how-we-review/">Read our scoring criteria</a>
     </div>
     <ol class="steps">
-      <li><strong>Mua hoặc nhận sản phẩm</strong><span>Sản phẩm được tặng sẽ ghi rõ trong bài.</span></li>
-      <li><strong>Dùng thật, ghi chép hằng ngày</strong><span>Ảnh chụp cùng điều kiện ánh sáng để so sánh.</span></li>
-      <li><strong>Chấm 5 tiêu chí</strong><span>Mỗi tiêu chí 0–5 điểm, điểm tổng là ý kiến cuối cùng.</span></li>
-      <li><strong>Trả lời: có nên mua?</strong><span>Và gợi ý lựa chọn thay thế nếu không.</span></li>
+      <li><strong>Buy or receive the product</strong><span>Gifted products are clearly labelled in the review.</span></li>
+      <li><strong>Use it for real, take notes daily</strong><span>Photos are shot in the same light so they can be compared.</span></li>
+      <li><strong>Score five criteria</strong><span>Each criterion is scored 0–5; the overall score is our final opinion.</span></li>
+      <li><strong>Answer: should you buy it?</strong><span>And suggest an alternative if the answer is no.</span></li>
     </ol>
   </div>
 </section>
 
 <section class="wrap section">
-  <div class="section-head"><h2>Tất cả bài review</h2></div>
+  <div class="section-head"><h2>All reviews</h2></div>
   <div class="cards cards-3">${sorted.slice(7).map((r) => card(r)).join("")}${latest.slice(4).map((r) => card(r)).join("")}</div>
 </section>
 
 <section class="newsletter">
   <div class="wrap newsletter-inner">
     <div>
-      <h2>Có sản phẩm muốn chúng tôi review?</h2>
-      <p class="muted">Gửi tên sản phẩm, chúng tôi sẽ ưu tiên những món được hỏi nhiều nhất.</p>
+      <h2>Is there a product you want us to review?</h2>
+      <p class="muted">Send us the name. The most requested products get reviewed first.</p>
     </div>
-    <a class="btn btn-light" href="/lien-he/">Gửi đề xuất</a>
+    <a class="btn btn-light" href="/contact/">Send a suggestion</a>
   </div>
 </section>`;
   const jsonld = {
@@ -248,21 +249,21 @@ function homePage() {
   return layout({ title: site.name, description: site.description, canonical: "/", body, jsonld, bodyClass: "home" });
 }
 
-// ---------- Trang chuyên mục ----------
+// ---------- Category ----------
 function categoryPage(c) {
   const list = reviews.filter((r) => r.category === c.slug).sort(byDate);
   const brands = [...new Set(list.map((r) => r.brand))];
   const body = `
 <section class="cat-hero" style="--bg:url(${IMG}${c.cover})">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Trang chủ</a> › <span>${c.name}</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>${c.name}</span></nav>
     <h1>${c.icon} ${c.name}</h1>
     <p class="lead">${esc(c.description)}</p>
   </div>
 </section>
 <section class="wrap section">
   <div class="filter-row" data-filter>
-    <button class="chip is-active" type="button" data-brand="">Tất cả (${list.length})</button>
+    <button class="chip is-active" type="button" data-brand="">All (${list.length})</button>
     ${brands.map((b) => `<button class="chip" type="button" data-brand="${esc(b)}">${esc(b)}</button>`).join("")}
   </div>
   <div class="cards cards-3" data-filter-list>
@@ -270,15 +271,15 @@ function categoryPage(c) {
   </div>
 </section>`;
   return layout({
-    title: `Review ${c.name.toLowerCase()}`,
-    description: `${c.description} Tất cả bài review ${c.name.toLowerCase()} trên Shelfie Club.`,
+    title: `${c.name} reviews`,
+    description: `${c.description} All ${c.name.toLowerCase()} reviews on Shelfie Club.`,
     canonical: catUrl(c),
     body,
     image: c.cover,
   });
 }
 
-// ---------- Trang review ----------
+// ---------- Review ----------
 function reviewPage(r) {
   const c = catOf(r.category);
   const related = reviews.filter((x) => x.category === r.category && x.slug !== r.slug).slice(0, 3);
@@ -290,42 +291,42 @@ function reviewPage(r) {
   const body = `
 <article class="review">
   <header class="review-head wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Trang chủ</a> › <a href="${catUrl(c)}">${c.name}</a> › <span>${esc(r.brand)}</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="${catUrl(c)}">${c.name}</a> › <span>${esc(r.brand)}</span></nav>
     <h1>${esc(r.title)}</h1>
     <p class="lead">${esc(r.excerpt)}</p>
     <div class="review-meta">
       <span class="rating-big">${stars(r.rating, "lg")}<strong>${r.rating.toFixed(1)}</strong>/5</span>
-      <span>Bởi <strong>${site.author}</strong></span>
-      <time datetime="${r.date}">Cập nhật ${fmtDate(r.date)}</time>
+      <span>By <strong>${site.author}</strong></span>
+      <time datetime="${r.date}">Updated ${fmtDate(r.date)}</time>
       <a class="chip chip-cat" href="${catUrl(c)}">${c.icon} ${c.name}</a>
     </div>
   </header>
 
   <figure class="review-hero wrap">
     <img src="${IMG}${r.hero}" alt="${esc(r.name)}" width="1200" height="800">
-    <figcaption>${esc(r.name)} · ảnh minh hoạ</figcaption>
+    <figcaption>${esc(r.name)} · illustrative photo</figcaption>
   </figure>
 
   <div class="wrap review-grid">
     <div class="review-main">
       <aside class="summary">
-        <h2>Tóm tắt nhanh</h2>
+        <h2>Quick summary</h2>
         <div class="summary-grid">
-          <div><span class="label">Điểm tổng</span><span class="value">${r.rating.toFixed(1)}/5</span></div>
-          <div><span class="label">Giá tham khảo</span><span class="value">${esc(r.price)}</span></div>
-          <div><span class="label">Hợp với</span><span class="value">${esc(r.bestFor)}</span></div>
+          <div><span class="label">Overall score</span><span class="value">${r.rating.toFixed(1)}/5</span></div>
+          <div><span class="label">Typical price</span><span class="value">${esc(r.price)}</span></div>
+          <div><span class="label">Best for</span><span class="value">${esc(r.bestFor)}</span></div>
         </div>
         <p class="verdict-short">${esc(r.verdict)}</p>
       </aside>
 
       <section class="scores">
-        <h2>Điểm chi tiết</h2>
+        <h2>Score breakdown</h2>
         ${scoreRows}
       </section>
 
       <section class="proscons">
-        <div class="pros"><h3>Ưu điểm</h3><ul>${r.pros.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
-        <div class="cons"><h3>Nhược điểm</h3><ul>${r.cons.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
+        <div class="pros"><h3>Pros</h3><ul>${r.pros.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
+        <div class="cons"><h3>Cons</h3><ul>${r.cons.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
       </section>
 
       ${r.sections
@@ -333,28 +334,28 @@ function reviewPage(r) {
         .join("")}
 
       <section class="gallery">
-        <h2>Hình ảnh</h2>
+        <h2>Photos</h2>
         <div class="gallery-grid">
-          ${r.gallery.map((g, i) => `<a href="${IMG}${g}" target="_blank" rel="noopener"><img src="${IMG}${g}" alt="${esc(r.name)} – ảnh ${i + 1}" loading="lazy" width="600" height="450"></a>`).join("")}
+          ${r.gallery.map((g, i) => `<a href="${IMG}${g}" target="_blank" rel="noopener"><img src="${IMG}${g}" alt="${esc(r.name)} – photo ${i + 1}" loading="lazy" width="600" height="450"></a>`).join("")}
         </div>
-        <p class="muted small">Ảnh minh hoạ sản phẩm; bao bì thực tế có thể khác theo lô hàng.</p>
+        <p class="muted small">Illustrative product photos; actual packaging may differ between batches.</p>
       </section>
 
       <section class="videos">
-        <h2>Video review</h2>
+        <h2>Video reviews</h2>
         <div class="video-grid">
           ${r.videos.map((v, i) => videoEmbed(v, `${r.name} – video ${i + 1}`)).join("")}
         </div>
-        <p class="muted small">Video nhúng từ YouTube để bạn tham khảo thêm góc nhìn; nội dung thuộc về tác giả video.</p>
+        <p class="muted small">Videos are embedded from YouTube for an extra perspective; the content belongs to their creators.</p>
       </section>
 
       <section class="specs">
-        <h2>Thông số</h2>
+        <h2>Details</h2>
         <table>${Object.entries(r.specs).map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</table>
       </section>
 
       <section class="verdict">
-        <h2>Kết luận: có nên mua?</h2>
+        <h2>Verdict: should you buy it?</h2>
         <div class="verdict-box">
           <div class="verdict-score">${r.rating.toFixed(1)}<small>/5</small>${stars(r.rating)}</div>
           <p>${esc(r.verdict)}</p>
@@ -362,29 +363,29 @@ function reviewPage(r) {
       </section>
 
       <div class="share">
-        <span>Chia sẻ:</span>
+        <span>Share:</span>
         <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(site.url + reviewUrl(r))}" target="_blank" rel="noopener">Facebook</a>
         <a href="https://twitter.com/intent/tweet?url=${encodeURIComponent(site.url + reviewUrl(r))}&text=${encodeURIComponent(r.title)}" target="_blank" rel="noopener">X</a>
-        <button type="button" data-copy="${site.url}${reviewUrl(r)}">Sao chép link</button>
+        <button type="button" data-copy="${site.url}${reviewUrl(r)}">Copy link</button>
       </div>
     </div>
 
     <aside class="review-side">
       <div class="side-box">
-        <h3>Trong chuyên mục ${c.name}</h3>
+        <h3>More in ${c.name}</h3>
         ${related.map((x) => `<a class="side-item" href="${reviewUrl(x)}"><img src="${IMG}${x.hero}" alt="" loading="lazy" width="120" height="90"><span><strong>${esc(x.name)}</strong><em>${x.rating.toFixed(1)}/5</em></span></a>`).join("")}
-        <a class="btn btn-ghost btn-block" href="${catUrl(c)}">Xem tất cả ${c.name.toLowerCase()}</a>
+        <a class="btn btn-ghost btn-block" href="${catUrl(c)}">All ${c.name.toLowerCase()} reviews</a>
       </div>
       <div class="side-box side-note">
-        <h3>Minh bạch</h3>
-        <p class="small">Shelfie Club tự mua sản phẩm trừ khi ghi rõ là hàng tặng. Một số link có thể là link tiếp thị liên kết, không ảnh hưởng đến điểm số. <a href="/chinh-sach/">Đọc thêm</a>.</p>
+        <h3>Transparency</h3>
+        <p class="small">Shelfie Club buys its own products unless a review says otherwise. Some links may be affiliate links; they never affect the score. <a href="/how-we-review/">Read more</a>.</p>
       </div>
     </aside>
   </div>
 </article>
 
 <section class="wrap section">
-  <div class="section-head"><h2>Đọc tiếp</h2></div>
+  <div class="section-head"><h2>Keep reading</h2></div>
   <div class="cards cards-3">${[...reviews].filter((x) => x.slug !== r.slug).sort(byDate).slice(0, 3).map((x) => card(x)).join("")}</div>
 </section>`;
 
@@ -402,10 +403,10 @@ function reviewPage(r) {
   return layout({ title: r.title, description: r.excerpt, canonical: reviewUrl(r), body, image: r.hero, jsonld });
 }
 
-// ---------- Trang tĩnh ----------
+// ---------- Static pages ----------
 function simplePage({ slug, title, description, html, image }) {
   const body = `<section class="wrap section page">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Trang chủ</a> › <span>${esc(title)}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>${esc(title)}</span></nav>
   <h1>${esc(title)}</h1>
   <div class="prose page-prose">${html}</div>
 </section>`;
@@ -413,66 +414,66 @@ function simplePage({ slug, title, description, html, image }) {
 }
 
 const aboutHtml = `
-<p class="lead">Shelfie Club là trang review độc lập về mỹ phẩm, nước hoa và sáp thơm tại Việt Nam. Chúng tôi viết cho người mua hàng: ngắn gọn ở phần kết luận, chi tiết ở phần trải nghiệm, và luôn trả lời câu hỏi "có nên mua không".</p>
-<h2>Vì sao có Shelfie Club?</h2>
-<p>Phần lớn review trên mạng là bài quảng cáo hoặc đánh giá sau một ngày dùng. Chúng tôi muốn làm khác: dùng đủ lâu, chụp ảnh cùng điều kiện, quay video, so sánh với sản phẩm cùng phân khúc và nói rõ ai nên mua, ai nên bỏ qua.</p>
-<h2>Chúng tôi review gì?</h2>
+<p class="lead">Shelfie Club is an independent review site for skincare, makeup, fragrance, wax melts and candles. We write for shoppers: short in the verdict, detailed in the experience, and always answering the question “should I buy this?”</p>
+<h2>Why Shelfie Club exists</h2>
+<p>Most reviews online are either advertising or impressions after a single day. We wanted to do it differently: use products long enough, shoot photos under the same conditions, record video, compare against alternatives at the same price, and say plainly who should buy and who should skip.</p>
+<h2>What we review</h2>
 <ul>
-<li><strong>Mỹ phẩm:</strong> skincare, chống nắng, trang điểm; ưu tiên sản phẩm bán tại Việt Nam.</li>
-<li><strong>Nước hoa:</strong> nam, nữ, unisex; đánh giá theo tầng hương, lưu hương, độ tỏa, dịp dùng.</li>
-<li><strong>Sáp thơm &amp; nến:</strong> wax melts, nến thơm, sáp handmade; đánh giá theo độ tỏa, thời gian dùng và giá mỗi giờ thơm.</li>
+<li><strong>Skincare &amp; makeup:</strong> serums, moisturizers, sunscreens and color cosmetics, with a focus on products that are easy to buy.</li>
+<li><strong>Fragrance:</strong> men’s, women’s and unisex, judged on notes, longevity, projection and the right occasions.</li>
+<li><strong>Wax melts &amp; candles:</strong> wax melts, scented candles and handmade wax, judged on throw, hours of fragrance and cost per hour.</li>
 </ul>
-<h2>Đội ngũ</h2>
-<p>Shelfie Club được vận hành bởi một nhóm nhỏ yêu thích mỹ phẩm và mùi hương. Mọi bài viết đều do người dùng thật viết, không dùng nội dung tự động.</p>
-<p>Liên hệ hợp tác, gửi sản phẩm hoặc góp ý: <a href="mailto:${site.email}">${site.email}</a>.</p>`;
+<h2>The team</h2>
+<p>Shelfie Club is run by a small group of people who love beauty products and scents. Every article is written by a real person who used the product; nothing is auto-generated.</p>
+<p>Partnerships, product submissions or corrections: <a href="mailto:${site.email}">${site.email}</a>.</p>`;
 
 const policyHtml = `
-<p class="lead">Trang này giải thích cách Shelfie Club chấm điểm, cách chúng tôi kiếm tiền và những gì chúng tôi cam kết với bạn đọc.</p>
-<h2>Thang điểm</h2>
-<p>Mỗi sản phẩm được chấm 5 tiêu chí, mỗi tiêu chí từ 0 đến 5 điểm (nửa điểm được chấp nhận). Điểm tổng là đánh giá chung của người review, không phải trung bình cộng máy móc, vì một tiêu chí quan trọng hơn các tiêu chí khác tùy loại sản phẩm.</p>
+<p class="lead">This page explains how Shelfie Club scores products, how we make money and what we promise our readers.</p>
+<h2>The scoring scale</h2>
+<p>Each product is scored on five criteria from 0 to 5 (half points allowed). The overall score is the reviewer’s judgement, not a mechanical average, because some criteria matter more than others depending on the product type.</p>
 <table>
-<tr><th>Mỹ phẩm</th><td>Hiệu quả · Kết cấu · Thành phần · Giá / giá trị · Bao bì</td></tr>
-<tr><th>Nước hoa</th><td>Mùi hương · Lưu hương · Độ tỏa · Giá / giá trị · Thiết kế</td></tr>
-<tr><th>Sáp thơm &amp; nến</th><td>Mùi hương · Độ tỏa · Thời gian dùng · Giá / giá trị · Bao bì</td></tr>
+<tr><th>Skincare &amp; makeup</th><td>Results · Texture · Ingredients · Value · Packaging</td></tr>
+<tr><th>Fragrance</th><td>Scent · Longevity · Projection · Value · Bottle</td></tr>
+<tr><th>Wax melts &amp; candles</th><td>Scent · Scent throw · Burn time · Value · Packaging</td></tr>
 </table>
-<p><strong>5.0</strong> xuất sắc, sẵn sàng mua lại · <strong>4.0–4.5</strong> rất tốt, có vài điểm trừ nhỏ · <strong>3.0–3.5</strong> ổn, chỉ hợp một nhóm người dùng · <strong>dưới 3.0</strong> không khuyên mua.</p>
-<h2>Thời gian thử tối thiểu</h2>
+<p><strong>5.0</strong> outstanding, we would buy it again · <strong>4.0–4.5</strong> very good with minor flaws · <strong>3.0–3.5</strong> fine, but only for a specific type of user · <strong>below 3.0</strong> not recommended.</p>
+<h2>Minimum testing time</h2>
 <ul>
-<li>Skincare: 4 tuần; chống nắng và trang điểm: 2 tuần.</li>
-<li>Nước hoa: tối thiểu 10 lần dùng ở điều kiện khác nhau (ngày nóng, phòng lạnh, buổi tối).</li>
-<li>Nến &amp; sáp thơm: đốt hết hoặc tối thiểu 20 giờ, thử ở ít nhất 2 kích thước phòng.</li>
+<li>Skincare: 4 weeks; sunscreen and makeup: 2 weeks.</li>
+<li>Fragrance: at least 10 wears in different conditions (hot days, air conditioning, evenings).</li>
+<li>Candles and wax melts: burned through, or at least 20 hours, in at least two room sizes.</li>
 </ul>
-<h2>Tiếp thị liên kết (affiliate)</h2>
-<p>Một số link trong bài có thể là link tiếp thị liên kết. Nếu bạn mua qua link đó, Shelfie Club nhận một khoản hoa hồng nhỏ, bạn không trả thêm tiền. Hoa hồng không ảnh hưởng đến điểm số hay kết luận; chúng tôi vẫn chấm thấp và nói không nên mua khi sản phẩm không xứng đáng.</p>
-<h2>Sản phẩm được tặng</h2>
-<p>Khi nhãn hàng gửi sản phẩm, bài review sẽ ghi rõ "sản phẩm do hãng gửi". Chúng tôi không nhận tiền để viết bài review tích cực và không cho nhãn hàng duyệt bài trước khi đăng.</p>
-<h2>Ảnh và video</h2>
-<p>Ảnh trong bài gồm ảnh chúng tôi chụp và ảnh minh hoạ từ Unsplash theo giấy phép Unsplash. Video review được nhúng từ YouTube để bạn tham khảo thêm góc nhìn; bản quyền thuộc về tác giả video. Nếu bạn là tác giả và không muốn video xuất hiện trên Shelfie Club, hãy email cho chúng tôi.</p>
-<h2>Miễn trừ trách nhiệm</h2>
-<p>Review là trải nghiệm cá nhân trên một loại da, một gu mùi cụ thể. Mỹ phẩm có thể gây kích ứng với người khác; hãy thử trên vùng da nhỏ trước khi dùng. Giá tham khảo tại thời điểm viết bài và có thể thay đổi.</p>`;
+<h2>Affiliate links</h2>
+<p>Some links in our articles may be affiliate links. If you buy through them, Shelfie Club earns a small commission at no extra cost to you. Commissions never influence scores or verdicts; we still give low scores and say “do not buy” when a product does not deserve your money.</p>
+<h2>Gifted products</h2>
+<p>When a brand sends us a product, the review states “product provided by the brand”. We do not accept payment for positive reviews and brands never approve articles before publication.</p>
+<h2>Photos and videos</h2>
+<p>Photos include our own shots and illustrative images from Unsplash under the Unsplash License. Review videos are embedded from YouTube to offer additional perspectives; copyright belongs to their creators. If you are a creator and do not want your video featured on Shelfie Club, email us.</p>
+<h2>Disclaimer</h2>
+<p>Reviews reflect personal experience on one skin type and one set of scent preferences. Cosmetics can irritate other people; patch test before use. Prices are correct at the time of writing and may change.</p>`;
 
 const contactHtml = `
-<p class="lead">Bạn muốn chúng tôi review một sản phẩm, muốn hợp tác, hoặc thấy bài viết có điểm chưa đúng? Viết cho chúng tôi.</p>
+<p class="lead">Want us to review a product, interested in working together, or spotted a mistake in an article? Write to us.</p>
 <div class="contact-grid">
   <div class="side-box">
     <h3>Email</h3>
     <p><a href="mailto:${site.email}">${site.email}</a></p>
-    <p class="small muted">Trả lời trong 2–3 ngày làm việc.</p>
+    <p class="small muted">We reply within 2–3 business days.</p>
   </div>
   <div class="side-box">
-    <h3>Gửi sản phẩm để review</h3>
-    <p class="small">Chúng tôi nhận sản phẩm từ nhãn hàng với điều kiện: bài viết ghi rõ nguồn, hãng không duyệt bài trước, điểm số là của chúng tôi. Email trước khi gửi hàng.</p>
+    <h3>Send a product for review</h3>
+    <p class="small">We accept products from brands on these terms: the review states the source, the brand does not approve the article in advance, and the score is ours alone. Please email before shipping.</p>
   </div>
   <div class="side-box">
-    <h3>Đề xuất sản phẩm</h3>
-    <p class="small">Gửi tên sản phẩm bạn đang phân vân. Những món được hỏi nhiều nhất sẽ được review trước.</p>
+    <h3>Suggest a product</h3>
+    <p class="small">Tell us what you are unsure about. The most requested products get reviewed first.</p>
   </div>
 </div>
 <form class="contact-form" action="mailto:${site.email}" method="post" enctype="text/plain">
-  <label>Tên của bạn<input type="text" name="ten" required></label>
+  <label>Your name<input type="text" name="name" required></label>
   <label>Email<input type="email" name="email" required></label>
-  <label>Nội dung<textarea name="noidung" rows="5" required placeholder="Ví dụ: Nhờ review kem chống nắng Skin1004 Centella..."></textarea></label>
-  <button class="btn" type="submit">Gửi email</button>
+  <label>Message<textarea name="message" rows="5" required placeholder="For example: please review the Skin1004 Centella sunscreen..."></textarea></label>
+  <button class="btn" type="submit">Send email</button>
 </form>`;
 
 // ---------- CSS ----------
@@ -644,7 +645,7 @@ p{margin:0 0 1em}.muted{color:var(--muted)}.small{font-size:.9rem}.lead{font-siz
 // ---------- JS ----------
 const js = `
 (function(){
-  // Video: chỉ tải iframe YouTube khi bấm play
+  // Video: the YouTube iframe is only loaded when the poster is clicked
   document.querySelectorAll('[data-video]').forEach(function(box){
     box.querySelector('.video-poster').addEventListener('click', function(){
       var id = box.getAttribute('data-video');
@@ -652,13 +653,13 @@ const js = `
       f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
       f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       f.allowFullscreen = true;
-      f.title = 'Video review YouTube';
+      f.title = 'YouTube review video';
       box.innerHTML = '';
       box.appendChild(f);
     });
   });
 
-  // Lọc theo thương hiệu ở trang chuyên mục
+  // Brand filter on category pages
   var filter = document.querySelector('[data-filter]');
   if (filter) {
     var items = document.querySelectorAll('[data-filter-list] > [data-brand]');
@@ -670,23 +671,23 @@ const js = `
     });
   }
 
-  // Sao chép link
+  // Copy link
   var toast = document.createElement('div'); toast.className='toast'; document.body.appendChild(toast);
   function say(m){ toast.textContent=m; toast.classList.add('show'); setTimeout(function(){toast.classList.remove('show')},1800); }
   document.querySelectorAll('[data-copy]').forEach(function(b){
     b.addEventListener('click', function(){
       var u=b.getAttribute('data-copy');
-      if(navigator.clipboard){ navigator.clipboard.writeText(u).then(function(){say('Đã sao chép link')}); }
+      if(navigator.clipboard){ navigator.clipboard.writeText(u).then(function(){say('Link copied')}); }
       else { say(u); }
     });
   });
 
-  // Tìm kiếm
+  // Search
   var overlay = document.querySelector('[data-search]');
   var input = document.querySelector('[data-search-input]');
   var results = document.querySelector('[data-search-results]');
   var index = null;
-  function strip(s){ return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase(); }
+  function strip(s){ return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase(); }
   function open(){ overlay.hidden=false; input.focus(); if(!index){ fetch('/search.json').then(function(r){return r.json()}).then(function(d){ index=d; render(input.value); }); } }
   function close(){ overlay.hidden=true; }
   function render(q){
@@ -695,7 +696,7 @@ const js = `
     var list = q ? index.filter(function(r){ return strip(r.text).indexOf(q)>-1; }) : index.slice(0,8);
     results.innerHTML = list.length ? list.slice(0,12).map(function(r){
       return '<a href="'+r.url+'"><img src="'+r.img+'" alt=""><span><strong>'+r.title+'</strong><em>'+r.cat+' · '+r.brand+' · '+r.rating+'/5</em></span></a>';
-    }).join('') : '<div class="search-empty">Không tìm thấy “'+q+'”. Thử tên thương hiệu hoặc loại sản phẩm.</div>';
+    }).join('') : '<div class="search-empty">No results for “'+q+'”. Try a brand name or a product type.</div>';
   }
   document.querySelectorAll('[data-search-open]').forEach(function(b){ b.addEventListener('click', open); });
   document.querySelector('[data-search-close]').addEventListener('click', close);
@@ -707,20 +708,20 @@ const js = `
 
 const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#7a2e4a"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="38" fill="#fff">S</text></svg>`;
 
-// ---------- Ghi file ----------
+// ---------- Write files ----------
 write("index.html", homePage());
 categories.forEach((c) => write(`${c.slug}/index.html`, categoryPage(c)));
 reviews.forEach((r) => write(`review/${r.slug}/index.html`, reviewPage(r)));
-write("gioi-thieu/index.html", simplePage({ slug: "gioi-thieu", title: "Giới thiệu Shelfie Club", description: "Shelfie Club là trang review độc lập về mỹ phẩm, nước hoa và sáp thơm: dùng thật, chụp ảnh thật, chấm điểm rõ ràng.", html: aboutHtml }));
-write("chinh-sach/index.html", simplePage({ slug: "chinh-sach", title: "Cách chấm điểm & minh bạch", description: "Thang điểm 5 tiêu chí, thời gian thử tối thiểu, chính sách tiếp thị liên kết và sản phẩm được tặng của Shelfie Club.", html: policyHtml }));
-write("lien-he/index.html", simplePage({ slug: "lien-he", title: "Liên hệ", description: "Gửi đề xuất sản phẩm, hợp tác hoặc góp ý cho Shelfie Club.", html: contactHtml }));
+write("about/index.html", simplePage({ slug: "about", title: "About Shelfie Club", description: "Shelfie Club is an independent review site for skincare, makeup, fragrance, wax melts and candles: real use, real photos, clear scores.", html: aboutHtml }));
+write("how-we-review/index.html", simplePage({ slug: "how-we-review", title: "How we review & disclosures", description: "Our five-criteria scoring scale, minimum testing times, affiliate policy and how we handle gifted products.", html: policyHtml }));
+write("contact/index.html", simplePage({ slug: "contact", title: "Contact", description: "Suggest a product, work with us or send feedback to Shelfie Club.", html: contactHtml }));
 write(
   "404.html",
   layout({
-    title: "Không tìm thấy trang",
-    description: "Trang bạn tìm không tồn tại.",
+    title: "Page not found",
+    description: "The page you are looking for does not exist.",
     canonical: "/404.html",
-    body: `<section class="wrap nf"><h1>404</h1><p class="lead">Trang này không tồn tại hoặc đã được chuyển đi.</p><a class="btn" href="/">Về trang chủ</a></section>`,
+    body: `<section class="wrap nf"><h1>404</h1><p class="lead">This page does not exist or has moved.</p><a class="btn" href="/">Back to home</a></section>`,
   })
 );
 write("assets/css/style.css", css);
@@ -743,11 +744,11 @@ write(
 write("CNAME", site.domain + "\n");
 write(".nojekyll", "");
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
-const urls = ["/", ...categories.map(catUrl), ...reviews.map(reviewUrl), "/gioi-thieu/", "/chinh-sach/", "/lien-he/"];
+const urls = ["/", ...categories.map(catUrl), ...reviews.map(reviewUrl), "/about/", "/how-we-review/", "/contact/"];
 write(
   "sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map((u) => `  <url><loc>${site.url}${u}</loc></url>`)
     .join("\n")}\n</urlset>\n`
 );
-console.log(`Đã sinh ${1 + categories.length + reviews.length + 4} trang vào ${OUT}`);
+console.log(`Generated ${1 + categories.length + reviews.length + 4} pages in ${OUT}`);
