@@ -1,4 +1,4 @@
-# Shelfie Club – shelfieclub.store
+# Shelfie Club – shelfieclubs.store
 
 Review site for skincare, makeup, fragrance, wax melts and candles. A static site generated with Node and hosted on GitHub Pages.
 
@@ -35,7 +35,7 @@ The output is in `dist/`. Serve it with any static server, for example `node src
 
 ## Domain
 
-The `CNAME` file is generated automatically with `shelfieclub.store`. DNS points to GitHub Pages:
+The `CNAME` file is generated automatically with `shelfieclubs.store`. DNS points to GitHub Pages:
 
 - A `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - CNAME `www` → `letruonggiang221-debug.github.io`
