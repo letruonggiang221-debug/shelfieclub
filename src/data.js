@@ -43,6 +43,276 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+{
+  slug: "cerave-hydrating-facial-cleanser",
+  category: "beauty",
+  brand: "CeraVe",
+  name: "CeraVe Hydrating Facial Cleanser",
+  title: "CeraVe Hydrating Facial Cleanser Review: Gentle for Dry Skin?",
+  excerpt: "CeraVe Hydrating Facial Cleanser review: a creamy, non-foaming, fragrance-free wash with ceramides and hyaluronic acid. Gentle on dry skin, weak on makeup",
+  date: "2026-12-06",
+  rating: 4.5,
+  price: "Budget-friendly drugstore price; check current price in store",
+  hero: "lotion-tube.jpg",
+  gallery: ["lotion-tube.jpg", "cream-jar-hand.jpg", "serum-shelf.jpg"],
+  videos: [],
+  scores: { Results: 4.5, Texture: 4.5, Ingredients: 5, Value: 5, Packaging: 3.5 },
+  specs: {
+    "Product type": "Creamy, non-foaming face cleanser",
+    "Skin type": "Normal to dry, sensitive",
+    "Key ingredients": "Ceramides, hyaluronic acid, glycerin",
+    Fragrance: "None",
+    Size: "Comes in a few sizes; the large pump bottle is the best value",
+    "Best for": "Morning cleanse, removing sunscreen, a gentle second cleanse",
+    "Not for": "Removing waterproof or heavy makeup on its own"
+  },
+  pros: [
+    "Skin feels clean but not tight, even in dry winter air",
+    "Fragrance-free, so it suits sensitive skin",
+    "Ceramides and hyaluronic acid in a very affordable formula",
+    "The large pump bottle lasts for months"
+  ],
+  cons: [
+    "Does not foam, which some people read as not clean enough",
+    "Struggles with waterproof makeup and stubborn sunscreen alone",
+    "Very oily skin may want something with more cleansing power"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This CeraVe Hydrating Facial Cleanser review starts with the question most people type before buying: is a cleanser that does not foam actually cleaning anything? The short answer, for me, is yes, as long as your face is not covered in heavy makeup. It is a lotion-like wash built around ceramides and hyaluronic acid, and CeraVe says its formulas are developed with dermatologists.",
+        "I used it as my morning cleanser and as the second step of an evening double cleanse, on combination skin that gets dry patches when the weather turns cold. Below I cover how it feels, how it handles sunscreen and makeup, and who should skip it."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The cleanser is a white, creamy lotion that comes out of a pump. You massage it onto damp or dry skin and it spreads like a thin moisturizer. There is no foam at all and no scent either, which is exactly what I want from a gentle daily wash. Rinsing takes a little longer than with a gel because the cream leaves a soft slip on the skin before it washes away.",
+        "After patting dry, my face felt clean but cushioned rather than squeaky. That squeaky, tight feeling is what I try to avoid in winter, so this is the part I like most. If you have used the CeraVe Moisturizing Cream we reviewed, the cleanser feels like its lighter sibling, and the two make a sensible pair for a simple routine.",
+        "One small tip: apply it to dry skin first if you are removing sunscreen, then add a little water and massage again. That helps the cream grip the sunscreen better than starting with a wet face."
+      ]
+    },
+    {
+      h: "How it feels after a few weeks",
+      p: [
+        "Over several weeks of regular use, the main thing I noticed was fewer tight, flaky patches around my cheeks and nose in the morning. I would not call that a dramatic result, and a cleanser is rinsed off, so I do not expect it to treat anything. What it does is clean without making dryness worse, which is a quieter kind of win.",
+        "It handles daily sunscreen and a light moisturizer without trouble. With a full face of long-wear foundation or waterproof mascara it only moves part of the product, so I reach for a cleansing balm or oil first. If you wear little makeup, one pass is usually plenty, and my skin never felt stripped afterward."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "The headline ingredients are ceramides and hyaluronic acid, plus glycerin, and the formula has no added fragrance. Ceramides are lipids found naturally in the skin barrier, and hyaluronic acid is a common water-binding ingredient. In a rinse-off product they will not transform your skin, but they help the wash leave it feeling comfortable instead of dry.",
+        "The packaging is a plain, practical plastic bottle with a pump. It is not pretty, and a pump can clog if you leave residue on it, but it keeps the product clean and easy to dose. I rinse the nozzle now and then and have had no trouble.",
+        "On value it is hard to beat. It sits at the affordable end of the cleanser aisle, a large bottle lasts a long time with daily use, and it can replace both a basic morning wash and a gentle second cleanse. Compared with pricier cleansers from specialty brands, you pay much less for a formula that does the same simple job. Prices change by store and sale, so check the current price where you shop."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you have dry, normal or sensitive skin, if you use retinol or exfoliating acids and your skin gets irritated easily, or if you simply want a no-fuss, fragrance-free daily wash. It is also a good fit for people who dislike the stripped feeling of foaming gels, and for anyone building a short, calm routine.",
+        "Skip it as a stand-alone cleanser if you wear heavy makeup every day or have very oily, acne-prone skin that prefers the deeper clean of a foaming wash. In that case a gentle gel, or a balm followed by this cleanser, will serve you better. Is it worth it for dry skin? In my experience, yes, and it is the kind of product I would happily repurchase."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Use one to two pumps on damp skin, massage for about half a minute, then rinse with lukewarm water. It can be used morning and night, and some people also use it on dry body areas. Follow with a moisturizer, and with sunscreen in the morning.",
+        "You can find it at most pharmacies, big-box stores and the brand's official marketplace shops. Buy from trusted sellers and check that the seal and printing look right, since popular skincare is copied often. Because sizes and prices differ by retailer, check what is on offer before you buy."
+      ]
+    },
+    {
+      h: "Building it into a simple routine",
+      p: [
+        "I like this cleanser best as part of a short routine: cleanse, moisturize, and in the morning add sunscreen. Because it is so gentle, it leaves room for the other products in your routine to do their jobs. If you use a vitamin C serum, a niacinamide product like The Ordinary Niacinamide we reviewed, or a retinol at night, a mild wash underneath keeps the whole routine from piling irritation on top of itself.",
+        "In the evening I do a double cleanse on days I wear sunscreen and makeup: balm first, then this cream on damp skin. On lazy nights, just the cream and a moisturizer is enough. I also like that it plays well with different seasons. In summer I use a single pump and rinse quickly, and in winter I take a little longer and use two pumps for comfort.",
+        "If you are new to skincare and feel overwhelmed by choices, this is a low-risk place to start. It does one job calmly, it does not smell like anything, and it is easy to find, which makes it simple to repurchase when the bottle runs out."
+      ]
+    }
+  ],
+  verdict: "This CeraVe Hydrating Facial Cleanser review ends with a clear pick for dry, normal and sensitive skin: gentle, fragrance-free and good value. Skip it as your only cleanser if you wear waterproof makeup or have very oily skin.",
+  bestFor: "Dry and sensitive skin, sunscreen users, budget buyers."
+},
+{
+  slug: "ysl-black-opium-eau-de-parfum",
+  category: "fragrance",
+  brand: "Yves Saint Laurent",
+  name: "YSL Black Opium Eau de Parfum",
+  title: "YSL Black Opium Eau de Parfum Review: Coffee-Vanilla After Dark",
+  excerpt: "YSL Black Opium Eau de Parfum review: a warm coffee and vanilla gourmand in a black glitter bottle. Long-lasting and made for evenings, but heavy in heat",
+  date: "2026-12-06",
+  rating: 4,
+  price: "Designer price range; check current price in store",
+  hero: "perfume-black-gold.jpg",
+  gallery: ["perfume-black-gold.jpg", "perfume-spray.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4.5, Projection: 4, Value: 3.5, Bottle: 4.5 },
+  specs: {
+    "Fragrance family": "Gourmand, coffee and vanilla",
+    Concentration: "Eau de Parfum",
+    "Main notes": "Coffee, vanilla, white florals",
+    Size: "Comes in a few sizes; larger bottles cost less per ml",
+    "Best for": "Evenings, dates, cooler weather"
+  },
+  pros: [
+    "Warm coffee-vanilla scent that is easy to recognize and enjoy",
+    "Lasts through an evening on skin with two or three sprays",
+    "The black glitter bottle looks great on a shelf",
+    "Gets noticed in a good way in cool weather"
+  ],
+  cons: [
+    "Very sweet; people who dislike gourmand scents may find it cloying",
+    "Too heavy for hot days or small offices",
+    "Priced above many similar vanilla-coffee scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "Welcome to our YSL Black Opium Eau de Parfum review. Black Opium has been one of the best-known gourmand perfumes for years, and the black glitter bottle is hard to miss. The idea is simple: black coffee and vanilla wrapped in white flowers, with a little spice and fruit at the start. It is built for nights out rather than for the office.",
+        "I wore it over several weeks, mostly on evenings and weekends when the weather was cool. Below is how it smells, how long it lasts, and whether it is worth it compared with other sweet fragrances we have covered."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is brighter than you might expect, with a brief sparkle before the heart settles in. It does not stay light for long. The coffee arrives quickly, and to my nose it smells like a sweet, roasted latte rather than a bitter espresso. White flowers and a hint of almond soften it, and there is a slightly dark edge underneath that keeps it from tipping into plain sugar.",
+        "The dry down is the real star for me: creamy vanilla with a warm, woody-musky base. It is cozy and a little sugary, the kind of scent that feels like wearing a soft sweater. If you like Marc Jacobs Daisy for its fresh florals, Black Opium is its opposite: darker, heavier and much more dessert-like.",
+        "I would not call it subtle, and it is not trying to be. The first hour is the loudest, and after that it relaxes into a warm vanilla skin scent that is easier to live with."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the neck and chest on a cool evening, the scent stayed noticeable through the whole night, and I could still catch a soft vanilla trace on my clothes the next morning. Three sprays filled a room more than I liked, so I keep it to two. Skin type, weather and how you apply it will change this, so treat my experience as a guide, not a guarantee.",
+        "Projection is good in the first hours and then settles closer to the skin. In warm weather it gets heavy and sugary fast, which is why this one lives in my cold-season rotation and stays in the drawer on hot days."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "Black Opium suits dinners, dates, parties and winter evenings. I would not choose it for a small meeting room or a summer commute, where a sweet scent can feel like too much for the people around you. If you want a gourmand with a lighter, fruitier feel, Lancome La Vie Est Belle is a common alternative, though it is a different style.",
+        "Is it worth it? If you love coffee and vanilla, yes: it is a confident, recognizable scent that lasts. If you are unsure about sweet fragrances, test it on skin first rather than buying blind, because gourmands behave very differently from person to person. Compared with fresher picks on our site, such as Bleu de Chanel, this is a much warmer and more indulgent choice."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Buy from department stores, large beauty retailers or authorized online shops. Very cheap listings on marketplaces are a warning sign for fakes, so check the box, batch code and bottle finish. It comes in a few sizes, and the larger bottles usually cost less per milliliter, so check current prices and holiday sets before you decide.",
+        "Start with two sprays: one on the neck and one on the chest or the back of the wrists. Spray on moisturized skin, which helps the scent last, and avoid rubbing your wrists together because it dulls the opening."
+      ]
+    },
+    {
+      h: "The bottle, the price and how to store it",
+      p: [
+        "The bottle is part of the appeal. It is black with a glittery, textured finish and a metallic cap, and it looks more expensive than many bottles at this level. It feels solid in the hand and the spray gives a fine, even mist. The glitter finish does pick up fingerprints, so I wipe it with a dry cloth now and then.",
+        "On price, Black Opium sits in the mainstream designer range, so it is not a bargain scent. If you wear one fragrance often, the bigger bottle is the better buy. If you are still deciding, try a small size or a sample first.",
+        "Store it away from light and heat, such as in a drawer or in its box, and it should keep its character for a long time. Avoid leaving it in a warm car or on a sunny windowsill."
+      ]
+    },
+    {
+      h: "Who Black Opium suits, and a few styling tips",
+      p: [
+        "Black Opium tends to appeal to people who like warm, dessert-style scents and want something with presence. It is a good choice if you already enjoy vanilla, coffee or caramel notes in your food and drinks, because the perfume smells like that same cozy world. If your favorites are crisp citrus or clean aquatic scents, this will probably feel too thick for you.",
+        "A few simple habits make it easier to wear. Apply fewer sprays than you think you need, especially indoors. Spray it on clothes or hair ends only if you do not mind the scent lingering, since sweet notes stick to fabric for a long time. Layering it with an unscented lotion helps it last on dry skin without changing the character.",
+        "I also like to pair it with the right outfit and setting: a dark coat, a dinner reservation, a cold walk home. The scent feels most at home in that kind of evening. For daytime, I would choose something lighter and save this bottle for when I want to be noticed."
+      ]
+    }
+  ],
+  verdict: "Our YSL Black Opium Eau de Parfum review lands on a recommendation for anyone who loves coffee and vanilla and wants an evening scent that lasts. Skip it if you dislike sweet perfumes or mostly need something for hot weather.",
+  bestFor: "Evenings, date nights and cold-weather wear for gourmand lovers."
+},
+{
+  slug: "bath-body-works-mahogany-teakwood-wax-melt",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Mahogany Teakwood Wax Melt",
+  title: "Bath & Body Works Mahogany Teakwood Wax Melt Review: Worth It?",
+  excerpt: "Bath & Body Works Mahogany Teakwood wax melt review: a warm woody scent in soft wax that melts slowly in an electric warmer. Strong in small rooms",
+  date: "2026-12-06",
+  rating: 4,
+  price: "Mid-range; often on sale, check current price in store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-block.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, "Scent throw": 4, "Burn time": 4, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Scented wax melt",
+    Scent: "Mahogany, teakwood, lavender, geranium",
+    "Scent family": "Warm woody",
+    Size: "Sold as a small pack of melts",
+    "Use with": "Electric wax warmer or tealight warmer",
+    "Best for": "Bedrooms, offices and small to medium rooms",
+    Note: "Soft wax that breaks apart by hand"
+  },
+  pros: [
+    "Warm, upscale woody scent that fills a small room",
+    "Soft wax is easy to break into small pieces",
+    "Melts slowly in a warmer, so one piece goes a long way",
+    "No open flame, which suits desks and shared spaces"
+  ],
+  cons: [
+    "Can be too strong in a tiny room if you use too much",
+    "Needs a warmer, which is an extra purchase",
+    "Packaging is plain and not very giftable"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Mahogany Teakwood wax melt review covers the flame-free version of a scent we already reviewed as a three-wick candle. If you liked the candle but want something you can leave in a warmer at your desk or in a bedroom, the wax melt gives you the same warm wood mood in smaller, easier doses.",
+        "I tried it in an electric warmer in a small living room and in a bedroom. Here is what the scent is like, how it behaves as it melts, and who should buy it."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The scent is mahogany and teakwood with a little lavender and geranium to soften it. It reads as a polished, slightly masculine woody scent, like a hotel lobby with leather chairs. It is not sweet or flowery, and it does not smell like a dessert. In a small room it was noticeable within a short time of the warmer being turned on.",
+        "In a larger open space the scent fades faster, so it works best in bedrooms, offices and studio apartments. Compared with the candle, the melt is a little quieter, which I actually prefer for sleeping spaces where a strong candle can feel like too much."
+      ]
+    },
+    {
+      h: "Texture, melt time and cost per hour",
+      p: [
+        "The wax is soft and breaks easily with your fingers, so you can use one small piece instead of a whole cube. That makes a pack last longer. I use one or two small pieces in a standard electric warmer, and the scent kept going for many hours before it faded.",
+        "Prices vary by store and sale, and Bath & Body Works often discounts its products, so check the current price before buying. Because you control how much wax you use, the cost per hour is lower than burning a candle all evening. Exact melt time depends on your warmer and the room, so I will not promise a number."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, heat-safe surface away from children and pets. Add a small piece of wax to the dish, switch on the warmer, and let it melt fully. When the scent fades, pour out the old wax or wipe it with a paper towel while it is still warm, then add a fresh piece.",
+        "Do not leave a warmer running unattended for long periods, and never add water. Start with a small piece because the scent is strong, and add more only if you need it. If you change scents, clean the dish first so the old and new fragrances do not mix."
+      ]
+    },
+    {
+      h: "Wax melt versus candle, and a few practical tips",
+      p: [
+        "The biggest difference from the three-wick candle we reviewed is control. A candle commits you to a full burn, while a wax melt lets you decide how much scent a room gets and switch it off in seconds. The candle throws harder across a large space; the melt is better for smaller rooms and for people who are sensitive to strong smells.",
+        "A few small habits help. Use a warmer with a dish that is easy to clean, because wax can stain. Give the room a few minutes before judging the scent, and open a window once in a while so you do not get used to it and add more than you need.",
+        "Store the pack sealed and away from heat, since soft wax can warp in a warm car or on a sunny shelf. Keep different scents in separate bags so they do not mix."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "It is a good fit for anyone who loves warm woody scents, wants a flame-free option for a desk or dorm, or likes to adjust the strength of their home fragrance. It is also an easy way to try Mahogany Teakwood before committing to a full candle.",
+        "Skip it if you prefer fresh, clean or floral scents, or if you do not want to buy a warmer. Is it worth it? For a strong, cozy wood scent that you can dose carefully, yes. If you want a more floral alternative, Yankee Candle Clean Cotton wax melts, which we also reviewed, are a lighter, fresher choice."
+      ]
+    },
+    {
+      h: "Small details I noticed after using it",
+      p: [
+        "A few small things stood out once the novelty wore off. The first is that the scent changes slightly as the wax melts: the woody notes come forward first and the softer lavender-geranium touch appears a little later. It never turns sharp, but it is worth giving it time before deciding whether you like it.",
+        "The second is that the dish matters. A wider, shallow dish melts the wax faster and throws more scent, while a smaller one gives a gentler, longer-lasting aroma. If you find the scent too strong, switch to a smaller piece or a smaller warmer rather than opening a window all evening.",
+        "The third is cleanup. Because the wax stays soft, leftover pools can be wiped out with a paper towel while warm, and I never had trouble with sticky residue. I would still keep a small tray under the warmer to protect furniture from any drips."
+      ]
+    }
+  ],
+  verdict: "Our Bath & Body Works Mahogany Teakwood wax melt review ends with a thumbs up for small and medium rooms. It is warm, woody and good value if you use small pieces. Skip it if you want a fresh scent or have no warmer.",
+  bestFor: "Bedrooms, desks and small rooms, fans of warm woody scents."
+},
   // ---------------- FRAGRANCE ----------------
   {
     slug: "bleu-de-chanel-edp",
