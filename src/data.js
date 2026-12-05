@@ -2,8 +2,8 @@
 
 const site = {
   name: "Shelfie Club",
-  domain: "shelfieclub.store",
-  url: "https://shelfieclub.store",
+  domain: "shelfieclubs.store",
+  url: "https://shelfieclubs.store",
   tagline: "Honest reviews of beauty, fragrance & home scents",
   description:
     "Shelfie Club reviews skincare, makeup, perfume, wax melts and candles in depth: real photos, videos, scores, pros and cons, and a clear answer to whether it is worth buying.",
