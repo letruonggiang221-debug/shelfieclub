@@ -112,6 +112,7 @@ ${body}
       <a href="/about/">About</a>
       <a href="/how-we-review/">How we review &amp; disclosures</a>
       <a href="/contact/">Contact &amp; product submissions</a>
+      <a href="/sitemap/">Sitemap</a>
     </div>
     <div>
       <h4>Get in touch</h4>
@@ -743,14 +744,64 @@ write(
     }))
   )
 );
+const staticPages = [
+  { url: "/about/", title: "About Shelfie Club" },
+  { url: "/how-we-review/", title: "How we review & disclosures" },
+  { url: "/contact/", title: "Contact & product submissions" },
+  { url: "/sitemap/", title: "Sitemap" },
+];
+const newestDate = (list) => list.map((r) => r.date).sort().pop();
+const latest = newestDate(reviews);
+
+const sitemapHtml = `
+<p class="lead">Every page on Shelfie Club, grouped by category. Reviews are listed newest first.</p>
+${categories
+  .map((c) => {
+    const list = reviews.filter((r) => r.category === c.slug).sort(byDate);
+    return `<h2><a href="${catUrl(c)}">${esc(c.name)}</a> <span class="muted small">(${list.length} reviews)</span></h2>
+<ul>${list.map((r) => `<li><a href="${reviewUrl(r)}">${esc(r.name)}</a> <span class="muted small">· ${fmtDate(r.date)} · ${r.rating.toFixed(1)}/5</span></li>`).join("")}</ul>`;
+  })
+  .join("")}
+<h2>Pages</h2>
+<ul><li><a href="/">Home</a></li>${staticPages
+  .filter((p) => p.url !== "/sitemap/")
+  .map((p) => `<li><a href="${p.url}">${esc(p.title)}</a></li>`)
+  .join("")}</ul>
+<p class="muted small">Search engines: <a href="/sitemap.xml">sitemap.xml</a> · <a href="/robots.txt">robots.txt</a></p>`;
+write("sitemap/index.html", simplePage({ slug: "sitemap", title: "Sitemap", description: `All pages on ${site.name}: ${reviews.length} reviews across ${categories.length} categories, plus about, review policy and contact pages.`, html: sitemapHtml }));
+
 write("CNAME", site.domain + "\n");
 write(".nojekyll", "");
 write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
-const urls = ["/", ...categories.map(catUrl), ...reviews.map(reviewUrl), "/about/", "/how-we-review/", "/contact/"];
+
+const sitemapEntries = [
+  { url: "/", lastmod: latest, changefreq: "daily", priority: "1.0" },
+  ...categories.map((c) => {
+    const list = reviews.filter((r) => r.category === c.slug);
+    return { url: catUrl(c), lastmod: list.length ? newestDate(list) : latest, changefreq: "daily", priority: "0.8" };
+  }),
+  ...[...reviews].sort(byDate).map((r) => ({
+    url: reviewUrl(r),
+    lastmod: r.date,
+    changefreq: "monthly",
+    priority: "0.7",
+    images: [...new Set([r.hero, ...r.gallery])].map((img) => ({ loc: site.url + IMG + img, title: r.name })),
+  })),
+  ...staticPages.map((p) => ({ url: p.url, lastmod: latest, changefreq: "monthly", priority: p.url === "/sitemap/" ? "0.3" : "0.5" })),
+];
 write(
   "sitemap.xml",
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
-    .map((u) => `  <url><loc>${site.url}${u}</loc></url>`)
-    .join("\n")}\n</urlset>\n`
+  `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${sitemapEntries
+  .map(
+    (e) =>
+      `  <url>\n    <loc>${site.url}${e.url}</loc>\n    <lastmod>${e.lastmod}</lastmod>\n    <changefreq>${e.changefreq}</changefreq>\n    <priority>${e.priority}</priority>${(e.images || [])
+        .map((i) => `\n    <image:image><image:loc>${i.loc}</image:loc><image:title>${esc(i.title)}</image:title></image:image>`)
+        .join("")}\n  </url>`
+  )
+  .join("\n")}
+</urlset>
+`
 );
-console.log(`Generated ${1 + categories.length + reviews.length + 4} pages in ${OUT}`);
+console.log(`Generated ${1 + categories.length + reviews.length + staticPages.length + 1} pages in ${OUT}`);
