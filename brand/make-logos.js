@@ -124,7 +124,7 @@ fs.writeFileSync(p.join(OUT, "social-cover.svg"), svg(1200, 630,
 <g transform="translate(486 92) scale(1.9)">${tile(C.plum)}${iconShapes({ fg: C.cream, accent: C.gold })}</g>
 <text x="600" y="438" text-anchor="middle" font-family="${SERIF}" font-weight="700" font-size="104" letter-spacing="-0.02em" fill="${C.ink}">Shelfie <tspan fill="${C.plum}">Club</tspan></text>
 <text x="600" y="492" text-anchor="middle" font-family="${SANS}" font-weight="600" font-size="19" letter-spacing="0.22em" fill="${C.muted}">${TAGLINE}</text>
-<text x="600" y="566" text-anchor="middle" font-family="${SANS}" font-weight="600" font-size="24" fill="${C.plum}">shelfieclub.store</text>`));
+<text x="600" y="566" text-anchor="middle" font-family="${SANS}" font-weight="600" font-size="24" fill="${C.plum}">shelfieclubs.store</text>`));
 
 // Preview sheet
 const cell = (title, file, bg, h = 150) => `<figure style="background:${bg}"><img src="svg/${file}" style="max-height:${h}px"><figcaption>${title}<br><small>${file}</small></figcaption></figure>`;
