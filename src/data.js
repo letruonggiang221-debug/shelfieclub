@@ -44,6 +44,277 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "neutrogena-hydro-boost-water-gel",
+  category: "beauty",
+  brand: "Neutrogena",
+  name: "Neutrogena Hydro Boost Water Gel",
+  title: "Neutrogena Hydro Boost Water Gel Review: Light Hydration?",
+  excerpt: "Neutrogena Hydro Boost Water Gel review: a lightweight, oil-free gel moisturizer with hyaluronic acid. Great for oily and combination skin, thin for dry",
+  date: "2026-12-07",
+  rating: 4,
+  price: "Budget-friendly drugstore price; check current price in store",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "serum-shelf.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 5, Ingredients: 4, Value: 4.5, Packaging: 3.5 },
+  specs: {
+    "Product type": "Gel-cream face moisturizer",
+    "Skin type": "Normal, combination, oily",
+    "Key ingredient": "Hyaluronic acid",
+    Texture: "Light, bouncy water gel",
+    Finish: "Fresh, non-greasy",
+    Size: "Comes in a few sizes",
+    "Best for": "Daytime moisturizer under sunscreen and makeup",
+    "Not for": "Very dry skin as the only moisturizer in winter"
+  },
+  pros: [
+    "Light, bouncy gel that sinks in quickly without a greasy film",
+    "Sits well under sunscreen and makeup with no pilling in my routine",
+    "Hyaluronic acid formula at an affordable drugstore price",
+    "Easy to find and easy to repurchase"
+  ],
+  cons: [
+    "Too light on its own for dry skin in cold, dry weather",
+    "The jar is open to air and fingers, which is less hygienic than a pump",
+    "Check the label if you are sensitive to fragrance, as I would not assume it is scent-free"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Neutrogena Hydro Boost Water Gel review is for anyone who wants a moisturizer that feels like nothing. It is a lightweight gel-cream built around hyaluronic acid, sold at the drugstore, and it has been a go-to pick for oily and combination skin for years. The big question is simple: is a gel this light really enough to keep your skin comfortable?",
+        "I used it as my daytime moisturizer for a few weeks, mostly under sunscreen, and also tried it at night on days my skin felt oily. Below I cover the texture, how it behaves under makeup, who will love it, and who should look at something richer."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is the whole appeal. It is a clear-ish, jelly-like gel that feels cool and slightly bouncy when you scoop it out. It spreads easily, sinks in within a minute, and leaves a fresh, almost watery finish instead of a creamy film. If you dislike the heavy feeling of thick creams, this is the opposite.",
+        "I like that it never feels sticky or tacky once it dries. A small amount covers the whole face, so a jar goes a long way. In warm weather it felt perfect, and on humid days I could skip any extra layer. If you have used the CeraVe Moisturizing Cream we reviewed, think of the Hydro Boost as its airy cousin: much lighter, much less cushioning."
+      ]
+    },
+    {
+      h: "How it feels over a few weeks",
+      p: [
+        "Over several weeks of daily use my skin felt comfortably hydrated through the morning, with no shine building up on my forehead and nose the way richer creams sometimes cause. I would not call that a dramatic change, and a moisturizer does not transform skin. What it did well was keep my face soft and balanced without adding oil.",
+        "It also works well as a base. Sunscreen went on smoothly over it, and foundation sat evenly without rolling or pilling in my experience. On colder, drier days my cheeks wanted more, and I layered a richer cream on top. That is the main limit: for dry skin it is a nice first step, not a complete answer."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "The headline ingredient is hyaluronic acid, a common water-binding ingredient found in many moisturizers. In a gel like this it helps the formula feel plump and hydrating on the surface. It is not a treatment, and I would not expect it to fix concerns like texture or dark spots. Read the full ingredient list on your own pack, because formulas and fragrance can differ by version.",
+        "The jar is functional but not fancy. Scooping with fingers is quick, though a small spatula keeps the product cleaner and is easy to wash. It is not as hygienic as a pump, and I keep the lid tight so it does not dry out.",
+        "On value it is strong. It sits at the affordable end of the moisturizer aisle, a little goes a long way, and it replaces both a morning moisturizer and a light night gel for oily skin. Prices change by store and sale, so check the current price where you shop."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you have normal, combination or oily skin, if you live somewhere warm or humid, or if you simply dislike heavy creams. It is also a good choice for layering under sunscreen and makeup because it does not interfere with either. If you want a calm, simple routine, it pairs well with a gentle wash such as the CeraVe Hydrating Facial Cleanser we reviewed.",
+        "Skip it as your only moisturizer if your skin is very dry, flaky or tight, especially in winter. In that case use it as a light layer under a richer cream, or pick a thicker formula. Is it worth it for oily skin? In my experience, yes, and it is easy to repurchase."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply a small scoop to clean, slightly damp skin, since damp skin helps a gel like this feel more hydrating. Spread it over your face and neck, let it settle for a minute, then follow with sunscreen in the morning. At night, you can use it alone on oily days or under a richer cream on dry ones.",
+        "You can find it at most pharmacies, big-box stores and the brand's official marketplace shops. Buy from trusted sellers and check that the seal and printing look right, since popular skincare is copied often. Because sizes and prices differ by retailer, check what is on offer before you buy."
+      ]
+    },
+    {
+      h: "Fitting it into a simple routine",
+      p: [
+        "I like this gel best in a short routine: gentle cleanser, Hydro Boost, then sunscreen. It layers well with a niacinamide product like The Ordinary Niacinamide we reviewed, because the gel texture does not fight with a serum underneath. Apply the thinnest product first and the thickest last, and the whole routine stays light.",
+        "In summer I use it alone. In winter I use it under a richer cream on the driest areas and keep it as the main layer on my T-zone. That flexibility is the reason I keep a jar around.",
+        "If you are new to skincare and want one affordable moisturizer to start with, this is a low-risk pick. It does one job calmly, it feels pleasant, and it is easy to replace when the jar runs out."
+      ]
+    }
+  ],
+  verdict: "Our Neutrogena Hydro Boost Water Gel review ends with a clear pick for oily, combination and normal skin: light, fresh and good value. Skip it as your only moisturizer if your skin is very dry.",
+  bestFor: "Oily and combination skin, warm climates, layering under sunscreen."
+},
+{
+  slug: "gucci-bloom-eau-de-parfum",
+  category: "fragrance",
+  brand: "Gucci",
+  name: "Gucci Bloom Eau de Parfum",
+  title: "Gucci Bloom Eau de Parfum Review: Day-to-Night White Floral",
+  excerpt: "Gucci Bloom Eau de Parfum review: a rich white floral that works from office hours to evening. Strong and lasting, but heavy in heat for some noses.",
+  date: "2026-12-07",
+  rating: 4,
+  price: "Designer price range; check current price in store",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-spray.jpg", "perfume-silver-cap.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4, Projection: 4, Value: 3.5, Bottle: 4 },
+  specs: {
+    "Fragrance family": "White floral",
+    Concentration: "Eau de Parfum",
+    "Main notes": "Tuberose, jasmine, Rangoon creeper",
+    Size: "Comes in a few sizes; larger bottles cost less per ml",
+    "Best for": "Office to evening, spring and autumn, cooler days"
+  },
+  pros: [
+    "Rich, natural-feeling white floral that is easy to recognize",
+    "Works for both daytime and evening with a change in spray count",
+    "Good staying power on skin with two or three sprays",
+    "Pretty bottle that looks good on a shelf"
+  ],
+  cons: [
+    "Can feel heavy and sweet in hot weather or in small rooms",
+    "White florals are not for everyone; some people find them overwhelming",
+    "Priced above many similar floral scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Gucci Bloom Eau de Parfum review looks at a fragrance that has been a popular white floral for years. The idea is a garden in full bloom: tuberose and jasmine up front, with a greener, slightly earthy touch underneath. It is meant to feel natural rather than sugary, and that is what makes it easy to wear from the office to dinner.",
+        "I wore it over a few weeks on workdays and evenings, mostly in cool weather. Below is how it smells, how long it lasts, and who it suits compared with other fragrances we have covered."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is lush and a little green, like cut stems and fresh petals. Jasmine and tuberose come in quickly, and to my nose the tuberose is the star: creamy, rich and slightly buttery without turning heavy straight away. There is a faint earthy edge that keeps it from feeling like a plain floral candy.",
+        "As it settles, the scent softens into a warm, powdery floral skin scent. It never smells sharp or synthetic to me. If you like Marc Jacobs Daisy for its fresh, light florals, Bloom is richer and more grown-up, with more depth and less sparkle.",
+        "I would not call it subtle, and the first hour is the loudest. After that it relaxes into something much easier to live with."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on a cool day, the scent stayed noticeable through a full work day and gave a soft floral trace in the evening. Three sprays carried further and filled a small room more than I liked, so I keep it to two for the office. Skin type, weather and how you apply it will change this, so treat my experience as a guide, not a guarantee.",
+        "Projection is good in the first hours and then sits closer to the skin. In warm weather white florals can turn heavy and sweet quickly, which is why I reach for this one in spring and autumn and leave it in the drawer on hot days."
+      ]
+    },
+    {
+      h: "Day to night: one bottle, two moments",
+      p: [
+        "What I like most is how flexible it is. For daytime, one or two sprays on the chest gives a clean, flowery presence that people notice only when they stand close. For evening, add a spray on the back of the neck or on your scarf, and it becomes a richer, more romantic scent that suits dinners and dates.",
+        "It is not a party scent in the way YSL Black Opium is. Where Black Opium is dark coffee and vanilla, Bloom is bright and floral. If you want a warm dessert-style perfume, pick the YSL one; if you want a rich flower that still feels polished at work, Bloom is the better choice."
+      ]
+    },
+    {
+      h: "Occasions, comparison and where to buy",
+      p: [
+        "Bloom suits offices, brunches, weddings, spring days and cool evenings. I would not choose it for a small meeting room, a crowded commute or a hot day, where a strong white floral can feel like too much for the people around you. If you prefer a fresh, woody scent for the same occasions, Bleu de Chanel, which we reviewed, is a different style.",
+        "Buy from department stores, large beauty retailers or authorized online shops. Very cheap listings on marketplaces are a warning sign for fakes, so check the box, batch code and bottle finish. It comes in a few sizes, and larger bottles usually cost less per milliliter, so check current prices and holiday sets before you decide."
+      ]
+    },
+    {
+      h: "The bottle, the price and how to wear it",
+      p: [
+        "The bottle is clean and simple, with a clear body and a neat cap, and it looks good on a shelf. It feels solid and the spray gives a fine mist. On price, Bloom sits in the designer range, so it is not a bargain scent. If you wear one fragrance often, the bigger bottle is the better buy; if you are unsure about white florals, try a sample first.",
+        "A few habits help. Spray on moisturized skin so the scent lasts, avoid rubbing your wrists together because it dulls the opening, and store the bottle in a cool, dark place such as a drawer or its box."
+      ]
+    },
+    {
+      h: "Who Gucci Bloom suits",
+      p: [
+        "Bloom tends to appeal to people who love real-feeling flowers, such as jasmine and tuberose, and want something with presence but not sweetness. If you enjoy a floral bouquet or the smell of a flower shop, you will probably like it. If your favorites are crisp citrus or clean aquatic scents, it will feel too thick.",
+        "I also like how it sits on clothes. A spray on a scarf or coat collar leaves a soft floral trail that lasts into the next day, and it never smelled stale to me. If you wear it to work, keep your sprays on skin under your clothes so the scent stays close and polite rather than filling the room.",
+        "Because white florals can behave differently on each person, test it on skin for a few hours before buying. I would also wear fewer sprays than you think you need, especially indoors. Is it worth it? If you love white florals, yes: it is a confident, polished scent that earns compliments without shouting."
+      ]
+    }
+  ],
+  verdict: "Our Gucci Bloom Eau de Parfum review lands on a recommendation for anyone who loves a rich white floral that works from office to evening. Skip it if you dislike heavy florals or mostly need something for hot weather.",
+  bestFor: "Office-to-evening wear in cool weather for white floral fans."
+},
+{
+  slug: "bath-body-works-sweater-weather-wax-melt",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Sweater Weather Wax Melt",
+  title: "Bath & Body Works Sweater Weather Wax Melt Review: Cozy?",
+  excerpt: "Bath & Body Works Sweater Weather wax melt review: a cozy cool-weather scent in soft wax for an electric warmer. Comforting in small rooms, strong if overused",
+  date: "2026-12-07",
+  rating: 4,
+  price: "Mid-range; often on sale, check current price in store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-pour.jpg", "candle-closeup.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 4, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Scented wax melt",
+    "Scent mood": "Cozy, soft, cool-weather",
+    "Use with": "Electric wax warmer or tealight warmer",
+    "Best for": "Winter evenings, bedrooms, living rooms and small to medium rooms",
+    Size: "Sold as a small pack of melts",
+    Note: "Soft wax that breaks apart by hand; scent is seasonal and may not always be in stock"
+  },
+  pros: [
+    "Cozy, comforting scent that suits winter evenings",
+    "Soft wax breaks into small pieces, so a pack lasts a while",
+    "Melts slowly in a warmer with no open flame",
+    "Easy to dial the strength up or down by adding or removing wax"
+  ],
+  cons: [
+    "Seasonal scent, so it can be hard to find later in the year",
+    "Needs a warmer, which is an extra purchase",
+    "Plain packaging that is not very giftable",
+    "Can feel strong in a tiny room if you use too much"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Sweater Weather wax melt review covers a seasonal scent built for cool evenings. The name says it all: it is meant to smell like pulling on a soft sweater, with a cozy, comforting feel rather than a loud candy or flower. If you already liked the Mahogany Teakwood wax melt we reviewed, this is a softer, friendlier cousin for living rooms and bedrooms.",
+        "I tried it in an electric warmer in a small living room and in a bedroom on cold evenings. Below is what the scent is like, how the wax behaves as it melts, and who should buy it."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "To my nose it reads as a soft, cozy, cool-weather scent: comforting and slightly warm, not sharp or sugary. It does not smell like a dessert, and it does not feel like a heavy perfume. It is the kind of smell that makes a room feel inviting when you come home on a cold evening.",
+        "In a small room it was noticeable within a short time of turning the warmer on. In a larger open space it fades faster, so it works best in bedrooms, offices and studio apartments. Compared with the Mahogany Teakwood melt, which is darker and woodier, Sweater Weather feels lighter and easier to leave on for a whole evening."
+      ]
+    },
+    {
+      h: "Texture, melt time and cost per hour",
+      p: [
+        "The wax is soft and breaks easily with your fingers, so you can use one small piece instead of a whole cube. That makes a pack last longer. I use one or two small pieces in a standard electric warmer, and the scent kept going for many hours before it faded.",
+        "Prices vary by store and sale, and Bath & Body Works often discounts its products, so check the current price before buying. Because you control how much wax you use, the cost per hour is lower than burning a candle all evening. Exact melt time depends on your warmer and the room, so I will not promise a number."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, heat-safe surface away from children and pets. Add a small piece of wax to the dish, switch on the warmer, and let it melt fully. When the scent fades, pour out the old wax or wipe it with a paper towel while it is still warm, then add a fresh piece.",
+        "Do not leave a warmer running unattended for long periods, and never add water. Start with a small piece, and add more only if you need it. If you change scents, clean the dish first so the old and new fragrances do not mix."
+      ]
+    },
+    {
+      h: "Cozy winter evening: how I use it",
+      p: [
+        "My favorite way to use it is simple. About half an hour before I sit down in the evening, I put a small piece in the warmer in the living room. By the time I have a blanket and a hot drink, the room already smells inviting. It pairs well with soft lighting and a quiet night in.",
+        "I also like it in the bedroom before bed, with the warmer switched off before I sleep. The scent lingers gently, which feels calmer than a strong candle. If you are sensitive to strong smells, use a very small piece and open a window briefly to refresh the air."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "It is a good fit for anyone who loves cozy, comforting scents, wants a flame-free option for a desk or dorm, or likes to adjust the strength of their home fragrance. It is also a nice, low-commitment way to bring a seasonal mood into a small room.",
+        "It also makes a simple gift for someone who already owns a warmer, though the plain packaging means you may want to add your own wrapping.",
+        "Skip it if you prefer fresh, clean or floral scents, or if you do not want to buy a warmer. Is it worth it? For a soft winter scent you can dose carefully, yes. If you want something lighter and fresher, Yankee Candle Clean Cotton wax melts, which we also reviewed, are a good alternative."
+      ]
+    },
+    {
+      h: "Small details after a few weeks",
+      p: [
+        "A few small things stood out once the novelty wore off. The scent comes across a little stronger in the first hour and then settles into something softer, so give it time before deciding whether you like it. A wider, shallow dish throws more scent, while a smaller one gives a gentler aroma.",
+        "Cleanup is easy because the wax stays soft: wipe leftover pools with a paper towel while warm. I would keep a small tray under the warmer to protect furniture from any drips, and store the pack sealed and away from heat so the wax does not warp.",
+        "It also matters how long you let the warmer run. In my experience the scent is at its best during the first few hours, and after that the wax gets weaker, so I replace the piece rather than topping it up. That keeps the fragrance clean and the dish easy to wipe out.",
+        "One more tip: because this is a seasonal scent, I buy a pack or two when I see it and store them sealed. That way I am not hunting for it when the weather turns cold again."
+      ]
+    }
+  ],
+  verdict: "Our Bath & Body Works Sweater Weather wax melt review ends with a thumbs up for cozy winter evenings in small and medium rooms. Skip it if you want a fresh scent or have no warmer.",
+  bestFor: "Winter evenings, bedrooms and small rooms, fans of cozy scents."
+},
+
+{
   slug: "cerave-hydrating-facial-cleanser",
   category: "beauty",
   brand: "CeraVe",
