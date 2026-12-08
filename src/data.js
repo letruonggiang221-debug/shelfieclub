@@ -44,6 +44,276 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "la-roche-posay-toleriane-double-repair-moisturizer",
+  category: "beauty",
+  brand: "La Roche-Posay",
+  name: "La Roche-Posay Toleriane Double Repair Face Moisturizer",
+  title: "La Roche-Posay Toleriane Double Repair Review: Worth Rebuying?",
+  excerpt: "La Roche-Posay Toleriane Double Repair review: a fragrance-free lotion with ceramides and niacinamide for sensitive skin. Light, but not for very dry skin.",
+  date: "2026-12-08",
+  rating: 4.5,
+  price: "Mid-range drugstore price; check current price in store",
+  hero: "lotion-tube.jpg",
+  gallery: ["lotion-tube.jpg", "cream-jar-hand.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 4.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Face moisturizer (lotion-cream)",
+    "Skin type": "Normal, combination, sensitive",
+    "Key ingredients": "Ceramide-3, niacinamide, thermal spring water (as stated by the brand)",
+    Fragrance: "Fragrance-free according to the brand",
+    Texture: "Light, smooth lotion",
+    Size: "Comes in a few sizes",
+    "Best for": "Daily morning and night moisturizer, sensitive or easily irritated skin"
+  },
+  pros: [
+    "Light lotion that sinks in quickly with no heavy film",
+    "Fragrance-free formula that has been gentle on my skin",
+    "Layers well under sunscreen and makeup",
+    "Ceramides and niacinamide in one simple, no-fuss step"
+  ],
+  cons: [
+    "Too light on its own for very dry skin in winter",
+    "Costs more than basic drugstore moisturizers",
+    "Not a treatment: do not expect it to fix dark spots or texture"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This La Roche-Posay Toleriane Double Repair review is about a moisturizer I keep going back to when my routine gets complicated. It is a fragrance-free lotion made for sensitive skin, and the brand says it combines ceramide-3 and niacinamide with its thermal spring water. The promise is simple: help support the skin barrier and keep skin comfortable without a heavy, greasy feel.",
+        "I used it as my daily moisturizer for a few weeks, morning and night, mostly under sunscreen. Below I cover the texture, how it behaves over the day, who it suits and whether I think it is worth rebuying."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture sits between a lotion and a light cream. It is white, smooth and spreads easily, and a small pump or dab covers the whole face. It sinks in within a minute or two and leaves a soft, slightly cushioned finish rather than a slippery or sticky one. I would call it comfortable rather than luxurious, and that is exactly what I want from a daily moisturizer.",
+        "Compared with the CeraVe Moisturizing Cream we reviewed, which is thicker and more occlusive, this feels much lighter. Compared with the Neutrogena Hydro Boost Water Gel, it feels more cushioning and less airy. It lands in the middle, which is why it works for so many skin types."
+      ]
+    },
+    {
+      h: "How it feels over a few weeks",
+      p: [
+        "Over several weeks my skin felt calm and evenly moisturized through the day. I did not notice stinging or redness, even on days when my face felt a little reactive from a stronger product the night before. That is the main reason I reach for it: it is quiet. It does not do anything dramatic, and that is the point.",
+        "I would not claim it changed my skin dramatically. A moisturizer supports your skin, it does not transform it. What I noticed was fewer tight, dry patches around my cheeks and nose and a smoother base for sunscreen. If you are looking for a product to fade spots or smooth fine lines, this is not it."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "The brand highlights ceramide-3, niacinamide and its thermal spring water, and describes the formula as fragrance-free. Ceramides are a common barrier-supporting ingredient, and niacinamide is widely used in moisturizers and serums. As always, read the full ingredient list on your own pack, because formulas and packaging can differ by region and version.",
+        "The packaging is a tidy tube or pump-style container depending on the size you buy, which keeps the product cleaner than an open jar. It travels well and is easy to squeeze out the last bit. I like that it avoids dipping fingers into a tub.",
+        "On value it is mid-range. It costs more than basic drugstore lotions but less than many department-store creams, and a little goes a long way. Prices vary by store and sale, so check what is on offer before you buy."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you have normal, combination or sensitive skin, if you want a fragrance-free moisturizer, or if you simply like a light lotion that plays well with sunscreen and makeup. It also pairs nicely with a gentle wash such as the CeraVe Hydrating Facial Cleanser we reviewed, for a calm, simple routine.",
+        "Skip it as your only moisturizer if your skin is very dry, flaky or tight, especially in cold, dry weather. In that case, layer a richer cream on top or pick a thicker formula. Is it worth it? For sensitive and normal skin, yes, and it is easy to rebuy."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply a small amount to clean skin after any serum, spread it over your face and neck, and let it settle for a minute before sunscreen in the morning. At night you can use it alone, or under a richer cream on dry days. If you are layering with niacinamide, such as The Ordinary Niacinamide we reviewed, apply the thinner product first.",
+        "Buy from pharmacies, large beauty retailers or authorized online shops. Very cheap listings on marketplaces are a warning sign for fakes, so check the packaging and batch details. If your skin is reactive, patch test first, since any product can bother someone."
+      ]
+    },
+    {
+      h: "Why I keep rebuying it",
+      p: [
+        "The reason is boring in a good way. It works every time I use it, it does not clash with other products, and it never gives me a surprise reaction. When I travel or my routine falls apart, this is the product I grab because I know what I will get.",
+        "It is also easy to recommend to friends who say they have sensitive skin and do not know where to start. One gentle cleanser, this lotion and a sunscreen make a short routine that is hard to get wrong. It will not please everyone, but for a calm, reliable daily moisturizer, I think it earns its place.",
+        "One practical tip: in very cold weather I add a few drops of a plain facial oil over it at night, and that solves the dryness without changing my morning routine. In summer, the lotion alone is enough, and it never made my skin feel greasy under sunscreen. That flexibility across seasons is a big part of its value."
+      ]
+    }
+  ],
+  verdict: "Our La Roche-Posay Toleriane Double Repair review ends with a clear pick for normal, combination and sensitive skin: light, fragrance-free and reliable. Skip it as your only moisturizer if your skin is very dry.",
+  bestFor: "Sensitive and combination skin, fragrance-free routines, layering under sunscreen."
+},
+{
+  slug: "chanel-coco-mademoiselle-eau-de-parfum",
+  category: "fragrance",
+  brand: "Chanel",
+  name: "Chanel Coco Mademoiselle Eau de Parfum",
+  title: "Chanel Coco Mademoiselle Eau de Parfum Review: All-Day Classic",
+  excerpt: "Chanel Coco Mademoiselle Eau de Parfum review: a polished citrus, rose and patchouli classic that suits work and evening. Elegant, but pricey for what it is.",
+  date: "2026-12-08",
+  rating: 4.5,
+  price: "Luxury price range; check current price in store",
+  hero: "perfume-silver-cap.jpg",
+  gallery: ["perfume-silver-cap.jpg", "perfume-spray.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4, Projection: 4, Value: 3.5, Bottle: 4.5 },
+  specs: {
+    "Fragrance family": "Floral oriental (citrus, rose, patchouli)",
+    Concentration: "Eau de Parfum",
+    "Main notes": "Orange, jasmine, rose, patchouli",
+    Size: "Comes in a few sizes; larger bottles cost less per ml",
+    "Best for": "Office, daytime events, dinners, spring to autumn"
+  },
+  pros: [
+    "Polished, balanced scent that feels classic and easy to wear",
+    "Works for the office and for evenings with a change in spray count",
+    "Good staying power on skin with two or three sprays",
+    "Elegant, simple bottle that looks good on a shelf"
+  ],
+  cons: [
+    "Priced well above most designer fragrances",
+    "Very popular, so it is not a unique signature scent",
+    "Can feel strong in small rooms if you over-spray"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Chanel Coco Mademoiselle Eau de Parfum review looks at one of the best-known modern classics. It opens bright with citrus, moves into a rose and jasmine heart, and settles on a warm patchouli base. It feels feminine and put-together without being sugary, which is a big part of why so many people wear it for years.",
+        "I wore it over a few weeks on workdays and evenings, in mild and cool weather. Below is how it smells, how long it lasts, and who it suits compared with other fragrances we have covered."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is bright and juicy, led by orange, and it fades faster than the rest. Within a few minutes, rose and jasmine come through, and to my nose the heart is smooth and slightly powdery rather than sharp. The patchouli in the base is warm and earthy, but it is soft and clean, not heavy or hippie-ish.",
+        "Compared with the Gucci Bloom Eau de Parfum we reviewed, which is a lush white floral, Coco Mademoiselle feels more polished and a little drier. Compared with YSL Black Opium, it is far less sweet and much more office friendly. It is the kind of scent that smells expensive without announcing itself."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on a mild day, the scent stayed clearly noticeable through a work day and left a soft trace in the evening. Three sprays carried further, and I found that enough for dinner but too much for a small meeting room. Skin type, weather and application change this, so treat my experience as a guide, not a guarantee.",
+        "Projection is good in the first hours and then sits closer to the skin. In hot weather the citrus and patchouli can turn sweeter and heavier, so I save it for spring, autumn and cooler evenings."
+      ]
+    },
+    {
+      h: "A day with it: from morning to night",
+      p: [
+        "In the morning, one or two sprays on the chest give a bright, clean start that people notice only when they stand close. By midday the citrus has faded and the rose and jasmine take over, which is the most polished stage of the scent. In the evening it has settled into a warm, soft patchouli skin scent that feels comforting rather than loud.",
+        "For a dinner or a date I add one extra spray on the back of the neck or on a scarf, and it becomes richer without changing character. That is what makes it so easy to use: you do not need a second bottle for evenings. Wear it under a coat in cool weather and the scent lingers nicely on the fabric into the next day.",
+        "I would avoid wearing it to a gym or a hot, crowded commute, where any rich floral can feel like too much. In those situations a lighter cologne is kinder to the people around you."
+      ]
+    },
+    {
+      h: "Occasions, comparison and where to buy",
+      p: [
+        "It suits offices, daytime events, brunches, dinners and dates. It is versatile and rarely offends, which makes it a safe choice for a gift too. If you want something more daring or sweet, YSL Black Opium is a better pick. If you prefer a fresh, woody scent for a similar level of polish, Bleu de Chanel, which we reviewed, is a different style.",
+        "Buy from department stores, large beauty retailers or authorized online shops. Very cheap listings on marketplaces are a warning sign for fakes, so check the box, batch code and bottle finish. It comes in a few sizes, and larger bottles usually cost less per milliliter."
+      ]
+    },
+    {
+      h: "The bottle, the price and how to wear it",
+      p: [
+        "The bottle is simple and clean, with a clear body, a neat label and a sturdy cap. It feels solid and the spray gives an even mist. On price, this sits in the luxury range, so it is not a bargain scent. If you wear one fragrance often, the bigger bottle is the better buy; if you are unsure, try a sample first.",
+        "A few habits help. Spray on moisturized skin so the scent lasts, avoid rubbing your wrists together because it dulls the opening, and store the bottle in a cool, dark place such as a drawer or its box."
+      ]
+    },
+    {
+      h: "Who Coco Mademoiselle suits",
+      p: [
+        "It tends to suit people who like a classic, balanced floral with a warm base, and who want something elegant that works across situations. If you prefer light citrus colognes or clean aquatic scents, it may feel too rich. If your favorites are dessert-style gourmands, it will feel too dry.",
+        "Because it is so popular, you will sometimes meet someone wearing it. That does not bother me, but if you want something unusual, look elsewhere. Test it on skin for a few hours before buying, and wear fewer sprays than you think you need, especially indoors.",
+        "Is it worth it? If you want one refined, dependable scent for work and evenings and you can afford the price, yes. If value matters most, a cheaper designer floral will get you close, though not the same feeling.",
+        "One more point for first-time buyers: fragrance is personal, and a famous scent will not smell the same on everyone. Spend a few hours with a sample, let the opening settle, and decide based on how it smells after the first hour, since that is how you will wear it most of the time."
+      ]
+    }
+  ],
+  verdict: "Our Chanel Coco Mademoiselle Eau de Parfum review lands on a recommendation for anyone who wants a polished, versatile floral for work and evenings. Skip it if you want something unusual or you are watching your budget.",
+  bestFor: "Office-to-evening wear for fans of classic floral perfumes."
+},
+{
+  slug: "yankee-candle-vanilla-cupcake-wax-melt",
+  category: "home-scents",
+  brand: "Yankee Candle",
+  name: "Yankee Candle Vanilla Cupcake Wax Melt",
+  title: "Yankee Candle Vanilla Cupcake Wax Melt Review: Sweet Truth",
+  excerpt: "Yankee Candle Vanilla Cupcake wax melt review: a sweet, bakery-style vanilla for an electric warmer. Cozy in small rooms, but sugary if you use too much.",
+  date: "2026-12-08",
+  rating: 4,
+  price: "Affordable to mid-range; often on sale, check current price in store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-pour.jpg", "candle-closeup.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 4, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Scented wax melt",
+    "Scent mood": "Sweet, bakery-style vanilla",
+    "Use with": "Electric wax warmer or tealight warmer",
+    "Best for": "Kitchens, bedrooms, small to medium rooms",
+    Size: "Sold as a small pack of melts",
+    Note: "Soft wax that breaks apart by hand; availability can change"
+  },
+  pros: [
+    "Warm, sweet vanilla that makes a room feel cozy",
+    "Wax breaks into small pieces, so a pack lasts a while",
+    "Melts in a warmer with no open flame",
+    "Easy to control the strength by changing how much wax you use"
+  ],
+  cons: [
+    "Sweet scent that some people find too sugary",
+    "Needs a warmer, which is an extra purchase",
+    "Can overpower a small room if you use too much",
+    "Plain packaging that is not very giftable"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Yankee Candle Vanilla Cupcake wax melt review tackles a simple question: does it really smell like a bakery, or is that just marketing? The name promises sweet vanilla and cake frosting, and that is largely what you get. It is a gourmand scent, meant to feel warm, sweet and comforting rather than fresh or clean.",
+        "I used it in an electric warmer in a small kitchen area and in a bedroom over a few evenings. Below I cover the scent, how the wax behaves, how to use it safely and who should buy it."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "To my nose it reads as sweet vanilla with a soft, creamy, cake-like edge. It is not a perfume and it does not smell like a real cupcake from a bakery, but it clearly leans towards sugary baked goods. That is the honest answer to the myth: it smells like a vanilla dessert candle, and it does that job well.",
+        "In a small room it was noticeable shortly after I switched the warmer on. In a larger space it fades faster, so it works best in kitchens, bedrooms and small living areas. Compared with the Yankee Candle Clean Cotton wax melts we reviewed, this is the opposite style: sweet and cozy instead of fresh and airy."
+      ]
+    },
+    {
+      h: "Texture, melt time and cost per hour",
+      p: [
+        "The wax is soft and breaks easily by hand, so you can use a small piece instead of a whole cube. That makes a pack last longer. I use one or two small pieces in a standard electric warmer, and the scent kept going for many hours before it faded.",
+        "Prices vary by store and sale, so check the current price before buying. Because you control how much wax you use, the cost per hour is lower than burning a candle all evening. Exact melt time depends on your warmer and the room, so I will not promise a number."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, heat-safe surface away from children and pets. Add a small piece of wax to the dish, switch on the warmer, and let it melt fully. When the scent fades, pour out the old wax or wipe it with a paper towel while it is still warm, then add a fresh piece.",
+        "Do not leave a warmer running unattended for long periods, and never add water. Start with a small piece, and add more only if you need it. If you change scents, clean the dish first so the old and new fragrances do not mix."
+      ]
+    },
+    {
+      h: "Myth versus truth",
+      p: [
+        "A few common beliefs came up while I tested it. Myth one: a wax melt needs a lot of wax to work. Truth: a small piece is enough in a small room, and more only makes it sweeter, not better. Myth two: the scent is the same strength all night. Truth: it is strongest in the first hours and then softens.",
+        "Myth three: wax melts are always safer than candles. Truth: there is no open flame, which helps, but the warmer still gets hot, so treat it with the same care. And myth four: sweet scents are only for winter. I found it works year round in a small space, though I personally reach for it more in cooler months."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "It is a good fit for anyone who loves sweet, cozy, dessert-like scents, wants a flame-free option for a desk or dorm, or likes to adjust the strength of their home fragrance. If you already enjoyed the Bath & Body Works Sweater Weather wax melt we reviewed, this is a sweeter, more bakery-style choice.",
+        "Skip it if you prefer fresh, clean or floral scents, or if you do not want to buy a warmer. Is it worth it? For a sweet vanilla you can dose carefully, yes. If you find sugary scents overwhelming, try a lighter option instead."
+      ]
+    },
+    {
+      h: "Small details after a few evenings",
+      p: [
+        "A few small things stood out once the novelty wore off. The scent comes across stronger in the first hour and then settles into something softer, so give it time before deciding. A wider, shallow dish throws more scent, while a smaller one gives a gentler aroma.",
+        "Cleanup is easy because the wax stays soft: wipe leftover pools with a paper towel while warm. I would keep a small tray under the warmer to protect furniture, and store the pack sealed and away from heat so the wax does not warp. Replace the piece rather than topping it up, which keeps the fragrance clean.",
+        "I also found it helps to run the warmer for a short time before guests arrive rather than all day. The first hour gives the strongest, sweetest burst, and a room that already smells inviting feels more welcoming. If a sweet scent ever feels too much, open a window for a few minutes and the air clears quickly.",
+        "Because the scent is so sweet, I do not mix it with other strong fragrances in the same room. One scent at a time keeps it pleasant. If you cook often, it can also help soften food smells in a small kitchen, though I would not rely on it as a replacement for ventilation."
+      ]
+    }
+  ],
+  verdict: "Our Yankee Candle Vanilla Cupcake wax melt review ends with a thumbs up for sweet, cozy rooms. Skip it if you want a fresh scent or have no warmer, and use small pieces so it does not turn sugary.",
+  bestFor: "Sweet vanilla fans, kitchens, bedrooms and small rooms."
+},
+
+{
   slug: "neutrogena-hydro-boost-water-gel",
   category: "beauty",
   brand: "Neutrogena",
