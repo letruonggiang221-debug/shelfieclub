@@ -43,6 +43,85 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+  {
+    slug: "dior-sauvage-eau-de-toilette",
+    category: "fragrance",
+    brand: "Dior",
+    name: "Dior Sauvage Eau de Toilette",
+    title: "Dior Sauvage Eau de Toilette Review: Is It Worth It in 2026?",
+    excerpt: "Dior Sauvage Eau de Toilette review: fresh bergamot and pepper over an ambroxan base. Strong projection and easy to wear, but very popular and a bit generic.",
+    date: "2026-12-09",
+    rating: 4,
+    price: "Check current price / 60, 100, 200 ml",
+    hero: "perfume-spray.jpg",
+    gallery: ["perfume-spray.jpg", "perfume-clear.jpg", "perfume-silver-cap.jpg"],
+    videos: [],
+    scores: { Scent: 4, Longevity: 3.5, Projection: 4.5, Value: 3.5, Bottle: 4 },
+    specs: {
+      "Scent family": "Fresh, spicy, woody",
+      "Top notes": "Bergamot, pepper",
+      "Heart notes": "Lavender, Sichuan pepper, geranium",
+      "Base notes": "Ambroxan, cedar, labdanum",
+      Sizes: "60 ml, 100 ml, 200 ml",
+      "Best for": "Daytime, office, casual evenings"
+    },
+    pros: [
+      "Bright, clean opening that most people like straight away",
+      "Strong projection in the first two hours",
+      "Easy to wear in warm and mild weather",
+      "Widely available, so refills and gifts are simple"
+    ],
+    cons: [
+      "So popular that it is not a distinctive signature scent",
+      "Eau de Toilette strength fades faster than the parfum versions",
+      "Ambroxan can feel sharp or loud if you over-spray",
+      "Priced like a designer flagship, not a bargain"
+    ],
+    sections: [
+      {
+        h: "Overview",
+        p: [
+          "This Dior Sauvage Eau de Toilette review starts with the obvious question: why is a fragrance this common still on so many wish lists? The short answer is that it is easy to like. It opens with bright bergamot and a pinch of pepper, then settles into a smooth, woody-amber base built around ambroxan. Nothing about it is difficult, and that is both its strength and its limit.",
+          "Price matters here too. Sauvage sits in the premium designer range, so the real question for most buyers is whether a fresh, safe scent justifies that spend. Below we cover the smell, how long it lasts, who should buy it, and how it stacks up against rivals, so you can decide without blind-buying a full bottle.",
+          "We tested the 100 ml bottle over several weeks of mixed weather, mostly mild days with a few warm ones. We wore it to the office, on weekends and on casual dinners, and compared it with other fresh-spicy picks we have already covered on Shelfie Club, such as the Bleu de Chanel EDP and the Versace Eros EDT."
+        ]
+      },
+      {
+        h: "How it actually smells",
+        p: [
+          "The first ten minutes are the best part. Citrus bergamot and black pepper give a crisp, almost sparkling start that reads as clean rather than sweet. If you spray it on a warm day it feels like a fresh shirt and a cold drink.",
+          "After about fifteen minutes the lavender and geranium soften the pepper, and the ambroxan base begins to show. This is the part people either love or find loud. It smells smooth, slightly salty and woody, with a mineral glow that carries across a room. If you are sensitive to ambroxan, try one spray on a test card before you commit to a full bottle.",
+          "The drydown, a few hours in, is where it gets quieter. The pepper is gone, the citrus has faded, and what remains is a woody, faintly musky skin scent. It is pleasant and clean, but it does not develop much more after that, so do not expect a long, evolving story like you would get from a niche fragrance with many layers."
+        ]
+      },
+      {
+        h: "Longevity and projection",
+        p: [
+          "On skin, with two sprays on the neck and chest in about 25°C weather, we got a strong cloud for the first two hours and a clear scent trail for roughly four to five hours. After that it stayed close to the skin as a soft woody-amber veil. Results will vary with skin type, climate and how many sprays you use.",
+          "Longevity is good, not outstanding. If you want a fragrance that lasts a full workday without a reapplication, spraying clothing lightly (on fabric you know will not stain) helps. For a longer, deeper wear, the parfum versions are the better pick, but they cost more and smell warmer.",
+          "One practical tip: ambroxan can make your nose go blind to a scent after an hour or so. That means you may think it has vanished while people near you still smell it. Ask a friend, or check your sleeve at the end of the day, before you decide it lasts poorly. Sprays on well-moisturized skin also tend to hold longer than on dry skin."
+        ]
+      },
+      {
+        h: "Occasions and comparison",
+        p: [
+          "Sauvage EDT is a daytime and all-purpose fragrance. It works at the office, on dates, and during casual nights out. It is less suited to formal winter evenings, where a richer scent feels more fitting. Because it is so widely worn, you may smell it on others, which matters if you want something unique.",
+          "Compared with Bleu de Chanel EDP, Sauvage is brighter and more pepper-forward, while Bleu feels more refined and drier. Compared with Versace Eros EDT, it is less sweet and less minty. If you want an easy, crowd-pleasing fresh scent, Sauvage is a safe choice. If you want something distinctive, look elsewhere.",
+          "If you already own one or two fresh fragrances, you may not need this one. It overlaps heavily with other blue, spicy-fresh scents, and the differences are small. For a first designer bottle, though, or for someone who wants a reliable go-to that rarely gets a bad reaction, it is a very easy recommendation."
+        ]
+      },
+      {
+        h: "Where to buy and how many sprays",
+        p: [
+          "Buy from an authorized retailer or the brand itself to avoid counterfeits, and check the current price before ordering, since discounts change often. The 60 ml size is enough to find out whether you like it, and the 100 ml size gives better value per milliliter if you are sure.",
+          "Two to three sprays is plenty. One on each side of the neck and one on the chest gives a clear but not overwhelming result. In hot weather or enclosed spaces, drop to two. Store the bottle away from heat and direct sunlight so the top notes stay fresh for longer.",
+          "Finally, consider sampling first. A small decant or a store tester costs far less than a full bottle, and it lets you see how the ambroxan behaves on your own skin. Wear it for a full day, in the conditions you would normally be in, before you decide. Fragrance is personal, and a scent that is great on one person can feel flat or sharp on another."
+        ]
+      }
+    ],
+    verdict: "Is the Dior Sauvage Eau de Toilette worth it? Yes, if you want a fresh, easy, strong-projecting daily scent that people will notice and like. Skip it if you want something rare or very long-lasting for the price.",
+    bestFor: "Daytime wear, office and casual dates, first-time designer fragrance buyers."
+  },
 {
   slug: "marc-jacobs-daisy-edt-winter-layering-guide",
   category: "fragrance",
