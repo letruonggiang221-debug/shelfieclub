@@ -44,6 +44,179 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "cosrx-advanced-snail-mucin-96-power-essence",
+  category: "beauty",
+  brand: "COSRX",
+  name: "COSRX Advanced Snail Mucin 96 Power Essence",
+  title: "COSRX Snail Mucin 96 Power Essence Review: Is It Worth It?",
+  excerpt: "COSRX Snail Mucin 96 Power Essence review: a light, bouncy essence that leaves skin soft and hydrated. Slightly sticky, so use a small amount. Is it worth it?",
+  date: "2026-12-09",
+  rating: 4,
+  price: "Mid-range; often on sale, check current price in store",
+  hero: "serum-shelf.jpg",
+  gallery: ["serum-shelf.jpg", "serum-dropper.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 3.5, Ingredients: 4, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Hydrating essence (step after cleansing)",
+    "Skin type": "Normal, dry, combination, dehydrated",
+    "Key ingredient": "Snail secretion filtrate, as stated by the brand",
+    Texture: "Light, watery-gel with a stretchy, slightly sticky feel",
+    Fragrance: "Very faint, close to none in my experience",
+    "Best for": "Daily hydration, layering under moisturizer",
+    Note: "Not suitable if you have a known snail or mollusc allergy"
+  },
+  pros: [
+    "Lightweight essence that sinks in without a heavy film",
+    "Skin feels soft, bouncy and hydrated after a few minutes",
+    "Layers easily under moisturizer, sunscreen and makeup",
+    "Simple step that fits into almost any routine"
+  ],
+  cons: [
+    "Slightly sticky if you use more than a few drops",
+    "The stretchy texture is not for everyone",
+    "Not vegan, and unsuitable if you avoid animal-derived products",
+    "Will not replace a moisturizer on very dry skin"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This COSRX Advanced Snail Mucin 96 Power Essence review answers the question I get most from friends: is this famous snail essence actually worth buying, or is it just a trend? The brand describes it as a lightweight essence built around snail secretion filtrate, designed to hydrate and leave skin feeling soft and smooth. It sits after cleansing and before moisturizer, which makes it very easy to add to any routine.",
+        "I tested it as part of my daily routine, morning and night, and I filmed my on-camera thoughts for our video. Below I cover the texture, how it feels over time, how it compares with other products we have reviewed, and who I think should buy it."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The first thing you notice is the texture. It is a clear, watery gel that becomes a little stretchy when you press your fingers together and pull them apart. That is normal for this kind of formula, and it can feel odd at first. On the skin it spreads easily, and a few drops cover the whole face.",
+        "Right after applying, there is a light tacky feel, similar to a hydrating toner or a gel mask. After a few minutes it settles into a soft, cushioned finish. If you use too much, it stays sticky longer, so I now use a small amount and pat it in rather than rub. Compared with the Neutrogena Hydro Boost Water Gel we reviewed, this feels more tacky but also more cushioned, while the water gel feels cooler and airier."
+      ]
+    },
+    {
+      h: "How my skin felt after a few weeks",
+      p: [
+        "After a few weeks my skin felt more comfortable and bouncy, especially in the evening when it usually looks a bit dull and tight. I noticed that makeup sat more smoothly on top of it and that my cheeks felt less rough in the morning. I would describe the effect as supportive hydration, nothing more dramatic than that.",
+        "I did not see a major change in dark spots or texture, and I would not expect a hydrating essence to do that. If a brand or an influencer promises to fix or erase skin concerns with one product, be careful. What this essence does well is make a basic routine feel more hydrating and more pleasant, and that is a real benefit when your skin gets dry in winter."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "The brand highlights snail secretion filtrate as the main ingredient and describes the formula as lightweight. Always read the full ingredient list on your own pack, because formulas and packaging can differ by region and version. Since it is animal-derived, it is not a fit for vegan routines, and anyone with a snail or mollusc allergy should avoid it.",
+        "The packaging is a simple bottle with a dropper-style or pump-style applicator, depending on the version you buy. It is easy to control the amount, and it keeps the formula cleaner than a jar. It is also light enough to throw in a travel bag.",
+        "On value, it sits in the middle: more than a basic toner, but less than many department-store essences. A small amount goes a long way, so a bottle lasts a good while. Prices change by store and sale, so check what is on offer before you buy."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if your skin feels dry, tight or dehydrated, if you like a layered routine, or if you want a simple hydrating step that works under sunscreen and makeup. It pairs well with a gentle wash such as the CeraVe Hydrating Facial Cleanser we reviewed, followed by a light moisturizer like the La Roche-Posay Toleriane Double Repair.",
+        "Skip it if you dislike sticky or stretchy textures, if you avoid animal-derived ingredients, or if your skin is very oily and you prefer a matte feel. If your skin is very dry, treat it as a hydrating base and finish with a richer cream, because an essence alone will not seal in moisture. Is it worth it? For most normal, dry and combination skin types, yes."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "After cleansing, put a few drops in your palm or on your fingertips and press it into slightly damp skin. Wait a minute, then apply moisturizer, and sunscreen in the morning. If you also use The Ordinary Niacinamide we reviewed, apply the thinner product first and let each layer settle. Patch test first, since any product can bother sensitive skin.",
+        "Buy from pharmacies, large beauty retailers or the brand's official shop. Very cheap listings on marketplaces are a warning sign for fakes, so check packaging, batch details and seller reviews before you pay."
+      ]
+    },
+    {
+      h: "My final take after daily use",
+      p: [
+        "I like this essence more than I expected. It is not magic, but it is pleasant, easy to use and consistent, and it makes my moisturizer work better. The sticky feel is the main trade-off, and once I learned to use fewer drops it stopped bothering me.",
+        "If you are curious about snail essence and want an easy, well-known place to start, this is a sensible choice. Start with a small amount, give it a few weeks, and judge it by how your skin feels rather than by promises."
+      ]
+    }
+  ],
+  verdict: "Our COSRX Snail Mucin 96 Power Essence review ends with a yes for dry, dehydrated and normal skin: light, bouncy and easy to layer. Skip it if you hate sticky textures or avoid animal-derived ingredients.",
+  bestFor: "Dry and dehydrated skin, layered routines, winter hydration."
+},
+{
+  slug: "woodwick-fireside-wax-melts",
+  category: "home-scents",
+  brand: "WoodWick",
+  name: "WoodWick Fireside Wax Melts",
+  title: "WoodWick Fireside Wax Melts Review: A Cozy Gift Idea Worth Buying?",
+  excerpt: "WoodWick Fireside wax melts review: a warm, woody, smoky-leaning scent for an electric warmer. Cozy and giftable, but strong in small rooms. Worth it?",
+  date: "2026-12-09",
+  rating: 4,
+  price: "Mid-range; often sold in gift sets, check current price in store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-tray.jpg", "candle-dark.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 4, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Scented wax melts",
+    "Scent mood": "Warm, woody, smoky-leaning, cosy evening",
+    "Use with": "Electric wax warmer or tealight warmer",
+    "Best for": "Living rooms, bedrooms, winter evenings, gifting",
+    Note: "Availability and pack contents can change by store and season"
+  },
+  pros: [
+    "Warm, woody scent that suits cold evenings",
+    "Wax breaks into small pieces, so you control the strength",
+    "No open flame when used in an electric warmer",
+    "Tidy packaging that looks good as a small gift"
+  ],
+  cons: [
+    "Strong in small rooms if you use too much wax",
+    "Needs a warmer, which is an extra purchase",
+    "Smoky-leaning notes will not suit everyone",
+    "Costs more per melt than basic supermarket wax"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This WoodWick Fireside wax melts review looks at a product that keeps showing up in winter gift guides: is it a thoughtful present, or just a nice box? WoodWick is best known for its crackling wooden-wick candles, and these melts are the flame-free way to get a similar cosy mood in a warmer. The name promises a fireside evening, and that is the feeling the scent aims for.",
+        "I tested the melts in an electric warmer in a living room and a bedroom over several evenings. Below I cover the scent, how far it travels, how to use it, and who I would buy it for."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "To my nose the scent reads as warm and woody with a soft, smoky edge, like a cosy room after a fire has died down. It is not a campfire in a bottle, and it is not harsh. Scent is personal, so I describe it only as how it felt to me: calm, comforting and a little dark, which suits winter much more than summer.",
+        "In a medium living room one or two pieces were enough to fill the space within about half an hour, and the scent stayed noticeable across the room. In a small bedroom I used less, because a full piece became too strong for me. That is the main lesson: start with a small amount and add more only if you need it. Compared with the sweeter Bath & Body Works Sweater Weather wax melt we reviewed, this is darker and less sugary."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "How long a melt lasts depends on your warmer, the room and how much wax you use, so I will not quote a fixed number of hours. In my use, a small piece gave several hours of scent in the evening before it faded, and the same wax could often be reused another night before it went quiet. When the scent is gone, you can remove the wax and add a fresh piece.",
+        "On cost, these are not the cheapest melts on the shelf, but breaking each cube into smaller pieces stretches a pack well. Compared with the Yankee Candle Vanilla Cupcake melts we reviewed, I found the price similar for the amount of use, with this one feeling a little more premium in presentation."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place one small piece, or part of a segment, in a clean warmer and keep it on a stable surface away from children and pets. Never leave a warmer unattended, and follow the safety guidance on the pack. When the scent weakens, let the wax cool, remove it and start again with fresh wax.",
+        "Keep the room ventilated and avoid overfilling the dish. If you like a stronger scent, use a larger room or a warmer with a bigger dish instead of piling in more wax. A tealight warmer is gentler than an electric one, so choose based on how strong you want the scent to be."
+      ]
+    },
+    {
+      h: "Who it is for (and as a gift)",
+      p: [
+        "These make a good gift for someone who likes cosy, woody scents, who already owns a warmer, or who likes candles but wants a flame-free option. Pair them with a simple warmer for a ready-to-use present. Because scent is personal, I would avoid buying them for someone whose taste you do not know, especially if they prefer fresh or floral rooms.",
+        "Skip them if you dislike smoky or woody scents, if you live in a very small space, or if you want something fresh and clean. In that case, a lighter option such as the Yankee Candle Clean Cotton wax melts we reviewed is a safer pick. For gifting to a cosy-scent fan, I think these are a strong choice."
+      ]
+    },
+    {
+      h: "My final take",
+      p: [
+        "I like these more than I expected for a dark, woody scent. They feel right in the evening, they are easy to control, and the packaging looks good enough to give as a present. The main trade-offs are strength in small rooms and the extra cost of a warmer if you do not have one.",
+        "Buy from authorized retailers or the brand's own shop and be careful with very cheap listings that may be fakes or old stock. Used in small amounts, this is a warm, comforting scent that does its job.",
+        "One practical tip from my own use: warm the wax in the room where you will actually spend the evening, and open a window for a few minutes before you start so the air is fresh. A scent always smells stronger in a closed, stuffy room. I also like to switch the warmer on about half an hour before guests arrive, then turn it down or off once the room smells right, which keeps the scent welcoming instead of overwhelming.",
+        "If you are building a small gift set, I would pair these melts with a plain warmer and a simple card that says how to use a small piece first. That makes the present feel considered, and it avoids the common mistake of a new user melting a whole pack at once and deciding they dislike the scent. Is it worth it? For the right person, yes, and I would happily give it again."
+      ]
+    }
+  ],
+  verdict: "Our WoodWick Fireside wax melts review ends with a recommendation for cosy-scent fans and gift buyers: warm, easy to control and nicely packaged. Skip it for tiny rooms or if you prefer fresh, clean scents.",
+  bestFor: "Cosy winter evenings, gifting, living rooms, flame-free scenting."
+},
+
+{
   slug: "la-roche-posay-toleriane-double-repair-moisturizer",
   category: "beauty",
   brand: "La Roche-Posay",
