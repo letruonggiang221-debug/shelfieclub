@@ -44,6 +44,90 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "marc-jacobs-daisy-edt-winter-layering-guide",
+  category: "fragrance",
+  brand: "Marc Jacobs",
+  name: "Marc Jacobs Daisy Eau de Toilette",
+  title: "Marc Jacobs Daisy EDT in Winter: Layering and Wear Guide",
+  excerpt: "Is Marc Jacobs Daisy EDT worth wearing in winter? Our guide covers cold-weather wear, simple layering ideas and when this light floral works as a gift.",
+  date: "2026-12-09",
+  rating: 4,
+  price: "$90 – $120 / 100 ml",
+  hero: "marc-jacobs-daisy.jpg",
+  gallery: ["marc-jacobs-daisy.jpg", "perfume-spray.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 3, Projection: 3.5, Value: 4, Bottle: 5 },
+  specs: {
+    "Scent family": "Floral – fruity",
+    Concentration: "Eau de Toilette",
+    "Best season": "Spring and summer, but wearable in winter with the right approach",
+    "Winter rating": "Soft and bright; needs more sprays in the cold",
+    "Layering with": "Vanilla or musk body lotion, soft woody scents",
+    "Best for": "Daytime, casual winter outfits, gifting"
+  },
+  pros: [
+    "Bright, clean floral that lifts a grey winter day",
+    "Easy to layer with a plain vanilla or musk body lotion",
+    "Light enough for the office and close quarters",
+    "The daisy-topped bottle makes a charming gift"
+  ],
+  cons: [
+    "Fades faster than heavier perfumes in cold weather",
+    "Not a cosy, dark winter scent on its own",
+    "Needs more sprays in winter, which uses the bottle faster",
+    "Strawberry-floral sweetness will not suit everyone"
+  ],
+  sections: [
+    {
+      h: "Overview: can a spring floral work in winter?",
+      p: [
+        "Our first Marc Jacobs Daisy EDT review covered the scent itself, so this guide asks a different question: does this light, fruity-floral eau de toilette still work when the weather turns cold? Most people reach for heavy vanilla, amber and wood in winter, and Daisy is none of those. It is bright, fresh and a little playful. That makes it a surprising but useful choice when everything around you is grey and heavy.",
+        "I wore it through several cold days, at work, on the commute and for evenings out, both on its own and layered with simple body products. Below I share what worked, what did not, and when I would pick something else instead."
+      ]
+    },
+    {
+      h: "How Daisy behaves in cold weather",
+      p: [
+        "Cold air and dry skin both shorten how long a fragrance lasts, and a lighter eau de toilette like Daisy shows this quickly. On a cool day I found the scent softer and closer to the skin than in warm weather, and it faded sooner. That is not a flaw in the perfume, it is how light florals behave, but you should expect it.",
+        "My fix was simple: moisturize first and add one or two extra sprays on the chest or the inside of the elbows. Warm areas help release the scent, and a lightly moisturized skin holds it longer. Do not expect it to project across a room in winter. Think of it as a soft, personal scent that people notice when they stand close."
+      ]
+    },
+    {
+      h: "Simple layering ideas",
+      p: [
+        "Layering is the best way to make Daisy feel at home in winter. The simplest option is an unscented or lightly vanilla body lotion underneath: it keeps skin moisturized and gives the floral a slightly warmer, softer base. A soft musk lotion works in a similar way. Keep the lotion quiet, because a very strong body product will fight the perfume instead of supporting it.",
+        "I would avoid layering Daisy with another heavy fragrance. Mixing two loud scents often turns muddy, and it is hard to know which one people are smelling. If you want more warmth, put the lotion underneath and spray Daisy on top, or wear a soft woody scent on your scarf or coat and Daisy on your skin. Test any combination on one wrist first and give it an hour before you decide."
+      ]
+    },
+    {
+      h: "Longevity and projection in winter",
+      p: [
+        "For me, longevity in winter was modest, in line with its rating of 3 out of 5. With two or three sprays, I could smell it for a few hours on my clothes and skin, then it became very faint. A top-up before an evening out is normal and perfectly fine with a lighter scent like this.",
+        "Projection stays soft. In an office or a cafe, it is polite and pleasant rather than loud, which I count as a plus when people sit close together in winter. If you want a scent that announces you from across a room, look at a richer parfum instead. Compared with the Gucci Bloom we reviewed, Daisy is lighter and fruitier, while Bloom feels more lush and white-floral."
+      ]
+    },
+    {
+      h: "Occasions, gifting and who should buy it",
+      p: [
+        "Daisy works well for daytime winter wear: work, shopping, lunch with friends, and casual holiday gatherings. It is a safe, cheerful gift because the scent is friendly and the bottle looks lovely wrapped. If the person usually wears sweet gourmand or dark scents, however, choose something richer, such as the Chanel Coco Mademoiselle we reviewed.",
+        "Buy it if you like fresh, fruity florals and want one light scent that carries you from spring into the cold months. Skip it if you want a deep, long-lasting winter signature or a strong scent trail. Is it worth it in winter? As a second, lighter scent in your collection, yes. As your only cold-weather perfume, probably not."
+      ]
+    },
+    {
+      h: "How to wear it and where to buy",
+      p: [
+        "Apply to moisturized skin on the wrists, neck and chest, and avoid rubbing your wrists together, which can dull the opening. In winter, spray under a scarf or collar where body heat helps the scent bloom gently. Keep the bottle away from heat and sunlight, as for any perfume, so it lasts through the seasons.",
+        "Buy from authorized retailers, department stores or the brand's official shop. Prices vary by store and sale, so compare before you buy, and be careful with very cheap listings, which can be fakes. A tester or small sample is a good way to check how it smells on your skin in cold weather before you commit.",
+        "One last habit that helped me: I keep a small travel spray in my bag for the cold months and top up once in the afternoon. Heavy coats, scarves and indoor heating all change how a scent carries, so what smells strong on a warm morning can disappear by lunch outdoors. A single extra spray on a scarf, away from delicate fabrics, is often enough to bring it back without making the scent too sweet for the people sitting next to you.",
+        "If you already own a heavier winter perfume, think of Daisy as the lighter option for days when you want something cheerful. Alternating between the two keeps your nose from getting used to one scent, and it makes each bottle last longer. That is a practical reason to own a light floral even in December."
+      ]
+    }
+  ],
+  verdict: "Our Marc Jacobs Daisy EDT winter guide ends with a qualified yes: a bright, soft floral that works best as a daytime or second scent in the cold. Skip it if you want a strong, long-lasting winter perfume.",
+  bestFor: "Daytime winter wear, layering with light body lotions, gifting."
+},
+
+{
   slug: "cosrx-advanced-snail-mucin-96-power-essence",
   category: "beauty",
   brand: "COSRX",
