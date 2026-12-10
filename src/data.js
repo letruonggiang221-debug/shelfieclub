@@ -43,6 +43,282 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+{
+  slug: "paulas-choice-skin-perfecting-2-bha-liquid-exfoliant",
+  category: "beauty",
+  brand: "Paula's Choice",
+  name: "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant",
+  title: "Paula's Choice 2% BHA Liquid Exfoliant Review: Worth It?",
+  excerpt: "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant review: a leave-on exfoliant for clogged-looking pores and rough texture. Gentle if used slowly.",
+  date: "2026-12-10",
+  rating: 4,
+  price: "Premium; check current price in store",
+  hero: "serum-dropper.jpg",
+  gallery: ["serum-dropper.jpg", "serum-shelf.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 4, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Leave-on liquid exfoliant (BHA / salicylic acid)",
+    "Skin type": "Oily, combination, normal; use carefully on dry or sensitive skin",
+    "Key ingredient": "Salicylic acid, as stated in the product name",
+    Texture: "Thin, watery liquid that absorbs quickly",
+    Fragrance: "Brand describes it as fragrance-free",
+    "Best for": "Rough texture, clogged-looking pores, dull-looking skin",
+    Note: "Use sunscreen daily and patch test first"
+  },
+  pros: [
+    "Thin, watery texture that sinks in fast with no sticky film",
+    "Skin looks smoother and clearer-looking after a few weeks of careful use",
+    "Easy to add to a routine as one extra step after cleansing",
+    "Fragrance-free formula that does not add any scent to a routine"
+  ],
+  cons: [
+    "Can cause dryness or tingling if you use it too often",
+    "Sits in the premium price bracket",
+    "Needs daily sunscreen, which is an extra rule to follow",
+    "Not a quick fix: results build slowly"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant review answers a question I see in almost every skincare group: is the famous leave-on exfoliant worth the money, or is it just a clever name on a bottle? The product is a watery liquid built around salicylic acid, a beta hydroxy acid, which the brand positions as a way to help skin look smoother and pores look less clogged. It goes on after cleansing and stays on the skin, with no rinsing.",
+        "I tested it slowly in my own routine over several weeks, because exfoliating acids are the one product type where going too fast usually backfires. Below I cover the texture, how my skin responded, how it compares with other products we have reviewed, and who I think should buy it."
+      ]
+    },
+    {
+      h: "Texture and first impressions",
+      p: [
+        "The liquid is thin, almost like water, and it spreads without any effort. I apply it with a cotton pad or with clean fingers, and it absorbs within a minute or so. There is no sticky feel and no heavy film, which makes it very easy to layer. Compared with the COSRX Snail Mucin essence we reviewed, which leaves a cushioned, slightly tacky finish, this one feels clean and dry as soon as it settles.",
+        "On the very first use I felt a faint tingle around the sides of my nose, which is common with acids and which I treated as a signal to slow down. The brand describes the formula as fragrance-free, and I did not notice any scent, which I count as a real plus for a product you apply close to the nose and eyes."
+      ]
+    },
+    {
+      h: "How my skin felt after a few weeks",
+      p: [
+        "I started with two evenings a week and only moved up when my skin felt calm. After a few weeks my forehead and nose looked smoother and a little clearer-looking, and makeup sat more evenly over areas that are usually rough. I would describe the effect as polishing rather than dramatic. It did not erase anything, and I would be suspicious of any product that promises to.",
+        "The trade-off is dryness. In winter, when my skin is already less comfortable, using it too often left my cheeks tight. When I cut back and followed it with a plain moisturizer, the problem went away. If you are new to acids, think of this as a product to earn your way into, not a daily habit from day one."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "The key ingredient is salicylic acid, which is stated right in the product name. Formulas, strengths and packaging can differ by region and version, so read the full ingredient list on the pack you buy and check the brand's guidance on how often to use it. If you have a known sensitivity to salicylates, or you are pregnant or nursing, speak to a qualified professional before using any acid.",
+        "The bottle is simple and practical, and the opening lets you control the amount. It keeps the formula protected and travels well. On value, it sits in the premium bracket, but you only need a thin layer and a bottle lasts a long time, so the cost per use is lower than the price suggests. Prices change by store and sale, so compare before you buy."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if your skin is oily, combination or normal and you struggle with rough texture, clogged-looking pores or a dull look. It fits well after a gentle wash such as the CeraVe Hydrating Facial Cleanser we reviewed, followed by a light moisturizer like the La Roche-Posay Toleriane Double Repair.",
+        "Skip it if your skin is very dry, easily irritated or currently reacting, if you will not wear sunscreen every morning, or if you already use several other strong actives. If you want a gentler step first, the Neutrogena Hydro Boost Water Gel we reviewed is a hydrating option with no exfoliating action. Is it worth it? For oily and combination skin that tolerates acids, yes."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "After cleansing, apply a thin layer to dry skin, avoiding the eye area and any broken or irritated skin. Start with two evenings a week, then raise the frequency only if your skin stays comfortable. Follow with moisturizer, and use sunscreen every morning, since acids can make skin more sensitive to the sun. If you also use The Ordinary Niacinamide we reviewed, apply them at different times of day at first rather than layering both on the same night.",
+        "Always patch test first and stop if you feel burning, swelling or lasting redness. Buy from authorized retailers, pharmacies or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock."
+      ]
+    },
+    {
+      h: "My final take after several weeks",
+      p: [
+        "I like this exfoliant more than I expected. It is not exciting to use, and that is a good thing: it is a quiet, reliable step that makes my skin feel and look more even over time. The main risk is overuse, and once I learned to respect that, it fit smoothly into my evening routine.",
+        "If you are curious about leave-on exfoliants and want a well-known, fragrance-free place to start, this is a sensible choice. Go slowly, protect your skin from the sun, and judge it by how your skin looks after a month rather than after one night."
+      ]
+    }
+  ],
+  verdict: "Our Paula's Choice 2% BHA Liquid Exfoliant review ends with a yes for oily and combination skin: light, fast-absorbing and effective when used slowly. Skip it if your skin is very dry or easily irritated.",
+  bestFor: "Oily and combination skin, rough texture, a smoother-looking finish."
+},
+{
+  slug: "lancome-la-vie-est-belle-eau-de-parfum",
+  category: "fragrance",
+  brand: "Lancôme",
+  name: "Lancôme La Vie Est Belle Eau de Parfum",
+  title: "Lancôme La Vie Est Belle EDP Review: Still Worth Buying?",
+  excerpt: "Lancôme La Vie Est Belle EDP review: a sweet, gourmand-leaning floral with a soft vanilla feel. Long-wearing and giftable, but too sweet for some. Worth it?",
+  date: "2026-12-10",
+  rating: 4,
+  price: "Premium; check current price in store",
+  hero: "perfume-black-gold.jpg",
+  gallery: ["perfume-black-gold.jpg", "perfume-spray.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 4.5, Projection: 4, Value: 3.5, Bottle: 4 },
+  specs: {
+    "Scent family": "Floral, gourmand-leaning, sweet",
+    Concentration: "Eau de Parfum",
+    "Best season": "Autumn and winter, fine in cool spring evenings",
+    "Scent mood": "Warm, sweet, soft and feminine",
+    "Brand description": "Iris, patchouli and a sweet, vanilla-like gourmand feel",
+    "Best for": "Evenings, cold-weather wear, gifting"
+  },
+  pros: [
+    "Warm, sweet and comforting scent that suits cold weather",
+    "Lasts well on skin and clothes with just a few sprays",
+    "Easy to wear and easy to gift to someone who likes sweet scents",
+    "Polished, well-known bottle that looks good on a dresser"
+  ],
+  cons: [
+    "Sweetness can feel heavy in hot or stuffy rooms",
+    "Strong enough that overspraying becomes tiring",
+    "So popular that it can feel familiar rather than unique",
+    "Sits in the premium price bracket"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Lancôme La Vie Est Belle Eau de Parfum review looks at one of the best-known sweet florals on the shelf: is it still worth buying now that so many people wear it, or has it become too common? The brand presents it as a floral built around iris and patchouli, softened by a sweet, vanilla-like gourmand feel. I would describe it the same way, in my own words: warm, soft and unmistakably sweet.",
+        "I wore it over several weeks in cool weather, at work, on weekends and for evenings out. Below I cover how it smells, how long it lasts, how it compares with other fragrances we have reviewed, and who I think should buy it."
+      ]
+    },
+    {
+      h: "How it smells on skin",
+      p: [
+        "The opening feels bright and slightly powdery for a few minutes, and then the sweetness arrives. It never turns sharp or sour for me. After the first hour it settles into a soft, creamy, almost dessert-like warmth, with a gentle floral shape underneath. Scent is personal and skin changes everything, so treat this as how it felt to me rather than a fixed description.",
+        "Compared with the Chanel Coco Mademoiselle we reviewed, which feels more polished and citrus-lit, La Vie Est Belle is plainer and cosier. Compared with the Gucci Bloom, which is lush and white-floral, it is sweeter and less green. If you like comforting scents that smell like a soft knitted sweater, this is firmly in that territory."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "Longevity is the strongest point. With three sprays on clothes and skin, I could still smell it after a long workday, and it often lingered on a scarf the next morning. That fits its rating of 4.5 out of 5 in our scorecard. Results depend on skin, weather and how many sprays you use, so I describe this as my own experience, not a promise.",
+        "Projection is clearly noticeable without being loud, and I found two or three sprays enough in an office. More than that and the sweetness fills a small room quickly, which can tire both you and the people near you. In hot weather I would reduce the sprays even more."
+      ]
+    },
+    {
+      h: "Bottle, price and value",
+      p: [
+        "The bottle is elegant and recognizable, and it looks lovely as a gift. The spray gives a fine, even mist. On price, it is in the premium bracket, but it lasts well enough that a small amount goes a long way, which improves the cost per wear. Prices change by store, size and sale, so compare before you buy.",
+        "For comparison, the Marc Jacobs Daisy we reviewed is lighter, fruitier and easier on the budget, but it fades faster. If you want something that stays with you for the whole evening, La Vie Est Belle gives more staying power for the money."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you love sweet, warm, comforting scents, want a fragrance for autumn and winter, or need a gift for someone who enjoys gourmand florals. It also works well as a reliable everyday scent if you like to wear one signature perfume.",
+        "Skip it if you prefer fresh, clean or green scents, if you work in a small shared space, or if you dislike anything that smells like dessert. In that case, a lighter option such as the Marc Jacobs Daisy EDT we reviewed is a better match. Is it worth it? For sweet-scent lovers, yes, and for gifting it is a safe, popular choice."
+      ]
+    },
+    {
+      h: "How to wear it and where to buy",
+      p: [
+        "Spray on moisturized skin at the neck and chest, and one spray on a scarf or collar in winter, away from delicate fabrics. Avoid rubbing your wrists together, which can dull the opening. Keep the bottle away from heat and direct sunlight so it lasts longer.",
+        "Buy from authorized retailers, department stores or the brand's official shop. Very cheap listings can be fakes, so check the packaging, batch details and seller reviews. A tester or small sample is a good way to see how the sweetness behaves on your own skin before you commit to a full bottle."
+      ]
+    },
+    {
+      h: "When I reach for it (and when I do not)",
+      p: [
+        "I reach for La Vie Est Belle on cool evenings, for dinners, and on days when I want to feel a little dressed up without wearing anything loud. It sits well with knitwear, coats and scarves, and the sweetness feels natural in cold air. It also works for a relaxed weekend, because the scent is friendly rather than formal.",
+        "I do not reach for it on hot days, in crowded trains or before a workout, because sweet scents can turn heavy when the temperature rises. If you live somewhere warm all year, keep it for air-conditioned evenings and use a lighter fragrance the rest of the time. A small travel spray is handy for topping up after a long day, but one extra spray is usually plenty.",
+        "It also layers politely with a plain, unscented body lotion, which helps the scent last a little longer on dry winter skin. I would avoid pairing it with another strongly scented product, since the sweetness can pile up quickly and turn heavy rather than cosy."
+      ]
+    },
+    {
+      h: "My final take",
+
+      p: [
+        "I enjoyed wearing this more than I expected. It is not the most original perfume I have tried, and I do not think it needs to be: it is warm, easy and well made, and it gives a comforting feel on cold days. The only real risk is overspraying.",
+        "If you want a sweet, long-lasting fragrance that is easy to love and easy to gift, this is a sensible pick. Try it on your skin first, use fewer sprays than you think you need, and decide after a full day of wear."
+      ]
+    }
+  ],
+  verdict: "Our Lancôme La Vie Est Belle EDP review ends with a yes for sweet-scent lovers: warm, long-wearing and easy to gift. Skip it if you prefer fresh scents or share a small, warm space.",
+  bestFor: "Autumn and winter wear, evenings, gifting, sweet gourmand fans."
+},
+{
+  slug: "glade-wax-melts-cashmere-woods",
+  category: "home-scents",
+  brand: "Glade",
+  name: "Glade Wax Melts Cashmere Woods",
+  title: "Glade Wax Melts Cashmere Woods Review: Soft, Cosy, Worth It?",
+  excerpt: "Glade Wax Melts Cashmere Woods review: a soft, woody, cosy scent for an electric warmer. Easy to control and budget-friendly, but mild in big rooms. Worth it?",
+  date: "2026-12-10",
+  rating: 4,
+  price: "Budget to mid-range; check current price in store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-block.jpg", "candle-dark.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 3.5, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Scented wax melts",
+    "Scent mood": "Soft, woody, cosy, comforting",
+    "Use with": "Electric wax warmer or tealight warmer",
+    "Best for": "Bedrooms, small living rooms, winter evenings",
+    Note: "Availability and pack contents can change by store and season"
+  },
+  pros: [
+    "Soft, woody scent that feels calm rather than harsh",
+    "Small pieces make it easy to control the strength",
+    "Friendly price makes it easy to try without risk",
+    "No open flame when used in an electric warmer"
+  ],
+  cons: [
+    "Scent can feel mild in a large open room",
+    "Needs a warmer, which is an extra purchase",
+    "Fades faster than premium wax melts",
+    "Basic packaging that is less giftable than premium brands"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Glade Wax Melts Cashmere Woods review looks at a simple question: can an affordable wax melt give you a cosy, expensive-feeling home scent? Glade is a household name in home fragrance, and the name of this scent promises something soft and woody, like a warm knit sweater in a quiet room. I wanted to know whether it delivers that mood in real life.",
+        "I tested it in an electric warmer in a bedroom and a small living room over several evenings. Below I cover the scent, how far it travels, how to use it, how it compares with other melts we have reviewed, and who I think should buy it."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "To my nose the scent is soft, smooth and gently woody, with a calm, comforting feel rather than a sharp or smoky one. It is not a heavy fireplace scent, and it is not sugary. Scent is personal, so I describe it only as how it felt to me: quiet, clean-leaning and cosy, which suits winter evenings well.",
+        "In a small bedroom one small piece was enough to give a pleasant background scent within about half an hour. In a larger living room it felt milder, and I needed two pieces to notice it from across the room. Compared with the WoodWick Fireside melts we reviewed, which are darker and stronger, this one is gentler and easier to live with. Compared with the sweeter Bath & Body Works Sweater Weather melt, it is less sugary and more woody."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "How long a melt lasts depends on your warmer, the room and how much wax you use, so I will not quote a fixed number of hours. In my use, a small piece gave a few hours of scent in the evening before it faded, and a second evening was usually weaker. Because the pieces are small and the price is friendly, topping up with fresh wax feels painless.",
+        "On cost, this is one of the easier ways to scent a room without a big spend. Compared with the Yankee Candle Vanilla Cupcake melts we reviewed, I found it similar or cheaper per evening, with a lighter scent that does not last quite as long. If you want a strong, long-lasting throw, a premium melt will do better. If you want a mild, pleasant background scent, this is good value."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place one small piece, or part of a segment, in a clean warmer and keep it on a stable surface away from children and pets. Never leave a warmer unattended, and follow the safety guidance on the pack. When the scent weakens, let the wax cool, remove it and add fresh wax.",
+        "Keep the room ventilated and avoid overfilling the dish. For a larger room, use a warmer with a bigger dish or place the warmer in the middle of the space instead of in a corner. A tealight warmer is gentler than an electric one, so choose based on how strong you want the scent."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "These are a good fit for anyone who likes soft, calm woody scents, wants an affordable winter refresh, or is trying wax melts for the first time. They are also a sensible choice for a bedroom or a small living space, where a stronger melt could feel too much.",
+        "Skip them if you want a strong, long-lasting scent in a big room, or if you like bold smoky or sweet gourmand scents. In that case, a richer option such as the WoodWick Fireside melts we reviewed is a better pick. For a quiet, cosy background scent at a friendly price, I think these are a smart buy."
+      ]
+    },
+    {
+      h: "Tips to get more from a small piece",
+      p: [
+        "Because this scent is mild, placement matters. I got the best result by putting the warmer on a shelf at about chest height, away from a draught, in the room where I spend the evening. A warmer on the floor or near an open window loses the scent quickly. Closing the door for the first half hour helps the scent build, and you can open it again once the room smells right.",
+        "Break a segment in half rather than using a whole one, and see how it feels before adding more. If the scent fades, stir nothing and add nothing: simply let the wax cool, remove it and start fresh. I also like to clean the dish between scents with a paper towel while the wax is still warm, so the next scent stays true.",
+        "If you like a stronger result, pair a mild melt like this one with a slightly bigger warmer, or use two pieces in a room that is open to the hallway. That keeps the cost low while giving the scent more reach, and it avoids the headache that comes from overloading a small room with a very strong wax."
+      ]
+    },
+    {
+      h: "My final take",
+
+      p: [
+        "I like these more than I expected for a budget-friendly melt. They do not try to be dramatic, and that is exactly why they work in a bedroom or a small living room: the scent is soft, easy to control and easy to switch off when you have had enough.",
+        "Buy from authorized retailers or the brand's own shop and be careful with very cheap listings that may be old stock. Used in small amounts, this is a calm, comforting scent that does its job and keeps the cost low."
+      ]
+    }
+  ],
+  verdict: "Our Glade Wax Melts Cashmere Woods review ends with a recommendation for small rooms and budget buyers: soft, woody and easy to control. Skip it if you want a strong, long-lasting scent in a large room.",
+  bestFor: "Bedrooms, small living rooms, budget-friendly winter scenting."
+},
+
   {
     slug: "dior-sauvage-eau-de-toilette",
     category: "fragrance",
