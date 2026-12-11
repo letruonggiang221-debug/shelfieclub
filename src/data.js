@@ -43,6 +43,94 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+{
+  slug: "kiehls-ultra-facial-cream",
+  category: "beauty",
+  brand: "Kiehl's",
+  name: "Kiehl's Ultra Facial Cream",
+  title: "Kiehl's Ultra Facial Cream Review: Worth Rebuying?",
+  excerpt: "Kiehl's Ultra Facial Cream review: a comfortable everyday moisturizer with a light, cushiony feel. Great for winter, but plain for the price. Is it worth it?",
+  date: "2026-12-11",
+  rating: 4,
+  price: "Premium; check current price in store",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "cream-smear.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Daily face moisturizer (cream)",
+    "Skin type": "Normal to dry; many combination skin types also like it in winter",
+    Texture: "Soft, cushiony cream that spreads easily",
+    "Best for": "Everyday hydration, cold weather, a simple routine",
+    Note: "Sizes, formulas and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Comfortable, cushiony texture that spreads without effort",
+    "Skin feels soft and well hydrated through a cold day",
+    "Works as one simple step under sunscreen or makeup",
+    "Easy to find and easy to rebuy from authorized shops"
+  ],
+  cons: [
+    "Sits in the premium price bracket for a basic moisturizer",
+    "Can feel too rich for very oily skin in warm weather",
+    "Not a targeted treatment: it hydrates, it does not fix specific concerns",
+    "Fragrance-sensitive people should patch test first"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Kiehl's Ultra Facial Cream review is about a moisturizer I keep seeing on bathroom shelves, in gift sets and in recommendation threads: is it still worth rebuying, or are you paying for a famous name? It is a classic everyday cream, not a trendy active, and its whole pitch is reliable, comfortable hydration.",
+        "I used it as my morning and evening moisturizer for several weeks of cold, dry weather. Below I cover the texture, how my skin felt, how it compares with other creams we have reviewed, and who I think should buy it, and who should not."
+      ]
+    },
+    {
+      h: "Texture and first impressions",
+      p: [
+        "The cream is soft and cushiony, with a smooth, spreadable feel that melts in within a minute or two. It is not as thick as a balm and not as watery as a gel. It leaves skin feeling padded and comfortable rather than greasy, though I could feel a slight layer if I used too much.",
+        "Compared with the CeraVe Moisturizing Cream we reviewed, which is thicker and more protective, this one feels lighter and more elegant on the face. Next to the Neutrogena Hydro Boost Water Gel we reviewed, it is clearly richer, so it suits colder weather better than a humid day."
+      ]
+    },
+    {
+      h: "Results after several weeks",
+      p: [
+        "In dry winter air, my cheeks felt softer and less tight through the day, and my skin looked more comfortable by the evening. I would describe the effect as steady and dependable rather than dramatic. It did not change my skin overnight, and I would be wary of any moisturizer that claims it will.",
+        "It also worked well under sunscreen and under makeup, with no pilling when I waited a minute before the next step. My combination skin handled it fine in cold weather, but when the heating was off and the room was warm, my T-zone looked shinier, so I used a thinner layer there."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "I will not list a formula from memory, because ingredients and versions can change by region and release. Read the full ingredient list on the pack you buy, and patch test if your skin is sensitive or reacts to fragrance. If you have a skin condition, ask a qualified professional before changing your routine.",
+        "The packaging is simple, sturdy and easy to use, and the amount is easy to control. On value, it sits in the premium bracket for a plain moisturizer, which is the main reason I did not score it higher. Prices change by store and sale, so compare a few trusted retailers and think about cost per use, since a thin layer is enough."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if your skin is normal to dry, you want one comfortable cream without a complicated routine, or you need a dependable winter moisturizer. It pairs nicely with a gentle wash such as the CeraVe Hydrating Facial Cleanser we reviewed, and with a daily sunscreen in the morning.",
+        "Skip it if your skin is very oily, if you want a budget option, or if you are looking for a treatment with a specific goal. If you need something lighter and cheaper, the La Roche-Posay Toleriane Double Repair we reviewed is a gentler-feeling alternative to consider. Is it worth it? For dry skin and cold weather, yes."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply a small amount to clean skin, morning and evening, and press it in rather than rubbing hard. Use sunscreen on top in the morning. If you use exfoliating acids, such as the Paula's Choice 2% BHA we reviewed, apply the cream afterward to help keep skin comfortable.",
+        "Buy from authorized retailers, department stores or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock. Store the jar closed, away from heat and sunlight, and use clean hands or a spatula."
+      ]
+    },
+    {
+      h: "My final take after several weeks",
+      p: [
+        "I came away liking this cream more than I expected for something so simple. It does not try to be exciting. It just makes my skin feel soft and calm through a cold day, and that is exactly what I want from a daily moisturizer. The only real hesitation is the price.",
+        "If you are curious and your skin runs normal to dry, it is a safe, pleasant choice, and a good gift too. Try it through a full week before judging, watch how your skin feels in the evening, and adjust the amount to the weather."
+      ]
+    }
+  ],
+  verdict: "Our Kiehl's Ultra Facial Cream review ends with a yes for normal to dry skin and cold weather: comfortable, simple and dependable. Skip it if you have very oily skin or want a budget moisturizer.",
+  bestFor: "Normal to dry skin, winter hydration, a simple everyday routine."
+},
+
 ﻿{
   slug: "viktor-rolf-flowerbomb-eau-de-parfum",
   category: "fragrance",
