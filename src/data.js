@@ -43,6 +43,182 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+﻿{
+  slug: "viktor-rolf-flowerbomb-eau-de-parfum",
+  category: "fragrance",
+  brand: "Viktor&Rolf",
+  name: "Viktor&Rolf Flowerbomb Eau de Parfum",
+  title: "Viktor&Rolf Flowerbomb EDP Review: Is It Worth the Hype?",
+  excerpt: "Viktor&Rolf Flowerbomb EDP review: a big, sweet floral that feels like a gift in a bottle. Loud and rich, so go easy on the sprays. Is it worth it? Our take.",
+  date: "2026-12-11",
+  rating: 4,
+  price: "Premium; check current price in store",
+  hero: "perfume-black-gold.jpg",
+  gallery: ["perfume-black-gold.jpg", "perfume-spray.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4, Projection: 4, Value: 3.5, Bottle: 4.5 },
+  specs: {
+    "Fragrance type": "Eau de parfum",
+    "Scent family": "Sweet, rich floral",
+    "Mood": "Romantic, dressy, festive",
+    "Best for": "Evenings, cold weather, gifting",
+    "Wear": "Two sprays is plenty for most people",
+    Note: "Bottle sizes, formulas and prices vary by store and release"
+  },
+  pros: [
+    "Rich, sweet floral that feels special from the first spray",
+    "Strong presence, so a small amount goes a long way",
+    "Bottle looks like a gift before you even wrap it",
+    "Works beautifully in cold weather and at evening events"
+  ],
+  cons: [
+    "Can feel heavy or sugary in a warm room",
+    "Not a quiet scent for offices or close seating",
+    "Sits in the premium price bracket",
+    "Not a good blind buy if you dislike sweet florals"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Viktor&Rolf Flowerbomb EDP review starts with the question I get asked most about this perfume: is it really worth it, or is it just a famous bottle? Flowerbomb has been a gifting favorite for a long time, and its name tells you what to expect. It is a big, sweet, unapologetically floral scent that wants to be noticed rather than whispered.",
+        "I wore it over several weeks in cool evenings, on dinner dates and on a couple of festive nights out, and I also tried it on a plain weekday to see whether it works without an occasion. Below I cover how it smells, how long it lasts, how far it travels, how it compares with other perfumes we have reviewed, and who I think should buy it."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The first impression is a lush, rich floral with a sweet, almost powdery glow. It smells dressed up, like a bouquet that has been tied with a ribbon. I did not find it fresh or green, and I do not think it tries to be. The brand presents it as a floral, and that matches what my nose picked up: layers of flowers that feel soft at the edges and warm underneath.",
+        "As it settles, the sweetness gets rounder and more comforting, and a slightly earthy warmth sits under the flowers. I will not pretend to name every ingredient from memory, and notes can read differently on different skin, so check the official note list before you buy. What matters is the mood: romantic, glamorous and a little playful. If you want something clean and airy, this is not the one."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "For an eau de parfum, the staying power is good. In my own wear, with two sprays on the neck and wrists, I could still smell it on my clothes by the end of an evening, and a scarf kept a trace of it the next morning. Longevity depends on skin, weather and how much you spray, so treat my experience as one data point, not a promise.",
+        "Projection is where Flowerbomb stands out. It fills a small space quickly, and one spray too many can feel like a lot. In a warm restaurant I noticed the sweetness became heavier, while outdoors in cool air it stayed pleasant and lifted nicely. My rule is simple: two sprays for an evening, one for daytime, and never in a tight, crowded room if you want to be kind to the people around you."
+      ]
+    },
+    {
+      h: "Occasions and how it compares",
+      p: [
+        "This is a cold-weather, evening, gifting perfume. It suits dinners, parties, holiday gatherings and any moment when you want to feel a little more polished. Compared with the Marc Jacobs Daisy we reviewed, which is light, bright and easy for daytime, Flowerbomb is deeper and louder. Next to Gucci Bloom, which feels like a soft, natural garden, it is more dramatic and more sugary.",
+        "If you like the dark, sweet side of perfume, the YSL Black Opium we reviewed is a closer cousin in mood, though it leans more toward coffee-like warmth than flowers. And if you enjoyed Lancôme La Vie Est Belle, Flowerbomb will feel like a bolder, more floral step in the same sweet direction. None of these are identical, so test before you commit."
+      ]
+    },
+    {
+      h: "Is it worth it? Bottle, value and who should buy it",
+      p: [
+        "The bottle is part of the appeal. It looks collectible on a shelf and feels like a real gift, which is a big reason this perfume sells so well around the holidays. Prices change by store, size and season, so compare a few trusted retailers and look at the price per milliliter rather than the headline number. Because one or two sprays are enough, a bottle lasts longer than the sticker price suggests.",
+        "Buy it if you love sweet florals, want a signature scent for evenings, or are choosing a gift for someone who enjoys feminine, glamorous fragrances. Skip it if you work in a shared office, prefer fresh or woody scents, or live somewhere hot, where the sweetness can turn heavy. If you are unsure, try it on your skin for a full day first."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Buy from authorized retailers, department stores or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock. Check the batch details and packaging, and keep the box if you are gifting it, since the presentation is half the fun.",
+        "Spray on pulse points such as the neck and wrists, from a short distance, and do not rub your wrists together. Start with two sprays. Store the bottle away from heat and sunlight so the scent stays true. If you are layering, keep other perfumes light and simple, because Flowerbomb already has a lot to say on its own."
+      ]
+    },
+    {
+      h: "My final take after several weeks",
+      p: [
+        "After weeks of wearing it, I came away respecting Flowerbomb more than I expected. It is not a perfume I reach for every day, because its sweetness is a lot for a quiet morning. But on a cold evening, with a good coat and somewhere to go, it makes me feel put together in a way few scents do. People noticed it, and several asked what I was wearing, which is the best compliment a perfume can get.",
+        "My advice is to treat it as an occasion scent and to respect the sprays. Try it on skin, wait a few hours to see how the sweetness settles, and ask a friend honestly whether it is too much. If it still feels right at the end of the day, it is a confident, memorable choice, and a dependable gift for someone who loves glamorous florals."
+      ]
+    }
+  ],
+  verdict: "Our Viktor&Rolf Flowerbomb EDP review ends with a yes for anyone who loves a rich, sweet floral for cool evenings and gifting. Skip it if you want something quiet, fresh or office-friendly.",
+  bestFor: "Evening wear, cold weather, gifting, lovers of sweet florals."
+},
+﻿{
+  slug: "bath-body-works-winter-candy-apple-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Winter Candy Apple Wax Melts",
+  title: "Bath & Body Works Winter Candy Apple Wax Melts Review: Worth It?",
+  excerpt: "Bath & Body Works Winter Candy Apple wax melts review: a sweet, festive apple scent for an electric warmer. Fun and cosy, but sugary. Is it worth it? Our take.",
+  date: "2026-12-11",
+  rating: 4,
+  price: "Mid-range; check current price in store",
+  hero: "wax-pour.jpg",
+  gallery: ["wax-pour.jpg", "wax-tray.jpg", "candle-eucalyptus.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Scented wax melts",
+    "Scent mood": "Sweet, fruity, festive",
+    "Use with": "Electric wax warmer or tealight warmer",
+    "Best for": "Holiday prep, kitchens, living rooms, gifting",
+    Note: "This is a seasonal scent; availability and pack contents change by store"
+  },
+  pros: [
+    "Cheerful, sweet apple scent that makes a room feel festive",
+    "Good scent throw for the size of a single melt",
+    "Easy to control strength by using one cube or two",
+    "No open flame when used in an electric warmer"
+  ],
+  cons: [
+    "Sweetness can feel sugary if you prefer woody or spicy scents",
+    "Seasonal, so it may be hard to find later in the year",
+    "Needs a warmer, which is an extra purchase",
+    "Fades after a few uses, like most wax melts"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Winter Candy Apple wax melts review answers a simple holiday question: does a sweet, seasonal apple scent make your home feel festive, or does it smell like a sugary air freshener? Bath & Body Works is known for bold, fun fragrances, and the name here promises something like a candy-coated apple on a cold day.",
+        "I used the melts in an electric warmer in a living room and in a kitchen over several evenings while getting the house ready for the holidays. Below I cover the scent, how far it travels, how long a melt lasts, how it compares with other wax melts we have reviewed, and who I think should buy it."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The scent is bright, sweet and fruity, with a clear apple character and a sugary, candy-like finish. It does not smell like a fresh-cut apple. It smells like a treat, closer to a toffee or candy apple at a winter market. I would describe it as cheerful and playful rather than elegant, and that suits the season well.",
+        "In a small to medium room, one or two cubes filled the space within a short time, and I could still notice the scent when I walked back in from another room. In a larger open area it was softer, so I used a second cube. Compared with the Glade Cashmere Woods melts we reviewed, which are calm and woody, this one is louder and more fun."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "Burn time depends on your warmer, the room and how much wax you use, so I will not give an exact number. In my experience the scent was strongest in the first few sessions and gradually faded, which is normal for wax melts. When the aroma got weak, it was time to swap in a fresh cube rather than keep warming a spent one.",
+        "On cost, these sit in the mid-range. Because you control the amount, you can stretch a pack by using one cube in a small room. Seasonal scents also tend to go on promotion, so compare a few trusted retailers before you buy, and think of the price per session rather than the price of the pack."
+      ]
+    },
+    {
+      h: "How it compares with other melts",
+      p: [
+        "If you like the cosy side of the season, the Bath & Body Works Sweater Weather melts we reviewed are softer and more comforting, while the WoodWick Fireside melts lean smoky and warm. Candy Apple is the playful one in the group: bright, sweet and made for a festive kitchen or a party day.",
+        "Next to the Yankee Candle Vanilla Cupcake melts we reviewed, which are creamy and bakery-like, Candy Apple is more fruity and less dessert-heavy. If you enjoy sweet scents, you will probably enjoy both. If you prefer something deep and woody, the Mahogany Teakwood melts we reviewed are a better fit."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the melt in the dish of an electric or tealight warmer, set it on a stable, heat-safe surface away from children, pets and curtains, and switch it on. Start with one cube. If the scent feels weak after a while, add a second. Never leave a warmer unattended for long, and always follow the instructions on the pack and the warmer.",
+        "When the scent fades, let the wax cool and remove it, then clean the dish before adding a new scent so the aromas do not mix. Do not pour water into the dish. Keep the pack sealed between uses, and store it in a cool place so the fragrance stays strong."
+      ]
+    },
+    {
+      h: "Who it is for, and my verdict",
+      p: [
+        "Buy it if you love sweet, fruity scents, want a quick way to make the house feel festive, or need an easy gift for someone who enjoys home fragrance. It works especially well in kitchens and living rooms during gatherings, when you want a welcoming smell without lighting a candle.",
+        "Skip it if you are sensitive to sugary scents, prefer subtle woody notes, or want a scent you can enjoy all year. Is it worth it? For a seasonal treat, yes. It is easy to use, fun to smell, and it does exactly what the name promises: a sweet, festive apple mood for the winter weeks."
+      ]
+    },
+    {
+      h: "My final take after a festive week",
+      p: [
+        "After a week of festive evenings, I like Candy Apple more than I expected. It is not subtle, and it is not meant to be. It is a bright, sweet scent that makes a kitchen smell like a celebration, and guests commented on it as soon as they walked in. For a home that is getting ready for the holidays, that instant mood is exactly what a wax melt should deliver.",
+        "My advice is to start with one cube, open a window now and then, and add more only if the room needs it. Keep a spare pack for the weeks ahead, because seasonal scents can sell out. If you enjoy sweet, fruity fragrances, this is a cheerful and easy way to make the winter days feel a little brighter. Pair it with a quieter woody melt on other nights so the sweetness stays special instead of becoming background noise, and you will enjoy it for much longer."
+      ]
+    }
+  ],
+  verdict: "Our Bath & Body Works Winter Candy Apple wax melts review ends with a yes for a festive, sweet room scent. Skip it if you prefer woody, subtle or year-round fragrances.",
+  bestFor: "Holiday prep, kitchens and living rooms, fans of sweet fruity scents."
+},
+
 {
   slug: "paulas-choice-skin-perfecting-2-bha-liquid-exfoliant",
   category: "beauty",
