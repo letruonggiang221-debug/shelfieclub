@@ -43,12 +43,12 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
-{
+﻿{
   slug: "kiehls-ultra-facial-cream",
   category: "beauty",
   brand: "Kiehl's",
   name: "Kiehl's Ultra Facial Cream",
-  title: "Kiehl's Ultra Facial Cream Review: Worth Rebuying?",
+  title: "Kiehl's Ultra Facial Cream Review: Is It Worth Rebuying?",
   excerpt: "Kiehl's Ultra Facial Cream review: a comfortable everyday moisturizer with a light, cushiony feel. Great for winter, but plain for the price. Is it worth it?",
   date: "2026-12-11",
   rating: 4,
@@ -116,14 +116,15 @@ const reviews = [
       h: "How to use it and where to buy",
       p: [
         "Apply a small amount to clean skin, morning and evening, and press it in rather than rubbing hard. Use sunscreen on top in the morning. If you use exfoliating acids, such as the Paula's Choice 2% BHA we reviewed, apply the cream afterward to help keep skin comfortable.",
-        "Buy from authorized retailers, department stores or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock. Store the jar closed, away from heat and sunlight, and use clean hands or a spatula."
+        "Buy from authorized retailers, department stores or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock. Store the jar closed, away from heat and sunlight, and use clean hands or a spatula.",
+        "A few habits made it work better for me. I applied it to slightly damp skin after cleansing, because that made the cream spread more easily and feel more hydrating. I used a pea-sized amount for the face and a little more for the neck, and I added a second thin layer on the driest days instead of one thick layer. If you travel in winter, a small amount also helps after a long flight or a day in dry office air, when skin tends to feel tight."
       ]
     },
     {
       h: "My final take after several weeks",
       p: [
         "I came away liking this cream more than I expected for something so simple. It does not try to be exciting. It just makes my skin feel soft and calm through a cold day, and that is exactly what I want from a daily moisturizer. The only real hesitation is the price.",
-        "If you are curious and your skin runs normal to dry, it is a safe, pleasant choice, and a good gift too. Try it through a full week before judging, watch how your skin feels in the evening, and adjust the amount to the weather."
+        "If you are curious and your skin runs normal to dry, it is a safe, pleasant choice, and a good gift too. Try it through a full week before judging, watch how your skin feels in the evening, and adjust the amount to the weather. If it feels too rich, switch to a lighter lotion in the warmer months and bring this cream back when the cold returns, which is how I plan to use it. That seasonal rotation also makes the jar last longer and keeps the cost per use reasonable."
       ]
     }
   ],
