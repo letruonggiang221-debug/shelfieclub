@@ -43,6 +43,272 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+{
+  slug: "cetaphil-daily-hydrating-lotion",
+  category: "beauty",
+  brand: "Cetaphil",
+  name: "Cetaphil Daily Hydrating Lotion",
+  title: "Cetaphil Daily Hydrating Lotion Review: Light Daily Lotion Worth It?",
+  excerpt: "Cetaphil Daily Hydrating Lotion review: a light, easy-spreading lotion for everyday face and body use. Simple and comfy, but not rich enough for very dry skin.",
+  date: "2026-12-12",
+  rating: 4,
+  price: "Affordable; check current price in store",
+  hero: "lotion-hands.jpg",
+  gallery: ["lotion-hands.jpg", "lotion-tube.jpg", "cream-smear.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Daily moisturizing lotion",
+    "Skin type": "Normal, combination and mildly dry skin",
+    Texture: "Light, fluid lotion that spreads quickly",
+    "Best for": "Everyday hydration, a Sunday-reset bedtime routine, simple routines",
+    Note: "Sizes, formulas and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Light, fluid texture that spreads easily and does not feel heavy",
+    "Comfortable under sunscreen and under makeup",
+    "Simple, no-fuss step that suits a minimal routine",
+    "Easy to find and friendly on the budget compared with premium creams"
+  ],
+  cons: [
+    "Too light for very dry or flaky skin in cold weather",
+    "Not a targeted treatment: it hydrates, it does not fix specific concerns",
+    "Pump or bottle design can vary by region and size",
+    "Anyone with sensitive skin should still patch test first"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Cetaphil Daily Hydrating Lotion review is for anyone who wants a simple moisturizer that does not feel like a project. The pitch is easy to understand: a light lotion for daily hydration that you can put on after cleansing and forget about. There is no trendy active to learn and no complicated routine to build around it.",
+        "I used it as my bedtime moisturizer as part of a Sunday-reset routine, then kept it going on weekdays for a few weeks. Below I cover how it feels, how my skin looked the next morning, how it compares with other moisturizers we have reviewed, and who I think it suits best."
+      ]
+    },
+    {
+      h: "Texture and first impressions",
+      p: [
+        "The first thing I noticed is how fluid the lotion is. It is much lighter than a jar cream, closer to a thin milk, and it spreads across the face and neck with very little effort. It absorbs within a minute or so and leaves a soft, slightly cushioned feel instead of a greasy film.",
+        "Next to the CeraVe Moisturizing Cream we reviewed, which is thick and very protective, this lotion is clearly lighter. Compared with the Neutrogena Hydro Boost Water Gel we reviewed, it feels a little softer and more lotion-like, with less of that cool, bouncy gel sensation. That makes it a good middle ground when a gel feels too thin but a cream feels too heavy."
+      ]
+    },
+    {
+      h: "How it felt after a few weeks",
+      p: [
+        "My routine was simple: cleanse, pat the skin dry, apply a thin layer of lotion, and go to bed. In the morning my skin felt soft and comfortable rather than tight. I would call the effect steady and dependable, not dramatic. It did not change my skin overnight, and I would be careful with any moisturizer that promises that.",
+        "In warmer, more humid weather it was plenty. When the air got drier and the heating came on, I noticed my cheeks wanted a little more, so I added a second thin layer on the driest nights. If your skin runs very dry, you will probably want a richer cream, but for normal and combination skin this was a pleasant, easy fit."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "I will not list a formula from memory, because ingredients and versions can change by region and release. Read the full ingredient list on the pack you buy, and patch test if your skin is sensitive or reacts to fragrance. If you have a skin condition, ask a qualified professional before changing your routine.",
+        "The packaging is practical and easy to use, and it is simple to control how much comes out. On value, I think this is the strongest part of the product. It sits in the everyday price bracket, a thin layer goes a long way, and it does the basic job well. Prices change by store and sale, so compare a few trusted retailers before you buy."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you have normal, combination or mildly dry skin, you want a lightweight moisturizer for day and night, or you like a no-fuss routine. It pairs well with a gentle wash such as the CeraVe Hydrating Facial Cleanser we reviewed, and with a daily sunscreen in the morning.",
+        "Skip it if your skin is very dry or flaky, or if you want a treatment with a specific goal. For richer comfort in winter, the Kiehl's Ultra Facial Cream we reviewed is the better pick. If you want a barrier-focused option, the La Roche-Posay Toleriane Double Repair we reviewed is another one to compare. Is it worth it? For everyday hydration on a budget, yes."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply a small amount to clean, slightly damp skin, and press it in rather than rubbing hard. Use sunscreen on top in the morning. If you use an exfoliating acid, such as the Paula's Choice 2% BHA we reviewed, apply the lotion afterward to help keep skin comfortable.",
+        "Buy from authorized retailers or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock. Store the bottle closed, away from heat and sunlight.",
+        "A few habits made it work better for me. I used about a coin-sized amount for the face and neck, and a little extra on the back of my hands, which tend to dry out first. On Sundays I did a slower routine: a gentle wash, a few extra minutes of massage with the lotion, and an early night. It sounds small, but pressing the lotion in slowly made the whole step feel calmer, and my skin looked fresher on Monday morning."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking this lotion more than I expected for something so plain. It does not try to be exciting. It makes my skin feel soft and comfortable, it plays nicely with the rest of my routine, and it does not cost much. That is exactly what I want from a daily moisturizer.",
+        "If you are curious and your skin is normal, combination or mildly dry, it is a safe and pleasant choice. Try it for a full week before judging, watch how your skin feels in the evening, and adjust the amount to the weather. If it feels too light in deep winter, keep it for the warmer months and switch to a richer cream when the cold arrives. That seasonal rotation keeps the bottle useful all year."
+      ]
+    }
+  ],
+  verdict: "Our Cetaphil Daily Hydrating Lotion review ends with a yes for normal to combination skin: light, comfortable and good value. Skip it if your skin is very dry and needs a richer cream.",
+  bestFor: "Normal to combination skin, light daily hydration, a simple bedtime routine."
+},
+{
+  slug: "carolina-herrera-good-girl-eau-de-parfum",
+  category: "fragrance",
+  brand: "Carolina Herrera",
+  name: "Carolina Herrera Good Girl Eau de Parfum",
+  title: "Carolina Herrera Good Girl EDP Review: Is It Worth the Hype?",
+  excerpt: "Carolina Herrera Good Girl EDP review: a sweet, dark, dressy scent in a high-heel bottle. A great final touch before going out, but bold. Is it worth it?",
+  date: "2026-12-12",
+  rating: 4,
+  price: "Premium; check current price in store",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-silver-cap.jpg", "perfume-spray.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4, Projection: 4, Value: 3.5, Bottle: 5 },
+  specs: {
+    "Fragrance type": "Eau de parfum",
+    "Scent family": "Sweet, warm, dressy",
+    Mood: "Confident, glamorous, night out",
+    "Best for": "Evenings, dinners, cold weather, gifting",
+    Wear: "Two sprays is plenty for most people",
+    Note: "Bottle sizes, formulas and prices vary by store and release"
+  },
+  pros: [
+    "Bold, dressy scent that feels like a finishing touch to an outfit",
+    "Noticeable presence, so a small amount goes a long way",
+    "The high-heel bottle is a showpiece on any vanity",
+    "A strong gift idea that looks special before you wrap it"
+  ],
+  cons: [
+    "Can feel heavy or sweet in a warm room",
+    "Not a quiet choice for offices or close seating",
+    "Sits in the premium price bracket",
+    "A risky blind buy if you dislike sweet, warm fragrances"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Carolina Herrera Good Girl EDP review starts with the question I hear most about this perfume: is it worth it, or are you paying for the bottle? Good Girl is one of those fragrances you spot on shelves and in gift guides everywhere, and the shoe-shaped flacon is half the story. The other half is a bold, sweet, evening-ready scent.",
+        "I wore it as a final touch before going out, over several weeks of cool evenings. Below I cover the scent, how long it lasted, how strong it was, how it compares with other fragrances we have reviewed, and who I think should buy it."
+      ]
+    },
+    {
+      h: "Scent and first impressions",
+      p: [
+        "On my skin the opening feels rich and a little dark, with a sweet, warm character that settles into something smooth and dressy. It is not a fresh, airy perfume. It is a confident, glamorous scent that makes sense with a nice outfit and a night out. I will not list notes from memory, since formulas and versions can change, so check the pack you buy.",
+        "Compared with the Viktor&Rolf Flowerbomb EDP we reviewed, which is a loud, sweet floral, Good Girl feels a little darker and more seductive. Next to the YSL Black Opium EDP we reviewed, it sits in a similar evening mood but feels smoother to me. If you liked either of those, this one is worth a sniff."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "In cool weather, two sprays on my wrists and neck stayed with me through a long dinner, and I could still smell it on my scarf the next day. In warmer rooms it felt louder and sweeter, so I cut back to one spray at the neck. As always, longevity depends on your skin, the weather and how many sprays you use.",
+        "Projection is clearly noticeable. People nearby will catch it, which is great for an evening out and less great for a small meeting room. For daytime, I would use a single spray, or spray the clothes lightly from a distance."
+      ]
+    },
+    {
+      h: "The bottle and value",
+      p: [
+        "The bottle is the headline for many buyers. The high-heel shape is playful and glamorous, and it looks like a small sculpture on a shelf. It also makes a fun unboxing, which is part of why Good Girl is a popular gift. It is a little less convenient to pack than a plain rectangular bottle, so I use a small travel atomizer for trips.",
+        "On value, this is a premium perfume, and part of the price is the design. I think the scent holds up, but I did not score value higher because you can find similar sweet, warm evening scents at a lower price. Prices change by store and sale, so compare a few trusted retailers before you buy."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you love sweet, warm, dressy fragrances, you want something to wear on evenings out, or you are shopping for a gift for someone who likes a bold scent. It works well in autumn and winter, and it photographs beautifully in a gift set.",
+        "Skip it if you prefer fresh, clean or very quiet perfumes. In that case, the Gucci Bloom EDP we reviewed is softer and more floral, and the Chanel Coco Mademoiselle EDP we reviewed is a more classic option to compare. Is it worth it? For a bold evening scent and a memorable bottle, yes."
+      ]
+    },
+    {
+      h: "How to wear it and where to buy",
+      p: [
+        "Spray on pulse points, such as the neck and wrists, and avoid rubbing the wrists together, since that can dull the scent. Two sprays is a good starting point for evenings. Keep the bottle away from heat and sunlight, and store it in its box if you do not use it daily.",
+        "Buy from authorized retailers, department stores or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes. Always check the packaging and batch details when you buy.",
+        "A few habits made it work better for me. I applied it just before leaving the house, as the final step after dressing, so the freshest part of the scent was with me when I arrived. I also tried it on a scarf collar in cold weather and liked how it lingered. If you are unsure, test it on skin in the store, wait an hour, and decide after the scent has settled rather than judging it from the first spray."
+      ]
+    },
+    {
+      h: "My final take after several weeks",
+      p: [
+        "I came away liking Good Girl more than I expected. It is not subtle, and it does not try to be. It is a confident evening scent with a bottle people remember, and when I wanted to feel dressed up, it did the job in one or two sprays.",
+        "If you are curious, try it on skin first and give it a full evening before deciding. Use fewer sprays than you think you need, save it for cool evenings and special plans, and it will feel special instead of overwhelming. For gifting, it is a safe choice for someone who already loves sweet, warm perfumes. For daily office wear, I would look at something lighter."
+      ]
+    }
+  ],
+  verdict: "Our Carolina Herrera Good Girl EDP review ends with a yes for anyone who loves a sweet, dressy evening scent and a showpiece bottle. Skip it if you prefer fresh, quiet perfumes.",
+  bestFor: "Evenings out, cool weather, gifting, and lovers of bold sweet scents."
+},
+{
+  slug: "chesapeake-bay-candle-wax-melts-morning-retreat",
+  category: "home-scents",
+  brand: "Chesapeake Bay Candle",
+  name: "Chesapeake Bay Candle Wax Melts - Morning Retreat",
+  title: "Chesapeake Bay Candle Morning Retreat Wax Melts Review: Worth It?",
+  excerpt: "Chesapeake Bay Candle Morning Retreat wax melts review: a soft, calming scent for a cosy morning ritual in an electric warmer. Pleasant, but gentle. Worth it?",
+  date: "2026-12-12",
+  rating: 4,
+  price: "Mid-range; check current price in store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-pour.jpg", "candle-eucalyptus.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 3.5, "Burn time": 3.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Scented wax melts",
+    "Scent mood": "Soft, calm, cosy morning",
+    "Use with": "Electric wax warmer or tealight warmer",
+    "Best for": "Morning routines, bedrooms, small living rooms, gifting",
+    Note: "Pack contents, scent notes and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Gentle, calming scent that suits a slow morning",
+    "Easy to control strength by using one cube or two",
+    "No open flame when used in an electric warmer",
+    "Good value for how many hours a single melt can run"
+  ],
+  cons: [
+    "Soft scent throw, so it fills a small room better than a big one",
+    "Needs a warmer, which is an extra purchase",
+    "Fades after a few uses, like most wax melts",
+    "Scent lovers who want a loud, punchy room spray may find it too quiet"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Chesapeake Bay Candle Morning Retreat wax melts review answers a simple question: can a gentle scent turn a normal morning into a cosy ritual, or is it too quiet to notice? Wax melts are a popular way to scent a room without a flame, and Morning Retreat is made for a calm start to the day.",
+        "I ran it in an electric warmer in my living room and bedroom for several mornings, starting with a single cube each time. Below I cover the scent, how far it travelled, how long it lasted, how it compares with other wax melts we have reviewed, and who it suits."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The scent is soft and easy, the kind that feels clean and comforting rather than sweet or heavy. I will not list a note pyramid from memory, because pack details can change, so read the label on the one you buy. In a small room it was noticeable within about half an hour of switching the warmer on, and it stayed pleasant without giving me a headache.",
+        "Compared with the Bath & Body Works Winter Candy Apple wax melts we reviewed, which are sweet and festive, this one is much calmer. Next to the WoodWick Fireside wax melts we reviewed, it is lighter and less smoky. It is a good pick if you want a background scent rather than a statement."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "One cube in an electric warmer gave me a good scent for several hours on the first use, then a softer scent on the next two or three uses. After that the wax still looked fine but the smell had faded, which is normal for wax melts. I did not time it to the minute, so treat these as my experience, not a promise.",
+        "On cost, wax melts are a flexible way to enjoy a scent. You can use half a cube for a small room or two cubes for a bigger one, so a pack goes further than you might expect. Prices change by store and sale, so compare a few trusted retailers and check what the pack contains before you buy."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a stable, heat-safe surface, away from curtains, paper and the edge of a table. Add the wax, switch it on, and never leave a tealight warmer unattended. Keep it out of reach of children and pets, and follow the instructions on the pack.",
+        "Let the wax cool and harden before removing it, and use a spoon or the wax-removal tool for a clean change. If you want a stronger scent, use two cubes, or move the warmer to a room with a closed door. If you want a softer one, use a half cube. Do not mix wax melts of different scents at the same time unless you like surprises."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you like calm, clean, comforting scents, you want a cosy morning ritual, or you are scenting a bedroom or small living room. It also makes a decent gift when paired with a small warmer. It sits nicely next to a candle such as the Diptyque Baies candle we reviewed, if you like to layer a home scent with a candle in the evening.",
+        "Skip it if you want a loud scent that fills a large open-plan room, or if you prefer strong gourmand or woody scents. In that case, the Bath & Body Works Mahogany Teakwood wax melt we reviewed is a stronger choice. Is it worth it? For a gentle, cosy start to the day, yes."
+      ]
+    },
+    {
+      h: "Where to buy and how to store it",
+      p: [
+        "Buy from authorized retailers or the brand's official shop, and check what is inside the pack before you pay. Store unused melts in a cool, dry place, away from sunlight and heat, so the wax does not soften or lose its scent.",
+        "A few habits made it work better for me. I switched the warmer on when I woke up, so the room smelled good by the time I made coffee, and I switched it off before leaving. That simple routine made the scent feel like part of the morning instead of background noise. I also kept the warmer in a spot where air moves a little, which helped the scent spread evenly."
+      ]
+    },
+    {
+      h: "My final take after several mornings",
+      p: [
+        "I came away liking Morning Retreat more than I expected. It does not shout. It gives a room a calm, clean, comforting feel, and I found myself looking forward to switching it on. The main limit is the scent throw, which is gentle, so it works best in smaller rooms.",
+        "If you are curious, start with one cube, give it an hour, and adjust. Pair it with a simple morning routine and it will feel like a small treat rather than just an air freshener. If you want something louder, look at stronger scents, but for a cosy, quiet ritual this is an easy and affordable choice.",
+        "One last tip: when the scent starts to fade, do not throw the wax away right away. Add a fresh half cube on top, or switch to a different mood for the evening, and you will get more use from the same warmer. Treat the scent like part of your routine, and a small pack can last through a whole season of slow mornings."
+      ]
+    }
+  ],
+  verdict: "Our Chesapeake Bay Candle Morning Retreat wax melts review ends with a yes for small rooms and calm mornings: gentle, cosy and good value. Skip it if you want a strong scent for a big room.",
+  bestFor: "Calm mornings, bedrooms, small living rooms, and gentle scent lovers."
+},
+
 ﻿{
   slug: "kiehls-ultra-facial-cream",
   category: "beauty",
