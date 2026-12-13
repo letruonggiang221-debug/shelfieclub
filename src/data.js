@@ -44,6 +44,271 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "clinique-dramatically-different-moisturizing-lotion-plus",
+  category: "beauty",
+  brand: "Clinique",
+  name: "Clinique Dramatically Different Moisturizing Lotion+",
+  title: "Clinique Dramatically Different Lotion+ Review: Worth It?",
+  excerpt: "Clinique Dramatically Different Moisturizing Lotion+ review: an easy morning moisturizer that sits well under sunscreen and makeup. Simple, but is it worth it?",
+  date: "2026-12-13",
+  rating: 4,
+  price: "Premium; check current price in store",
+  hero: "lotion-tube.jpg",
+  gallery: ["lotion-tube.jpg", "cream-smear.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4, Ingredients: 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Daily moisturizing lotion",
+    "Skin type": "Normal to combination skin; check the brand's own skin-type guide",
+    Texture: "Light lotion that spreads easily",
+    "Best for": "Morning routines, getting ready with a simple step, layering under sunscreen and makeup",
+    Note: "Sizes, formulas and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Light lotion that spreads easily and does not feel heavy on the face",
+    "Sits comfortably under sunscreen and makeup in a morning routine",
+    "A simple, familiar step that is easy to build a routine around",
+    "Trusted, well-known brand that is easy to find in stores"
+  ],
+  cons: [
+    "Not rich enough for very dry skin in cold, dry weather",
+    "Sits in the premium price bracket for a basic moisturizer",
+    "A hydrating step, not a targeted treatment for specific concerns",
+    "Anyone with sensitive skin should still patch test first"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Clinique Dramatically Different Moisturizing Lotion+ review is for anyone who wants a dependable everyday moisturizer from a brand that has been on bathroom shelves for a very long time. The idea is easy to grasp: a light lotion that you apply after cleansing, with no complicated routine and no trendy active to learn.",
+        "I used it as my morning moisturizer in a get-ready-with-me routine, then kept it going for a few weeks to see how my skin felt through the day. Below I cover the texture, how it behaves under sunscreen and makeup, how it compares with other moisturizers we have reviewed, and who I think should buy it."
+      ]
+    },
+    {
+      h: "Texture and first impressions",
+      p: [
+        "The first thing I noticed is how easy the lotion is to spread. It is light and smooth, so a small amount covers the face and neck without any tugging. It sinks in within a minute or two and leaves a soft, comfortable finish rather than a greasy film, which is exactly what I want when I am getting ready in a hurry.",
+        "Next to the CeraVe Moisturizing Cream we reviewed, which is thick and very protective, this lotion is clearly lighter. Compared with the Cetaphil Daily Hydrating Lotion we reviewed, it feels a touch more polished and a little smoother on application. If you like the cool, bouncy feel of the Neutrogena Hydro Boost Water Gel we reviewed, this one is softer and more lotion-like."
+      ]
+    },
+    {
+      h: "How it felt in a morning routine",
+      p: [
+        "My routine was simple: cleanse, pat the skin dry, apply a thin layer of lotion, wait a couple of minutes, then sunscreen and makeup. The lotion did not pill when I layered other products on top, which is the test I care about most for a morning moisturizer. My skin felt soft and comfortable rather than tight as the day went on.",
+        "I would call the effect steady and reliable, not dramatic. It did not change my skin overnight, and I would be careful with any moisturizer that promises that. On busy mornings it made the whole routine feel quick and tidy, and that matters more than a long ingredient story when you have ten minutes before leaving the house."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "I will not list a formula from memory, because ingredients and versions can change by region and release. Read the full ingredient list on the pack you buy, and patch test if your skin is sensitive or reacts to fragrance. If you have a skin condition, ask a qualified professional before changing your routine. Clinique also offers a skin-type guide, so check which type the brand recommends for your skin.",
+        "The packaging is practical, clean and easy to use, and it is simple to control how much comes out. On value, I think this is the weakest part of the product rather than the strongest. You are paying a premium for the brand name and a polished experience. A thin layer goes a long way, so a bottle lasts, but cheaper lotions do a very similar basic job. Prices change by store and sale, so compare a few trusted retailers before you buy."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you have normal or combination skin, you want a lightweight moisturizer that works under sunscreen and makeup, or you like a familiar, no-fuss morning step. It pairs well with a gentle wash such as the CeraVe Hydrating Facial Cleanser we reviewed, and with a daily sunscreen on top.",
+        "Skip it if your skin is very dry or flaky, or if you want a treatment with a specific goal. For richer comfort in winter, the Kiehl's Ultra Facial Cream we reviewed is the better pick, and the La Roche-Posay Toleriane Double Repair we reviewed is another barrier-focused option to compare. Is it worth it? If you want a polished daily lotion and do not mind paying for the brand, yes. If you are watching your budget, the Cetaphil option is the smarter buy."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply a small amount to clean, slightly damp skin and press it in rather than rubbing hard. Give it a minute or two to settle before sunscreen and makeup, and it will layer more smoothly. At night you can use it as a light final step, or switch to a richer cream if your skin feels dry.",
+        "Buy from authorized retailers or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock. Store the bottle closed, away from heat and direct sunlight, and check the date symbol on the pack so you use it within the recommended time after opening."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking this lotion for what it is: a calm, dependable morning step that makes my skin feel soft and plays nicely with sunscreen and makeup. It does not try to be exciting, and I like that. The only real hesitation is the price, because the job it does is basic.",
+        "If you are curious and your skin is normal or combination, it is a safe and pleasant choice. Try it for a full week before judging, watch how your skin feels by the evening, and adjust the amount to the weather. If it feels too light in deep winter, keep it for the warmer months and switch to a richer cream when the cold arrives."
+      ]
+    }
+  ],
+  verdict: "Our Clinique Dramatically Different Moisturizing Lotion+ review ends with a yes for normal to combination skin: light, polished and great under sunscreen and makeup. Skip it if your skin is very dry or you want a bargain.",
+  bestFor: "Normal to combination skin, morning routines, layering under sunscreen and makeup."
+},
+{
+  slug: "dior-jadore-eau-de-parfum",
+  category: "fragrance",
+  brand: "Dior",
+  name: "Dior J'adore Eau de Parfum",
+  title: "Dior J'adore EDP Review: Is This Classic Floral Worth It?",
+  excerpt: "Dior J'adore EDP review: a polished, feminine floral that feels like an occasion from the first spray. Elegant and easy to gift, but is it worth the price?",
+  date: "2026-12-13",
+  rating: 4,
+  price: "Premium; check current price in store",
+  hero: "perfume-black-gold.jpg",
+  gallery: ["perfume-black-gold.jpg", "perfume-spray.jpg", "perfume-silver-cap.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4, Projection: 3.5, Value: 3.5, Bottle: 4.5 },
+  specs: {
+    "Fragrance type": "Eau de parfum",
+    "Scent family": "Elegant, feminine, floral",
+    Mood: "Polished, graceful, special occasion",
+    "Best for": "Dinners, events, spring and autumn days, gifting",
+    Wear: "Two to three sprays is plenty for most people",
+    Note: "Bottle sizes, formulas and prices vary by store and release; check the brand's official note list"
+  },
+  pros: [
+    "Elegant, instantly recognizable floral that feels dressy without trying",
+    "Easy to wear in many settings, from dinners to events",
+    "Beautiful bottle that looks special on a vanity or as a gift",
+    "Wearable by a wide range of people who like classic florals"
+  ],
+  cons: [
+    "Sits in the premium price bracket",
+    "A familiar classic, so it will not feel unique or niche",
+    "Can feel too sweet or heavy in a warm, closed room",
+    "Not for anyone who dislikes floral fragrances"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Dior J'adore EDP review is for anyone wondering whether a famous floral is still worth buying when new releases arrive every month. J'adore has been on shelves for a long time, and that is part of its appeal: you know roughly what you are getting, and it rarely feels out of place.",
+        "I wore it over several weeks, from weekday dinners to a few gifting-season errands, and I unboxed it on camera to capture the first impression. Below I cover how it smells, how long it lasts, how it compares with other fragrances we have reviewed, and who should buy it."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "My first impression is polish. It opens bright and clean, then settles into a smooth, rounded floral that feels feminine and graceful rather than loud. I will not list notes from memory, because versions and batches change, so check the brand's official note list for the bottle you are buying. What I can say is that it reads as a bouquet, not a single flower.",
+        "Next to the Gucci Bloom EDP we reviewed, which is more green and earthy, J'adore is rounder and more classically glamorous. Compared with the Chanel Coco Mademoiselle EDP we reviewed, it feels softer and more floral and less sharp. If you want something sweet and dressy, the Lancôme La Vie Est Belle EDP we reviewed is the better match."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "On my skin, two to three sprays lasted through a dinner and still showed up when I came home. I would call the longevity good rather than extraordinary. Results change with your skin, the weather and where you spray, so treat my experience as one data point, not a promise.",
+        "Projection is moderate. It leaves a pleasant trail when you move, and people sitting close can notice it, but it does not fill a room the way a bold evening scent does. I think that is a strength for offices and dinners, and a small weakness if you want a loud signature scent. Spraying on warm pulse points and over clothes helped it last a little longer."
+      ]
+    },
+    {
+      h: "The bottle and value",
+      p: [
+        "The bottle is part of the experience. It has a graceful, slightly gold-toned shape that looks luxurious on a shelf, and unboxing it feels like a small ceremony. That matters if you are buying it as a gift, because it looks special before you even take the cap off.",
+        "On value, I land in the middle. You are paying a premium price for a famous name and a beautiful presentation, and the scent itself is lovely but not unusual. Compare a few trusted retailers, look at the size options, and watch for seasonal offers before you buy. If your budget is tight, there are cheaper florals that smell good too."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you love elegant florals, want one dependable scent for dinners and events, or are shopping for a gift for someone who prefers a classic. It is a safe, graceful choice that rarely offends, and it works for many ages.",
+        "Skip it if you want something edgy or niche, if you dislike floral fragrances, or if you need a very strong scent that projects across a room. For a sweeter, more dramatic evening option, the Carolina Herrera Good Girl EDP we reviewed is bolder, and the Viktor&Rolf Flowerbomb EDP we reviewed is a richer floral. Is it worth it? For a classic floral you will actually wear, yes."
+      ]
+    },
+    {
+      h: "How to wear it and where to buy",
+      p: [
+        "Start with two sprays on the neck and wrists, and add a third on clothes if you want it to linger. Do not rub your wrists together, because that can flatten the opening. Keep the bottle in a cool, dark place, not in a bathroom, so it stays fresh for longer.",
+        "Buy from authorized retailers or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock. If you are gifting, check that the box is sealed and the batch code is present. Always test on skin before a full-size purchase if you can.",
+        "A few habits helped me enjoy it more. I sprayed after moisturizing, because lightly hydrated skin holds a scent better than dry skin. I kept it for evenings and weekends rather than the gym or a crowded commute, where a dressy floral can feel out of place. And I tried it in different weather: in cool air it stayed close and elegant, while on a warm day two sprays were enough, and a third made it feel too rich."
+      ]
+    },
+    {
+      h: "My final take after several weeks",
+      p: [
+        "I liked J'adore more with every wear. It is the kind of scent that makes an ordinary outfit feel finished, and I reached for it whenever I wanted to feel put together. It is not daring, and I did not expect it to be.",
+        "If you are curious, try it on skin and wear it for a full day before you commit. Notice how it smells after a few hours, not just in the first minute. If you enjoy it then, it is a polished, gift-worthy classic that earns its place on the shelf. If you are buying for someone else, pair the bottle with a handwritten note and keep the receipt in case the scent is not quite their style, because fragrance is personal and even a classic does not suit everyone."
+      ]
+    }
+  ],
+  verdict: "Our Dior J'adore EDP review ends with a yes for lovers of classic florals: elegant, wearable and beautiful to gift. Skip it if you want something niche, very strong or budget friendly.",
+  bestFor: "Classic floral lovers, dinners and events, gifting."
+},
+{
+  slug: "yankee-candle-balsam-and-cedar-wax-melts",
+  category: "home-scents",
+  brand: "Yankee Candle",
+  name: "Yankee Candle Balsam & Cedar Wax Melts",
+  title: "Yankee Candle Balsam & Cedar Wax Melts Review: Worth It?",
+  excerpt: "Yankee Candle Balsam & Cedar wax melts review: a woodsy, wintry scent for a cosy house-prep evening in an electric warmer. Pleasant, but is it worth it?",
+  date: "2026-12-13",
+  rating: 4,
+  price: "Mid-range; check current price in store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-pour.jpg", "wax-block.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Scented wax melts",
+    "Scent mood": "Woodsy, fresh, wintry and cosy",
+    "Use with": "Electric wax warmer or tealight warmer",
+    "Best for": "Winter evenings, house prep before guests, living rooms, gifting",
+    Note: "Pack contents, scent notes and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Fresh, woodsy winter scent that suits the season without feeling too sweet",
+    "Easy to control strength by using one cube or two",
+    "No open flame when used in an electric warmer",
+    "Good value for how many hours a single melt can run"
+  ],
+  cons: [
+    "Not for anyone who dislikes pine or woodsy scents",
+    "Needs a warmer, which is an extra purchase",
+    "Fades after a few uses, like most wax melts",
+    "A seasonal mood, so it feels less right in summer"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Yankee Candle Balsam & Cedar wax melts review is for anyone who wants their home to smell like a quiet winter evening without lighting a candle. Wax melts are simple: you place a cube in a warmer, the wax softens, and the scent drifts through the room. This one leans woodsy and fresh, which is a nice change from the sweet bakery scents that dominate the season.",
+        "I used it for a cosy house-prep evening before guests came over, and kept it going for several more nights. Below I cover the scent, how well it fills a room, how long a melt lasts, how it compares with other wax melts we have reviewed, and who should buy it."
+      ]
+    },
+    {
+      h: "Scent and first impressions",
+      p: [
+        "Cold out of the pack, the wax smells fresh and woodsy, with an evergreen feel that matches the name. Once it warms, the scent rounds out and becomes softer and cosier. I will not list a note pyramid from memory, because formulas and releases change, so check the label on your pack. What I can say is that it reads as pine and cedar wood rather than anything sugary.",
+        "Next to the Bath & Body Works Winter Candy Apple wax melts we reviewed, which are sweet and festive, this is drier and calmer. Compared with the WoodWick Fireside wax melts we reviewed, it is fresher and less smoky. If you want a warm, comforting blend, the Bath & Body Works Sweater Weather wax melt we reviewed is the cosier alternative."
+      ]
+    },
+    {
+      h: "Scent throw in a real room",
+      p: [
+        "In an open living room, one cube was enough to notice the scent within about twenty minutes, and two cubes made it clearly present from the doorway. In a smaller room, one cube was plenty. I prefer starting small and adding a second cube, because a strong woodsy scent can feel heavy if you overdo it.",
+        "The throw is steady rather than explosive. It does not blast you the moment you walk in, but it builds quietly and holds. I found it works best when the warmer sits away from open windows and draughts, because moving air carries the scent away before it settles into the room."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "A single melt stayed fragrant for several hours on my first session, then faded on the second and third day. That is normal for wax melts: the strongest scent comes early, and the cube slowly loses its punch. I replaced the wax when I could barely smell it after switching the warmer on.",
+        "Because you control how much wax goes in, cost per hour is easy to manage. A single cube for an evening is cheap compared with many candles, and you do not need to trim wicks or worry about soot. Prices change by store and sale, so compare a few trusted retailers before you buy, and consider multipacks if you plan to use them often."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, heat-safe surface, away from children, pets, curtains and anything flammable, and never leave it unattended for long stretches. Pop in one cube, switch it on, and give it half an hour. Do not mix different scents in the same dish without cleaning it first, because the blends can turn muddy.",
+        "When the scent fades, let the wax cool and set, then remove it with a tissue or a cotton swab and wipe the dish clean. Keep the unused cubes in their pack, away from heat and sunlight, so they stay fresh until the next evening.",
+        "My house-prep routine was simple: open the windows for ten minutes to air the room, tidy the main space, then close up and switch the warmer on about half an hour before guests arrived. That gave the scent time to settle so it felt like a gentle welcome rather than a wall of fragrance. If anyone in your home is sensitive to strong smells, keep the warmer in a well-ventilated room and use a single cube."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "Buy it if you like woodsy, fresh, wintry scents, want a flame-free way to prepare your home for guests, or are shopping for a seasonal gift that is not too sweet. It suits living rooms and hallways, and it pairs nicely with a simple tidy-up on a cold evening.",
+        "Skip it if you want a loud, sugary scent, if you dislike pine, or if you do not own a warmer and do not want one. If you prefer a clean, airy scent all year, the Yankee Candle Clean Cotton wax melts we reviewed are the better choice. Is it worth it? For a fresh, cosy winter scent at a fair price, yes."
+      ]
+    },
+    {
+      h: "My final take after several evenings",
+      p: [
+        "I liked this more than I expected. It made the room feel prepared and calm, and the woodsy scent suited the season without feeling cloying. It is not a showstopper, and it will not fill a very large space with one cube, but it did exactly what I wanted for a cosy evening.",
+        "If you are curious, start with a single cube in the room you use most, and judge it after a full evening rather than the first five minutes. If you enjoy it, buy a spare pack for the weeks before the holidays, because it also makes a thoughtful gift alongside a small warmer. Keep the pack sealed between uses, rotate it with one or two other scents so your nose does not get used to it, and remember that a scent you love in a small room can feel stronger than expected, so adjust the number of cubes to the space."
+      ]
+    }
+  ],
+  verdict: "Our Yankee Candle Balsam & Cedar wax melts review ends with a yes for winter evenings and house prep: fresh, woodsy and good value. Skip it if you want a loud, sweet scent for a very big room.",
+  bestFor: "Winter evenings, house prep before guests, fans of woodsy and fresh scents."
+},
+
+{
   slug: "cetaphil-daily-hydrating-lotion",
   category: "beauty",
   brand: "Cetaphil",
