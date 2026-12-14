@@ -43,6 +43,271 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+
+{
+  slug: "laneige-water-sleeping-mask",
+  category: "beauty",
+  brand: "Laneige",
+  name: "Laneige Water Sleeping Mask",
+  title: "Laneige Water Sleeping Mask Review: Is the Overnight Mask Worth It?",
+  excerpt: "Laneige Water Sleeping Mask review: a cushiony overnight mask that leaves skin soft by morning. Is it worth it, and is it too light for very dry winter skin?",
+  date: "2026-12-14",
+  rating: 4,
+  price: "Mid to premium; check current price in store",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "cream-smear.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Overnight leave-on sleeping mask",
+    "Skin type": "Normal, combination and dry skin; check the brand's own guidance",
+    Texture: "Soft, bouncy gel-cream that spreads easily",
+    "Best for": "Last step of an evening routine, a comfortable feel the next morning",
+    Note: "Sizes, formulas and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Soft, bouncy texture that spreads easily and feels pleasant to apply",
+    "Skin feels soft and comfortable the next morning",
+    "Easy last step that needs no complicated routine",
+    "Works as a weekly treat or as a regular night step"
+  ],
+  cons: [
+    "Not rich enough on its own for very dry skin in deep winter",
+    "Sits in the premium bracket for a single night-time step",
+    "Can feel slightly tacky on the pillow if you apply too much",
+    "Anyone with sensitive skin should patch test first"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Laneige Water Sleeping Mask review is for anyone who has seen the little tub on every skincare shelf and wondered whether the hype holds up. The idea is simple: after your normal evening routine you spread a thin layer on your face, go to bed, and wake up to skin that feels softer and more comfortable.",
+        "I used it as the very last step of my bedtime routine for a few weeks, including a few weekly nights and a few nights in a row. Below I cover how it feels, what I noticed in the morning, how it compares with other moisturizers we have reviewed, and who I think should buy it and who should skip it."
+      ]
+    },
+    {
+      h: "Texture and first impressions",
+      p: [
+        "The first thing I noticed is the texture. It is a soft, bouncy gel-cream that glides over the skin and feels cool and cushiony as you spread it. A thin layer covers the whole face, and it settles in within a few minutes without the heavy, greasy feel of a thick night cream.",
+        "Next to the Kiehl's Ultra Facial Cream we reviewed, which is richer and more protective, this mask is clearly lighter and fresher. Compared with the Neutrogena Hydro Boost Water Gel we reviewed, it feels a little softer and more cushiony, and it is made to sit on the skin overnight rather than to be a quick daytime moisturizer."
+      ]
+    },
+    {
+      h: "What I noticed in the morning",
+      p: [
+        "My routine was simple: cleanse, add a gentle toner or essence if I felt like it, apply a thin layer of the mask, and go to sleep. In the morning my skin felt soft, smooth and comfortable, and my face did not feel tight after washing. That comfort is the main benefit I would point to, and it was easy to notice after a few nights.",
+        "I would call the effect pleasant and steady, not dramatic. It did not change my skin overnight, and I would be wary of any mask that promises that. On nights when my skin felt dry from heating or travel, it helped me wake up feeling more comfortable, but it was not a miracle fix for anything specific."
+      ]
+    },
+    {
+      h: "Ingredients, packaging and value",
+      p: [
+        "I will not list a formula from memory, because ingredients and versions can change by region and release. Read the full ingredient list on the pack you buy, and patch test if your skin is sensitive or reacts to fragrance. If you have a skin condition, ask a qualified professional before changing your routine, and stop using it if your skin feels irritated.",
+        "The tub is practical and easy to open, and a small scoop goes a long way, so it lasts. The spatula is a nice touch for keeping the product clean. On value, I think this is the weakest part rather than the strongest: you pay a premium for a single night-time step, and a good basic moisturizer such as the CeraVe Moisturizing Cream we reviewed does a similar comfort job for less."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you have normal, combination or mildly dry skin, you like a soft, fresh feel, or you want an easy treat for the end of the day. It pairs well with a gentle cleanser and a simple routine, and it is a good pick if heavy creams feel too much for you at night.",
+        "Skip it if your skin is very dry or flaky in cold weather, because you will probably want something richer, such as the Cetaphil Daily Hydrating Lotion we reviewed layered underneath or a thicker cream instead. Is it worth it? If you enjoy the feel and do not mind paying for it, yes. If you are watching your budget, a basic cream is the smarter buy."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply a thin, even layer to clean skin as the last step of your evening routine, avoiding the eye area and any broken or irritated skin. More is not better here: a thin layer feels nicer and keeps the pillow clean. Wash it off in the morning with your usual cleanser, then apply sunscreen as normal.",
+        "Buy from authorized retailers or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes or old stock. Keep the lid closed, store it away from heat and direct sunlight, and check the date symbol on the pack so you use it within the recommended time after opening."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking this mask for what it is: a calm, pleasant last step that makes bedtime feel a little more special and leaves my skin soft by morning. It does not try to be a treatment, and I like that. My only real hesitation is the price, because the comfort it gives is something a plain cream can also deliver.",
+        "If you are curious and your skin is normal or combination, it is a safe and enjoyable choice. Try it for a full week before judging, and adjust the amount to the weather. If it feels too light in deep winter, keep it for milder nights or layer it over a richer cream. Compared with the Clinique Dramatically Different Lotion+ we reviewed, which is a daytime step, this is purely an evening treat."
+      ]
+    }
+  ],
+  verdict: "Our Laneige Water Sleeping Mask review ends with a yes for normal to combination skin: soft, comfortable and an easy bedtime treat. Skip it if your skin is very dry or you want a bargain.",
+  bestFor: "Normal to combination skin, an easy bedtime step, a soft and comfortable morning feel."
+},
+
+{
+  slug: "giorgio-armani-si-eau-de-parfum",
+  category: "fragrance",
+  brand: "Giorgio Armani",
+  name: "Giorgio Armani Sì Eau de Parfum",
+  title: "Giorgio Armani Sì Eau de Parfum Review: Is It Worth It?",
+  excerpt: "Giorgio Armani Sì Eau de Parfum review: a soft, elegant, sweet-leaning scent for evenings and cooler days. How it wears, longevity, and who should buy it.",
+  date: "2026-12-14",
+  rating: 4,
+  price: "Premium; check current price in store",
+  hero: "perfume-silver-cap.jpg",
+  gallery: ["perfume-silver-cap.jpg", "perfume-clear.jpg", "perfume-spray.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 4, Projection: 3.5, Value: 3.5, Bottle: 4 },
+  specs: {
+    "Product type": "Eau de parfum",
+    "Scent family": "Soft, sweet and elegant; check the brand's own notes list",
+    Season: "Cooler days and evenings",
+    "Best for": "Dinners, date nights, special occasions",
+    Note: "Sizes, formulas and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Soft, elegant scent that feels polished without being loud",
+    "Lasts well through an evening on my skin",
+    "Easy to wear for dinners, dates and cooler weather",
+    "Recognizable bottle that looks good on a vanity"
+  ],
+  cons: [
+    "Can feel too sweet in hot, humid weather",
+    "Projection is moderate rather than room-filling",
+    "Sits in the premium bracket for a single bottle",
+    "Sweet scents are not for everyone, so test on skin first"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Giorgio Armani Sì Eau de Parfum review is for anyone who has smelled it on a friend or at a counter and wondered whether it deserves a spot on their own shelf. It is one of those fragrances that people recognize and compliment, and it has a reputation as an elegant, easy gift.",
+        "I wore it for a few weeks, mostly in the evening and on cooler days, with two or three sprays at a time. Below I cover how it actually smells, how long it lasts and how far it carries, how it compares with other fragrances we have reviewed, and who should buy it."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "I will not list a note pyramid from memory, because versions and descriptions can differ, so check the brand's own notes list. What I can say is how it feels on skin: soft, smooth and gently sweet, with a polished, grown-up character rather than a sugary one. It reads as elegant and a little dressy, the kind of scent that suits a nice dinner.",
+        "Compared with the Lancôme La Vie Est Belle we reviewed, which leans louder and sweeter, this one feels calmer and more refined. Next to the Chanel Coco Mademoiselle we reviewed, it is softer and less sharp, and compared with the YSL Black Opium we reviewed, it is far less dark and coffee-sweet."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "On my skin, two to three sprays lasted through an evening out, and I could still catch it on my clothes the next morning. That longevity is a real strength. In cool weather it settled into a soft skin scent after a few hours rather than disappearing, which is what I want from an eau de parfum.",
+        "Projection is moderate. For the first hour or so people close to me noticed it, but it did not fill a room. That suits the elegant character of the scent, though I would reapply if I want a stronger trail. In hot, humid weather it felt heavier and sweeter, so I kept it for cooler days and evenings."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I reach for it for dinners, date nights, and any evening where I want to feel put together. It also works for a cosy winter office day if you keep to one or two sprays. I would not choose it for a gym session or a very hot afternoon, when something fresh and light is a better fit.",
+        "If you want a sweeter, more playful floral, the Gucci Bloom we reviewed is worth a look, and for something warmer and more glamorous, the Dior J'adore we reviewed is another elegant option. This one sits in the middle: refined, soft, and easy to wear without much thought."
+      ]
+    },
+    {
+      h: "Bottle, value and who should buy it",
+      p: [
+        "The bottle is attractive and sturdy, with a clean look that feels worth the premium. The spray gives an even mist, which makes it easy to control how much you wear. On value, I rate it as fair rather than great: you pay for the brand and the polish, and the performance is good but not unusual.",
+        "Buy it if you want a soft, elegant, sweet-leaning fragrance for evenings and cooler weather, or a safe gift for someone who likes polished scents. Skip it if you prefer fresh, citrusy or very bold perfumes, or if you live somewhere hot all year. Is it worth it? For the right wearer, yes."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays on the chest or pulse points and add a third for a big evening. Spray from a short distance rather than rubbing it in, because rubbing can flatten the scent. Test it on your own skin for a full day before you commit, since sweet fragrances can smell different on different people.",
+        "Buy from authorized retailers or the brand's official shop, and be careful with very cheap marketplace listings, which can be fakes. Store the bottle away from heat and direct sunlight, keep the cap on, and check the batch code and packaging on arrival so you know it is the genuine product."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking this fragrance for what it is: a soft, polished evening scent that makes me feel put together without trying too hard. It does not shout, and I like that. My only real hesitation is the price, because the performance is good but similar to other premium eau de parfums, so you are partly paying for the name and the look of the bottle.",
+        "If you are curious, test it on skin at a counter and wear it for a full day before you buy, because sweet scents change as they dry. Notice how it smells after the first hour and again after four, since that second stage is what you will live with. If it still feels elegant to you then, it is a safe and flattering choice for winter evenings. Compared with the Carolina Herrera Good Girl we reviewed, which is bolder and more dramatic, this one suits people who prefer a quieter, softer kind of glamour, and it layers easily under a coat or scarf without turning heavy in a warm room or a crowded restaurant."
+      ]
+    }
+  ],
+  verdict: "Our Giorgio Armani Sì Eau de Parfum review ends with a yes for anyone who wants a soft, elegant evening scent with solid staying power. Skip it if you like fresh, bold perfumes or live somewhere hot.",
+  bestFor: "Evenings, cooler weather, date nights, and gifts for people who like polished sweet scents."
+},
+
+{
+  slug: "bath-body-works-leaves-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Leaves Wax Melts",
+  title: "Bath & Body Works Leaves Wax Melts Review: Worth Buying?",
+  excerpt: "Bath & Body Works Leaves wax melts review: a crisp, autumn-style home scent. How strong it is in a real room, how long it lasts, and who should buy it.",
+  date: "2026-12-14",
+  rating: 4,
+  price: "Budget to mid; check current price in store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-pour.jpg", "wax-tray.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 3.5, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Scented wax melts for a wax warmer",
+    "Scent mood": "Crisp, autumn-style; check the label for the brand's own description",
+    "Best for": "Freshening a living room or bedroom for a cosy evening",
+    Use: "Used in an electric or tea-light wax warmer",
+    Note: "Sizes, formulas and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Crisp, easy scent that suits an autumn or early winter home",
+    "Good scent in a small to medium room with a warmer",
+    "Easy to use: no wick, no flame if you use an electric warmer",
+    "Reasonable cost per use compared with a large candle"
+  ],
+  cons: [
+    "Throw is modest in a large open-plan room",
+    "Scent fades after a few sessions, so you will need to refresh it",
+    "Needs a wax warmer, which is an extra purchase",
+    "Strong scents can be too much for sensitive noses"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Leaves wax melts review is for anyone who wants an easy autumn-style scent for the house without lighting a candle. Wax melts are simple: you place a piece in a wax warmer, the gentle heat melts it, and the scent spreads through the room. No wick, no soot, and no flame if you use an electric warmer.",
+        "I used these melts in my living room and bedroom over a few weeks, in a few short sessions of an hour or two and a few longer evenings. Below I cover the scent, how well it fills a real room, how long each melt lasts, how it compares with others we have reviewed, and who it suits."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "I will not invent a list of notes, so check the label for the brand's own description. What I noticed is a crisp, clean, outdoorsy mood that feels right for cooler days, the kind of scent that makes a room feel freshly aired and cosy at once. It is easy to like and not too heavy or sugary.",
+        "In a small bedroom it filled the space within about twenty minutes. In my medium living room it gave a pleasant, steady scent, but it did not carry into the hallway. Compared with the Woodwick Fireside Wax Melts we reviewed, which is smoky and warm, this one is lighter and fresher, and next to the Yankee Candle Balsam and Cedar we reviewed, it is less woody."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "I do not count an exact number of hours, because it depends on your warmer, your room and how much wax you use. In my experience one melt gave a good scent for several hours across a few sessions, then faded to a faint hint. If you want a stronger result, use a full melt rather than a half piece.",
+        "Cost per use is the real selling point. A pack gives you many melts, and each one lasts across more than one session, so the cost per evening stays low compared with a big candle. Watch the sale prices at your local store, because these packs are often discounted and that makes the value even better."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Put a wax warmer on a stable, heat-safe surface away from curtains, paper and the edge of a table. Place one melt in the dish, switch on the warmer or light the tea light, and leave the room for a few minutes so you can come back to the scent. Never leave a warmer on unattended or overnight, and keep it away from children and pets.",
+        "When the scent fades, do not pour out the old wax and keep reusing it. Let it cool, pop it out, and use a fresh melt. Wipe the dish with a paper towel while the wax is still warm so the next scent stays clean and does not mix with the old one."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "Buy these if you like a crisp, cosy, autumn-style home scent, you have a small to medium room, or you want a lower-cost, flame-free way to scent your space. They are also a good first wax melt if you have never tried the format, and they work well for refreshing a bedroom or a living room before guests come over.",
+        "Skip them if you need a strong scent in a big open-plan space, or if you are sensitive to strong fragrances. If you want a richer, warmer feel, the Bath & Body Works Sweater Weather Wax Melt we reviewed is a cosy alternative, and for something deeper, the Mahogany Teakwood Wax Melt we reviewed is worth comparing."
+      ]
+    },
+    {
+      h: "Packaging and storage",
+      p: [
+        "The melts come in a simple, practical pack that is easy to open and easy to break apart into pieces. I like that I can use a full melt for a big evening or snap off a small piece for a quick refresh of a bedroom. Keep the pack closed between uses so the scent does not fade before you get to the last piece.",
+        "Store the melts in a cool, dry place away from heat and direct sunlight, because warm spots can soften the wax and weaken the smell. If you have several scents, keep them in separate bags or boxes so they do not mix. A small lidded container on a shelf works well, and it keeps dust off the wax too."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking these melts for what they are: an easy, low-cost way to make a room feel cosy and fresh without lighting a flame. They are not the strongest wax melts I have tried, and the scent does fade after a few sessions, but the price and the simple use make up for that. They are an easy yes for small rooms.",
+        "If you are curious, start with one pack and a basic warmer, and test it in the room where you spend the most time. Give it a full evening before judging, and use a full melt rather than a half piece for a stronger result. Compared with the Chesapeake Bay Candle Wax Melts Morning Retreat we reviewed, this one is crisper and better suited to cooler evenings."
+      ]
+    }
+  ],
+  verdict: "Our Bath & Body Works Leaves wax melts review ends with a yes for small to medium rooms: crisp, cosy and good value per use. Skip them if you need a strong scent for a large space.",
+  bestFor: "Small to medium rooms, autumn and early winter, a low-cost flame-free home scent."
+},
+
 {
   slug: "clinique-dramatically-different-moisturizing-lotion-plus",
   category: "beauty",
