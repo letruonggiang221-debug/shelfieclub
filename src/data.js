@@ -43,6 +43,268 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+{
+  slug: "garnier-skinactive-micellar-cleansing-water-pink",
+  category: "beauty",
+  brand: "Garnier",
+  name: "Garnier SkinActive Micellar Cleansing Water (Pink)",
+  title: "Garnier Micellar Cleansing Water Review: Worth It for Dry Skin?",
+  excerpt: "Garnier SkinActive Micellar Cleansing Water review: a no-rinse pink-bottle cleanser for normal to dry skin. How it lifts makeup, how it feels, and who it suits.",
+  date: "2026-12-15",
+  rating: 4,
+  price: "Budget-friendly; check the current price at your store",
+  hero: "cosmetics-pink.jpg",
+  gallery: ["cosmetics-pink.jpg", "lotion-tube.jpg", "serum-shelf.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 4.5, Packaging: 3.5 },
+  specs: {
+    "Product type": "No-rinse micellar cleansing water",
+    "Version": "Pink bottle, made for normal to dry skin",
+    "Best for": "First step of an evening routine, lifting makeup with a cotton pad",
+    Fragrance: "Check the label on your bottle; formulas can differ by market",
+    Note: "Sizes and prices vary by store; read the label on your own bottle"
+  },
+  pros: [
+    "Lifts everyday makeup with a cotton pad and very little effort",
+    "Light, watery feel that does not leave a heavy film",
+    "No rinsing needed, handy on tired evenings",
+    "Easy to find and gentle on the budget"
+  ],
+  cons: [
+    "Waterproof eye makeup needs a second pass or a dedicated remover",
+    "Some skin can feel slightly sticky if you do not follow with a rinse or moisturizer",
+    "Uses a lot of cotton pads",
+    "Not a replacement for a proper second cleanse on heavy makeup days"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Garnier Micellar Cleansing Water review is for anyone who wants a quick, no-fuss first step at the end of the day. The pink-bottle version is the one made for normal to dry skin, and it is probably the most recognizable micellar water on a drugstore shelf. You soak a cotton pad, wipe over your face, and the makeup comes away without any rinsing at the sink.",
+        "I used it as the first step of my evening routine for a few weeks, mostly on days with light makeup and a few days with a full face. Below I cover how it feels, how well it lifts makeup, how it sits with the rest of a routine, and who should skip it."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The liquid is thin and watery, a lot like water with a very slight slip. It soaks into a cotton pad quickly, so you do not need to drench it. On the skin it feels cool and light, and it does not foam or smell strongly of anything heavy. If scent matters to you, check the label on your bottle, because formulas can differ between markets.",
+        "After wiping, my skin felt clean and soft rather than tight, which is what I want from a cleanser aimed at normal to dry skin. I did notice a slightly damp, faintly tacky feel if I left it on without doing anything else, so I follow it with a splash of water or go straight to moisturizer."
+      ]
+    },
+    {
+      h: "Results after a few weeks",
+      p: [
+        "On a normal day with light makeup, one soaked pad over each eye and one over the face was enough to lift most of it. I am not going to promise deep cleaning or anything clinical: this is a gentle makeup remover, and that is how I treat it. It does the job of getting the day off your face without a fuss.",
+        "Waterproof mascara and long-wear eyeliner were the weak spot. I had to hold the pad on my eye for a few seconds and wipe a second time, and some days I still reached for a dedicated eye remover. If you wear heavy makeup, think of this as the first cleanse rather than the only one."
+      ]
+    },
+    {
+      h: "How it fits into a routine",
+      p: [
+        "My evening routine with it is simple: micellar water first, then a gentle gel or cream cleanser if I wore a lot of makeup or sunscreen, then moisturizer. On lazy nights I wipe, rinse my face with water, and moisturize. Compared with the CeraVe Hydrating Facial Cleanser we reviewed, which you rinse off, this one is faster but less thorough on its own.",
+        "Because it is a no-rinse formula, it is also handy when traveling or when you are too tired to stand at the sink. It pairs well with a simple lotion such as the Cetaphil Daily Hydrating Lotion we reviewed, and I would still follow it with a moisturizer from the La Roche-Posay Toleriane line if my skin felt dry."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you have normal to dry skin, wear light to moderate makeup, and want an affordable, easy first step. It is a good fit for beginners who do not want a complicated routine, and for anyone who likes the satisfying wipe-and-done feeling of a cotton pad.",
+        "Skip it if you wear heavy or waterproof makeup most days, if you prefer to rinse everything off, or if you dislike using disposable pads. If your skin reacts easily to new products, patch test first and read the ingredient list on your own bottle, because I cannot judge your skin for you."
+      ]
+    },
+    {
+      h: "Packaging and where to buy",
+      p: [
+        "The pink bottle with a white cap is easy to spot and easy to use. The cap is simple, and I had no leaks in my bag, though the bottle is large enough that I would decant it into a small container for a short trip. The clear liquid makes it easy to see how much is left.",
+        "You can find it at most drugstores and large online retailers, and it is often on sale, so compare prices before you buy. Make sure you pick the pink version if you have normal to dry skin, because other colors in the range are made for different skin types."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking this micellar water for what it is: an easy, low-cost way to take the day off your face without a fuss. It is not the most thorough cleanser I have tried, and it will not replace a proper second cleanse on a heavy makeup day, but the simple use and the gentle feel make up for that. It earns a spot in the bathroom for light-makeup days.",
+        "If you are curious, start with one bottle and test it for a full week before judging. Use enough liquid to soak the pad, hold it on the eye for a few seconds, and follow with moisturizer. Compared with the Neutrogena Hydro Boost Water Gel we reviewed, which is a moisturizer, this sits at the opposite end of the routine: it is the first step, not the last."
+      ]
+    }
+  ],
+  verdict: "Our Garnier Micellar Cleansing Water review lands on a yes: a gentle, affordable first cleanse for normal to dry skin and light makeup. Skip it as your only cleanser if you wear heavy waterproof makeup.",
+  bestFor: "Normal to dry skin, light to moderate makeup, quick no-rinse evenings, budget buyers."
+},
+{
+  slug: "dolce-gabbana-light-blue-eau-de-toilette",
+  category: "fragrance",
+  brand: "Dolce & Gabbana",
+  name: "Dolce & Gabbana Light Blue Eau de Toilette",
+  title: "Dolce & Gabbana Light Blue EDT Review: Is It Worth Buying Today?",
+  excerpt: "Dolce & Gabbana Light Blue EDT review: a bright, lemon-led daytime scent. How it smells, how long it lasts, how it projects, and who should buy it.",
+  date: "2026-12-15",
+  rating: 4,
+  price: "Mid-range; check current price at your retailer",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-spray.jpg", "perfume-silver-cap.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 3, Projection: 3.5, Value: 4, Bottle: 4.5 },
+  specs: {
+    Concentration: "Eau de Toilette",
+    "Scent family": "Fresh citrus; check the brand's own note list for your bottle",
+    "Best for": "Mornings, warm days, office and casual daytime wear",
+    Season: "Spring and summer first, works as a bright pick-me-up in winter",
+    Note: "Sizes and prices vary by store; read the label on your own bottle"
+  },
+  pros: [
+    "Bright, clean citrus opening that feels instantly awake",
+    "Easy to wear: rarely too loud for an office or a small room",
+    "Recognizable blue-and-white bottle with a lemon-topped cap",
+    "Great for warm days and a quick morning reset"
+  ],
+  cons: [
+    "Longevity is moderate and needs a top-up on long days",
+    "Projection softens after the first hour or two",
+    "Too fresh and light for people who want a rich evening scent",
+    "Citrus openings can feel sharp if you over-spray"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Dolce & Gabbana Light Blue EDT review is for anyone wondering whether the famous blue-and-white bottle is worth buying. It is one of the most recognized fresh fragrances on the shelf, and the idea is simple: a bright, lemon-led, clean scent meant for the daytime. I wore it over several weeks, mostly in the morning before heading out.",
+        "Below I cover how it actually smells, how long it lasts on my skin, how far it projects, where it works best, and how it compares with other fragrances we have reviewed. I will not invent a list of notes, so check the brand's own description for your bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The first impression is crisp citrus, with a lemon-fresh sparkle that is hard to miss. It feels like opening a window on a bright morning. Underneath, the brand describes a dry, woody, cedar-like feel, and I could pick up a soft, clean dryness as the citrus settles. It never turned sweet or heavy on me.",
+        "That clean, airy feel is the whole point. If you like scents that smell like fresh laundry, cold water and sunshine, this will make sense to you. If you prefer gourmand or dark amber perfumes, it will feel too light. Next to the Gucci Bloom EDP we reviewed, which is floral and creamy, Light Blue is far more sparkling and much less soft."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "I do not have a lab, so these are my own experiences. With two sprays on a mild day, the scent stayed clear for a few hours and then became a soft skin-close trace. In warm weather the citrus fades faster, which is normal for fresh fragrances. I would call the longevity moderate, not strong.",
+        "Projection is similar: the first hour gives a pleasant cloud that people near me could notice, and then it settles down close to the skin. That is good for offices and close company, but if you want a scent trail, look at something richer such as the Giorgio Armani Si EDP we reviewed. I carry a small decant for a midday top-up."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "This is my morning and daytime pick: a quick spritz after getting dressed, before coffee, before work, before a casual lunch. It is also a good choice for warm weather, travel days and gym bags. I would not choose it for a formal dinner or a cold winter night out, where a deeper scent will feel more fitting.",
+        "Compared with the Marc Jacobs Daisy EDT we reviewed, which is soft and floral, Light Blue is cleaner and more citrus-led. Compared with the Dior Sauvage EDT we reviewed, which is more masculine and spicy, it is brighter and lighter. It is a good unisex-leaning option, though the brand markets it by line, so check which version you are buying."
+      ]
+    },
+    {
+      h: "Bottle and design",
+      p: [
+        "The bottle is the other reason people buy it. The pale blue glass, the white lettering and the lemon-topped cap make it look good on a shelf or vanity. The cap clicks on securely, and the spray gave me a fine, even mist rather than a few big droplets. It feels like a luxury pick without being fussy.",
+        "Because the glass is pale and the scent is light, keep it out of direct sun and heat to protect it. A cool drawer or a shelf away from the window works well. If you travel, a small travel atomizer is easier to carry than the full bottle."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "You can find Light Blue at department stores, beauty retailers and online shops. Because it is so popular, prices vary and sales are common, so compare a few sellers and buy from a trusted retailer to avoid fakes. Check the packaging, batch code and cap on arrival.",
+        "I use one spray at the neck and one on each wrist, which is plenty for an office. For a warm day outdoors you can add a third spray on clothes, but with citrus openings more is not better. Apply to clean, moisturized skin and the scent will last a little longer."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking Light Blue for what it is: a bright, clean, easy daytime scent that makes a morning feel fresher. It is not the longest-lasting perfume I have tried, and the projection softens quickly, but the scent is pleasant and the bottle is a joy to own. It is an easy yes if you want a light citrus signature for warm days and casual wear.",
+        "If you are unsure, try a sample or a small bottle first and wear it on your skin for a full day before buying a big one. Citrus scents can smell different on different people, so test it where you plan to wear it. Compared with the Chanel Coco Mademoiselle EDP we reviewed, it is far lighter and much less opulent. If your wardrobe is full of heavy evening scents, Light Blue makes a useful contrast: something you can reach for on a busy weekday morning when you want to smell fresh without thinking about it, and it layers well with a simple unscented body lotion."
+      ]
+    }
+  ],
+  verdict: "Our Dolce & Gabbana Light Blue EDT review ends with a yes for anyone who wants a bright, clean daytime scent: easy to wear, great bottle, moderate longevity. Skip it if you want a rich, long-lasting evening perfume.",
+  bestFor: "Mornings, warm weather, office wear, anyone who likes fresh citrus scents."
+},
+{
+  slug: "bath-body-works-mistletoe-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Mistletoe Wax Melts",
+  title: "Bath & Body Works Mistletoe Wax Melts Review: Worth Buying?",
+  excerpt: "Bath & Body Works Mistletoe wax melts review: a festive pine-and-berry home scent. How strong it is in a real room, how long it lasts, and who should buy it.",
+  date: "2026-12-15",
+  rating: 4,
+  price: "Budget to mid; check current price in store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-block.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 3.5, "Burn time": 3.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Scented wax melts for a wax warmer",
+    "Scent mood": "Festive pine and berry; check the label for the brand's own description",
+    "Best for": "Wrapping nights, holiday hosting, a cosy living room",
+    Use: "Used in an electric or tea-light wax warmer",
+    Note: "Sizes, formulas and prices vary by store and release; read the label on your pack"
+  },
+  pros: [
+    "Festive pine-and-berry mood that fits December well",
+    "Flame-free if you use an electric warmer",
+    "Easy to snap off a small piece for a quick refresh",
+    "Reasonable cost per use compared with a large candle"
+  ],
+  cons: [
+    "Throw is modest in a big open-plan room",
+    "The scent fades after a few sessions, so you will need fresh pieces",
+    "Needs a wax warmer, which is an extra purchase",
+    "Very seasonal, so it feels out of place after the holidays"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Mistletoe wax melts review is for anyone who wants a festive scent in the house without lighting a candle. The idea is simple: you place a melt in a wax warmer, gentle heat softens it, and the scent drifts through the room. No wick, no soot, and no open flame if you use an electric warmer.",
+        "I used these melts on a wrapping night in my living room, and on a few evenings in my bedroom. Below I cover how the scent comes across, how well it fills a real room, how long each melt lasts, how it compares with others we have reviewed, and who it suits."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "I will not invent a list of notes, so check the brand's own description on the pack. What I noticed is a green, pine-like freshness with a sweeter berry feel on top, which is exactly the kind of mood you expect from a mistletoe scent. It smells like the holidays without being heavy or sugary.",
+        "In a small bedroom it filled the space within about twenty minutes. In my medium living room it gave a pleasant, steady background scent while I wrapped gifts, though it did not reach the hallway. Compared with the Yankee Candle Balsam and Cedar Wax Melts we reviewed, which is woodier, this one is greener and a little fruitier."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "I do not count an exact number of hours, because it depends on your warmer, your room and how much wax you use. In my experience one full melt gave a good scent for several hours over a couple of evenings, then faded to a faint hint. For a stronger result, use a whole cube rather than a half piece.",
+        "Cost per use is the main selling point. A pack gives you plenty of melts, and each one lasts across more than one session, so the cost per evening stays low compared with a big candle. Watch for store sales in the holiday season, because these packs are often discounted, which improves the value even more."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Put a wax warmer on a stable, heat-safe surface away from wrapping paper, ribbon, curtains and the edge of a table. This matters on a gift-wrapping night, when paper is everywhere. Place a melt in the dish, switch on the warmer, and step away for a few minutes so you notice the scent when you come back. Never leave a warmer on unattended or overnight.",
+        "When the scent fades, let the wax cool, pop it out, and use a fresh melt rather than topping up the old wax. Wipe the dish with a paper towel while the wax is still warm, so the next scent stays clean and does not mix with the old one."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "Buy these if you love a festive, green-and-berry home scent, you have a small to medium room, or you want a flame-free way to get the holiday mood going. They are a good first wax melt if you have never tried the format, and they work well before guests arrive or during a cosy evening in.",
+        "Skip them if you need a strong scent in a big open space, or if you are sensitive to fragrance. For a warmer, sweeter feel, the Bath & Body Works Winter Candy Apple Wax Melts we reviewed is a good alternative, and the Bath & Body Works Sweater Weather Wax Melt we reviewed is cosier and softer."
+      ]
+    },
+    {
+      h: "Packaging and storage",
+      p: [
+        "The melts come in a simple, festive pack that is easy to open and easy to break apart. I like that I can drop in a full cube for a big evening or snap off a small piece for a quick refresh. Keep the pack closed between uses so the scent does not fade before you reach the last piece.",
+        "Store the melts in a cool, dry place away from heat and direct sunlight, since warm spots can soften the wax and weaken the smell. If you have several scents, keep them in separate bags so they do not mix. A small lidded box on a shelf works well and keeps dust off the wax."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking these melts for what they are: an easy, low-cost way to make a room feel festive without lighting a flame. They are not the strongest wax melts I have tried, and the scent does fade after a few sessions, but the price and the simple use make up for that. They are an easy yes for small rooms during the holiday season.",
+        "If you are curious, start with one pack and a basic warmer, and test it in the room where you spend the most time. Give it a full evening before judging, and use a whole cube rather than a half piece for a stronger result. Compared with the Bath & Body Works Leaves Wax Melts we reviewed, this one is greener and a touch sweeter."
+      ]
+    }
+  ],
+  verdict: "Our Bath & Body Works Mistletoe wax melts review ends with a yes for small to medium rooms in December: festive, flame-free and good value per use. Skip them if you need a strong scent for a large space.",
+  bestFor: "Holiday evenings, small to medium rooms, gift-wrapping nights, a low-cost flame-free home scent."
+},
+
 
 {
   slug: "laneige-water-sleeping-mask",
