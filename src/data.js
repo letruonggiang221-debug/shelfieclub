@@ -44,6 +44,270 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "aveeno-daily-moisturizing-lotion",
+  category: "beauty",
+  brand: "Aveeno",
+  name: "Aveeno Daily Moisturizing Lotion",
+  title: "Aveeno Daily Moisturizing Lotion Review: Is It Worth It?",
+  excerpt: "Aveeno Daily Moisturizing Lotion review: an oat-based pump lotion for everyday dryness. How it feels, how it wears through the day, and who should skip it.",
+  date: "2026-12-16",
+  rating: 4,
+  price: "Budget-friendly; check the current price at your store",
+  hero: "lotion-hands.jpg",
+  gallery: ["lotion-hands.jpg", "lotion-tube.jpg", "serum-shelf.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4, Ingredients: 4, Value: 4.5, Packaging: 4 },
+  specs: {
+    "Product type": "Everyday body and hand lotion",
+    "Key ingredient": "Oat-based formula (check the label on your bottle)",
+    "Best for": "Morning routine, hands, arms, legs and dry patches",
+    Format: "Pump bottle in a green bottle with an oat leaf logo",
+    Fragrance: "Check the label; versions and markets can differ",
+    Note: "Sizes and prices vary by store; read the label on your own bottle"
+  },
+  pros: [
+    "Light, non-greasy feel that rubs in quickly",
+    "Pump bottle makes a fast morning routine easy",
+    "Soft skin that lasts through a normal day for me",
+    "Easy to find and kind to the budget"
+  ],
+  cons: [
+    "Very dry skin may want a richer cream at night",
+    "The scent, if your version has one, will not suit everyone",
+    "Not the best pick for a very cold, windy day outdoors",
+    "Basic packaging with little to look at"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Aveeno Daily Moisturizing Lotion review comes from a few weeks of using it as the last step of my morning routine. The green pump bottle with the oat leaf logo is one of the most recognizable things on a drugstore shelf, and it has stayed popular for a simple reason: it is an easy, no-fuss lotion that does what an everyday lotion should do.",
+        "I do not expect miracles from a lotion at this level, and I would not trust one that promised them. What I wanted to know was whether it keeps my skin soft, whether it feels pleasant in a rushed morning, and whether it is worth buying again. Here is what I found.",
+        "One note on how I tested it: I used it in a normal routine, not in a lab, and I tried it on my hands, forearms and legs, with a little on my cheeks on drier days. Your climate, your skin type and the version of the lotion you buy will all change the result, so read this as one honest user experience and not a guarantee."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The lotion is light and creamy rather than thick. One pump is enough for both hands and a forearm, and it spreads easily without dragging. It rubs in within a minute or so, and I could pick up my phone and get dressed right after without leaving marks on a sleeve.",
+        "I found it a good fit for the hands, arms and legs, and I patted a small amount onto my cheeks on days when my face felt dry. If your version is scented, you will notice a light, clean smell for a short time. I would check the label on your own bottle, because formulas can differ between markets and I do not want to guess at it for you."
+      ]
+    },
+    {
+      h: "Results after a few weeks",
+      p: [
+        "My skin felt soft and smooth after each use, and in normal indoor weather that softness carried through a typical day. I will not promise anything clinical here, and I did not do any lab testing. This is simply what a regular user would notice: skin that feels comfortable instead of tight.",
+        "On colder, windier days I felt it wear off by the afternoon on my hands, and I reapplied. For very dry patches around the knees and elbows, I would layer it with something richer at night. Compared with the Cetaphil Daily Hydrating Lotion we reviewed, I found this one slightly lighter, while the Clinique Dramatically Different Moisturizing Lotion+ we reviewed felt a little more cushioned on the face."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you want a dependable, easy lotion for everyday use, if you like a pump bottle, and if you do not want to spend much. It suits normal to mildly dry skin well and is a good starter for anyone building a simple routine. It also works well as a shared lotion for a household, since it is not heavy or fussy.",
+        "Skip it if your skin is very dry and needs a thick cream, if you want a fragrance-free product and your version has a scent, or if your skin reacts easily to new products. Patch test first and read the ingredient list on your own bottle, because I cannot judge your skin for you, and I am not making any medical claims. If you have a skin condition, talk to a professional before changing your routine, and use this lotion as a simple everyday moisturizer rather than as a treatment.",
+        "One more tip from my own use: apply it while the skin is still slightly damp after a shower, because that is when it spread best and felt most comfortable on me. On dry skin it still works, but it takes a little more massage to rub in."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "My routine is simple: after a shower, pat the skin dry, pump once or twice, and rub in until the lotion disappears. On the face, I use a small amount after cleansing and before sunscreen, and I keep it away from my eyes. For the hands, a quick pump at the sink is enough.",
+        "You can find it at most drugstores and large online retailers, and it is often on sale, so compare prices before you buy. Look at the label for the version you want, since the line includes more than one type of lotion, and make sure the green pump bottle you pick matches the one you are expecting."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking this lotion for what it is: a reliable, quick, comfortable moisturizer for the start of the day. It is not the richest, and it will not replace a thick night cream for very dry skin, but the pump, the light feel and the low cost make it an easy lotion to recommend.",
+        "If you are curious, start with one bottle and use it daily for a full week before judging. Compared with the La Roche-Posay Toleriane Double Repair Moisturizer we reviewed, this one is simpler and lighter, and the other is the one I would reach for when my skin felt more sensitive. If you already own a favorite lotion, I would not rush to replace it, but if you need a simple, inexpensive backup for the bathroom or your bag, this is a sensible choice."
+      ]
+    }
+  ],
+  verdict: "Our Aveeno Daily Moisturizing Lotion review lands on a yes: an easy, light, affordable everyday lotion that keeps skin soft through a normal day. Skip it if you need a thick cream for very dry skin.",
+  bestFor: "Normal to mildly dry skin, morning routines, hands and body, budget buyers."
+},
+{
+  slug: "burberry-her-eau-de-parfum",
+  category: "fragrance",
+  brand: "Burberry",
+  name: "Burberry Her Eau de Parfum",
+  title: "Burberry Her Eau de Parfum Review: Is It Worth Buying Now?",
+  excerpt: "Burberry Her Eau de Parfum review: a warm, fruity evening scent in a red bottle with a gold cap. How it smells, how long it lasts, and who it suits.",
+  date: "2026-12-16",
+  rating: 4,
+  price: "Mid-range designer pricing; check the current price at your store",
+  hero: "perfume-spray.jpg",
+  gallery: ["perfume-spray.jpg", "perfume-black-gold.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4, Projection: 4, Value: 3.5, Bottle: 4.5 },
+  specs: {
+    "Product type": "Eau de parfum",
+    "Scent family": "Warm and fruity (check the brand's official note list)",
+    "Best for": "Evenings out, cooler weather, going-out outfits",
+    Bottle: "Red bottle with a gold cap",
+    Note: "Sizes and prices vary by store; read the box on your own bottle"
+  },
+  pros: [
+    "Warm, fruity scent that feels right for an evening out",
+    "Eye-catching red bottle with a gold cap",
+    "Pleasant first spritz that I found easy to like",
+    "A fun unboxing and a nice gift idea"
+  ],
+  cons: [
+    "Designer pricing is higher than a drugstore scent",
+    "Too sweet and fruity for people who like fresh or woody scents",
+    "Can feel heavy in hot weather",
+    "Longevity is good, not outstanding, in my testing"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Burberry Her Eau de Parfum review comes from an unboxing and a few weeks of wearing it, mostly in the early evening before heading out. The red bottle with the gold cap is hard to miss, and the box makes a good first impression. The question I care about is the same as with every fragrance we review: is the scent worth the shelf space, and is it worth the price?",
+        "I am not going to copy the brand's marketing copy or invent a note list I cannot verify. I will tell you how it smelled to me, how it behaved on skin, and where it fits next to the other perfumes we have reviewed.",
+        "I wore it on different days: once to a dinner, once to a casual weekend outing, and a few times just at home while getting ready. That gave me a fair sense of whether it behaves the same in different moods, and whether it feels right for more than one kind of outfit."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The first spritz is warm and fruity, with a juicy, almost jammy feel that I found easy to like right away. It is not a shy scent. It feels playful and a little dressy, the kind of fragrance that suits a night out more than a trip to the office. If you want the exact notes, check the brand's official list, because I would rather not guess at them.",
+        "As it settles on skin, the fruitiness softens and the scent turns rounder and warmer. On my wrist it felt cozy rather than sharp. I found it nicer in cooler weather, since a warm, sweet scent can feel heavy when it is hot outside."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays, one on the neck and one on the wrist, I could still smell it after a few hours of wear, and a coworker noticed it when we stood close. I did not run a lab test, and wear time changes with skin type, weather and how many sprays you use, so treat this as one person's experience in mild, indoor weather.",
+        "Projection was moderate. It was noticeable without filling the room, which I prefer for a scent that is sweet and warm. If you want a scent that announces itself from across the room, you may want to add an extra spray, and if you are sensitive to sweet fragrances, start with one."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I reach for it on evenings out, dinners and weekends in cooler weather. Compared with the Dolce & Gabbana Light Blue Eau de Toilette we reviewed, which is bright and fresh, this is warmer and sweeter. It sits closer to the Giorgio Armani Si Eau de Parfum we reviewed in how dressy it feels, though the fruity side is more obvious here.",
+        "If you like the Carolina Herrera Good Girl Eau de Parfum we reviewed, you will probably find the same going-out mood in this one, with a fruitier mood. For daytime or hot weather, I would pick something fresher.",
+        "One more thing worth saying: scent is personal, and a fruity, warm perfume like this one can smell different on every person. If you are buying it as a gift, I would pick a recipient who likes warm, sweet scents, and keep the receipt in case they prefer something else."
+      ]
+    },
+    {
+      h: "The bottle and unboxing",
+      p: [
+        "The unboxing is part of the fun. The box opens cleanly, the red bottle comes out with a satisfying weight, and the gold cap gives it a finished look on a vanity. The spray gave a fine, even mist in my tests, with no leaking in my bag.",
+        "A red bottle on a shelf photographs well, which is a small point, but it matters if you like your vanity to look good. It also makes a nice gift, since the packaging feels like a treat from the first look."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "You can find it at most department stores, beauty retailers and large online shops. Prices change from store to store and from week to week, so compare a few before you buy, and make sure the seller is a trusted one so you get the real thing. Check the label for the size and type before you pay.",
+        "For sprays, I use one on each side of the neck and one on the wrist for an evening out, and one or two for a quieter day. Let it dry down for a few minutes before judging it, and test it on your skin instead of a paper strip, because scent changes from person to person."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking this fragrance as a warm, fruity, dressy scent for the evening. It is not the cheapest, and it will not please people who like fresh or woody scents, but the bottle, the unboxing and the way it wears make it feel like a treat for what you pay.",
+        "If you are on the fence, try it in a store first, wear it for a few hours, and see how it develops on your skin. Then decide, and do not rush. Compared with the Marc Jacobs Daisy EDT we reviewed, which is lighter and more floral, this one is more of an evening perfume, and I would pick it when I want to feel a little dressed up.",
+        "I would also say the price is the main thing to think about. It is a designer fragrance, so it costs more than a drugstore scent, and whether that is worth it depends on how much you value the bottle, the brand and the unboxing. For me, the pleasure of wearing it on a night out makes it a reasonable treat, though I would wait for a sale if I could."
+      ]
+    }
+  ],
+  verdict: "Our Burberry Her Eau de Parfum review lands on a yes for evening wear: a warm, fruity, dressy scent in a standout bottle. Skip it if you prefer fresh scents or wear fragrance mostly in hot weather.",
+  bestFor: "Evenings out, cooler weather, gift buyers, fans of warm and fruity scents."
+},
+{
+  slug: "yankee-candle-macintosh-wax-melts",
+  category: "home-scents",
+  brand: "Yankee Candle",
+  name: "Yankee Candle MacIntosh Wax Melts",
+  title: "Yankee Candle MacIntosh Wax Melts Review: Worth the Buy?",
+  excerpt: "Yankee Candle MacIntosh wax melts review: a classic apple scent for a cosy, guest-ready home. How the scent throws, how it melts, and who should skip it.",
+  date: "2026-12-16",
+  rating: 4,
+  price: "Budget-friendly; check the current price at your store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-pour.jpg", "wax-tray.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 4, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Scented wax melts for a wax warmer",
+    "Scent": "Classic apple",
+    "Best for": "Quick house-prep before guests, living rooms and cosy evenings",
+    "Needs": "A wax warmer (sold separately)",
+    Note: "Pack sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Recognizable, friendly apple scent that fills a room",
+    "Break off one cube at a time and control the strength",
+    "Flameless, so it is easy to set up and leave",
+    "Satisfying to watch the wax melt and pool"
+  ],
+  cons: [
+    "Needs a wax warmer, which is an extra purchase",
+    "Fruity apple will not suit those who prefer woody or floral scents",
+    "Scent fades as the wax gets used up",
+    "Plastic packaging is basic and not very eco-friendly"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Yankee Candle MacIntosh wax melts review comes from using the cubes in a small living room over a few weeks, mostly as quick house-prep before guests came over. MacIntosh is a classic apple scent from the brand, and the pack is easy to spot on the shelf. You break off a cube, drop it in a warmer, and the room starts to smell like a cosy apple kitchen.",
+        "I am not going to promise that it removes odors or does anything clinical. I want to tell you how it smelled, how it melted, and whether it is a good deal for what you pay.",
+        "I used it in a warmer on a side table in my living room, with a soft lamp on, and I kept the routine simple: one cube, a few hours, then a fresh cube the next time. That gave me a realistic feel for how it behaves in an ordinary home and not in a showroom."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The scent is a warm, friendly apple. It reads as fresh and fruity rather than sweet like candy, and it is the kind of smell that makes a room feel lived in. If you want a precise note list, check the label on your own pack, because I do not want to invent details I cannot verify.",
+        "In a small living room with the door open, I could smell it from the next room within the first half hour of the warmer running. In a bigger open space, the scent was gentler, so you may need two cubes. Scent throw changes with the room size, the warmer and the airflow, so treat my experience as one example."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "A single cube gave me a good few hours of scent in a small room, and the strength faded gradually as the wax was used up. I did not run a timed test, and the result depends on your warmer, so I cannot give you a precise number. When the smell is weak, I swap the wax for a new cube.",
+        "The pack is made of small cubes, so you can use one at a time. That makes the cost per hour feel low compared with a candle, and you avoid wasting a whole jar. Compared with the Bath & Body Works Mistletoe Wax Melts we reviewed, I found this one lighter and fruitier, with less of a winter feel."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Set your warmer on a flat, stable surface, away from children and pets, and break off one cube into the dish. Switch it on and let it warm up for a few minutes. When you want to change scents, wait until the wax has cooled, then wipe it out with a paper towel instead of washing it down the sink.",
+        "I keep the warmer in a spot where air moves, and not right next to a window, since a draft can carry the scent away. Never leave a warmer on while you are out, and follow the instructions that come with it.",
+        "For guests, I start the warmer about half an hour before they arrive, so the scent is already in the air when they walk in, and I turn it off when the evening ends. If the room feels too fragrant, open a window for a few minutes, or use half a cube next time."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "It is a good fit if you like fruity, homey scents, if you want a flameless option, and if you like to refresh your home before guests arrive. It is also a handy choice for renters and anyone who wants to try a scent without paying for a whole candle.",
+        "Skip it if you prefer woody or spicy scents, if you do not own a warmer, or if you are sensitive to fragrance. Compared with the Bath & Body Works Leaves Wax Melts we reviewed, which leans toward fall, this one is more of a fresh apple. The Yankee Candle Balsam & Cedar Wax Melts we reviewed are a better pick for a woody feel."
+      ]
+    },
+    {
+      h: "Packaging and where to buy",
+      p: [
+        "The pack is simple, with a clear label showing the Yankee Candle name and the MacIntosh scent. It is easy to snap a single cube off, and I had no mess in the cupboard. It is not the most eco-friendly packaging, and that is worth noting.",
+        "You can find it at many home stores and large online retailers, and it often goes on sale, so compare prices before you buy. Check the label to make sure you pick the MacIntosh scent, and read the instructions for your own warmer.",
+        "Because the cubes are small, a pack lasts a good while if you use it a cube at a time, and it stores easily in a drawer. Keep it away from heat and sunlight so the wax does not soften in the pack, and close the pack well between uses so the scent stays fresh."
+      ]
+    },
+    {
+      h: "My final take after a few weeks",
+      p: [
+        "I came away liking these melts for what they are: an easy, friendly way to make a home feel ready for company. They are not the strongest scent I have tried, and the apple will not appeal to everyone, but the small cubes, the flameless use and the low cost make them easy to recommend.",
+        "If you are on the fence, buy one pack, use a cube in your usual room, and see whether the scent suits you before stocking up."
+      ]
+    }
+  ],
+  verdict: "Our Yankee Candle MacIntosh wax melts review lands on a yes: a friendly, affordable apple scent that makes a room feel ready for guests. Skip it if you want woody scents or have no warmer.",
+  bestFor: "Fruity scent fans, guest-ready living rooms, flameless users, budget buyers."
+},
+
+{
   slug: "garnier-skinactive-micellar-cleansing-water-pink",
   category: "beauty",
   brand: "Garnier",
