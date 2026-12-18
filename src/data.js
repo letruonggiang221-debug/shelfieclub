@@ -44,6 +44,237 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "loreal-paris-revitalift-triple-power-anti-aging-moisturizer",
+  category: "beauty",
+  brand: "L'Oréal Paris",
+  name: "L'Oréal Paris Revitalift Triple Power Anti-Aging Moisturizer",
+  title: "L'Oréal Revitalift Triple Power Moisturizer Review: Worth It?",
+  excerpt: "L'Oréal Paris Revitalift Triple Power Anti-Aging Moisturizer review: how the drugstore cream feels, how my skin looked after weeks, and who should skip it.",
+  date: "2026-12-18",
+  rating: 4,
+  price: "Drugstore pricing; check the current price at your store",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "serum-shelf.jpg", "lotion-tube.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4, Ingredients: 4, Value: 4.5, Packaging: 3.5 },
+  specs: {
+    "Product type": "Anti-aging face moisturizer",
+    "Key ingredients": "Pro-Retinol, vitamin C and hyaluronic acid (check the label on your own jar)",
+    "Skin type": "Normal to dry, mature skin",
+    "Best for": "Morning or evening routine, early fine lines, dull-looking skin",
+    Fragrance: "Check the label; versions can differ",
+    Note: "Formulas, sizes and SPF versions vary by market; read the box on your own product"
+  },
+  pros: [
+    "Comfortable, cushiony cream that sits well under makeup",
+    "Skin looked smoother and more even to me after a few weeks",
+    "Drugstore price for an active-ingredient formula",
+    "Easy to add to a simple routine in one step"
+  ],
+  cons: [
+    "A retinol-type ingredient can irritate sensitive skin at first",
+    "Not rich enough for very dry skin in a cold, dry winter",
+    "Needs sunscreen every morning if your version has no SPF",
+    "Jar packaging is less hygienic than a pump"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This L'Oréal Paris Revitalift Triple Power Anti-Aging Moisturizer review comes from several weeks of using the cream as the last step of my skincare routine. It is one of the best-known drugstore anti-aging creams, and the name \"Triple Power\" points to a mix of Pro-Retinol, vitamin C and hyaluronic acid. I wanted to know whether it feels good enough to use every day, and whether the price makes sense.",
+        "I tested it in a normal routine, not in a lab, so treat this as one honest user experience. I used it after cleansing and toner, with sunscreen on top in the morning. Formulas, sizes and SPF versions differ by country, so check the label on your own box before you buy.",
+        "Before I started, my main goals were simple: skin that looks a little smoother, a little less dull, and comfortable under makeup. I was not chasing a big change, and I think that is the right way to approach any drugstore anti-aging cream. A cream like this works through small daily steps, so the real test is whether you will enjoy using it every day for a month or more."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The cream is soft and cushiony, thicker than a gel but not heavy. A small pea-sized amount covered my face and neck, and it spread without dragging. It took a couple of minutes to settle, and then my skin felt comfortable instead of tight. Makeup went on over it without pilling when I waited a few minutes.",
+        "If your version has a scent, it is light and fades quickly, but I would check the label if you are sensitive to fragrance. Compared with the Neutrogena Hydro Boost Water Gel we reviewed, this feels richer and more like a traditional night cream, while the Hydro Boost is lighter and better for oily skin.",
+        "The jar has a wide opening and a flat lid. I used a clean spatula for each scoop, which keeps the cream cleaner and wastes less product. The cream did not separate or change color over my testing period. One jar lasted a long time because the pea-sized amount really is enough, so the cost per use is lower than the shelf price suggests."
+      ]
+    },
+    {
+      h: "Results after a few weeks",
+      p: [
+        "In the first week I mostly noticed comfort: my skin felt soft in the morning and looked a little less dull. After about three to four weeks of regular use, my skin looked smoother and more even to me. I did not see any dramatic change, and I would be wary of any cream that promised one. This is the kind of gradual, modest improvement a regular user might notice.",
+        "Anything with a retinol-type ingredient asks for patience. I started every second night and then moved to daily use. I had a little dryness around the nose at the start, and it settled once I slowed down. I cannot make any medical claims, and results will depend on your skin, your climate and how consistent you are.",
+        "A few practical notes from my routine: I kept the rest of my routine boring and gentle, with a mild cleanser and a simple sunscreen, so I could tell what the cream was doing. I avoided exfoliating acids on the same nights. If your skin stings, burns or gets red, stop using the cream and ask a professional. A cream is not a treatment, and patience matters more than the product."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "Buy it if you are in your late twenties or older, want a simple anti-aging step without a high price, and have normal to slightly dry skin. It is a good first step into retinol-type products because it is gentler than many prescription options, though I would still patch test first.",
+        "Skip it if your skin is very sensitive, if you are pregnant or nursing (ask your doctor about retinol-type ingredients), or if you need a very rich cream in a harsh winter. If you already use a strong retinol serum, do not stack this on top without advice. Compared with the CeraVe Moisturizing Cream we reviewed, this one targets fine lines, while the CeraVe is the safer choice for barrier repair."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply a pea-sized amount to clean, dry skin and spread it over the face and neck, avoiding the eye area. If your version has no SPF, use sunscreen every morning, because retinol-type ingredients can make skin more sensitive to the sun. I like it best at night and a lighter layer in the morning.",
+        "You can find it at most drugstores and big online retailers, and it often goes on sale, so compare prices. Make sure you pick the version you want, such as day or night, with or without SPF, because the line includes several. Store it with the lid closed and keep it out of hot places."
+      ]
+    }
+  ],
+  verdict: "This L'Oréal Paris Revitalift Triple Power Anti-Aging Moisturizer review shows a comfortable, fairly priced cream that gives modest, gradual results. It is worth it for normal to dry mature skin, but not for very sensitive or very dry skin.",
+  bestFor: "Normal to dry skin, early fine lines, budget buyers, anyone starting retinol-type products.",
+},
+{
+  slug: "calvin-klein-ck-one-eau-de-toilette",
+  category: "fragrance",
+  brand: "Calvin Klein",
+  name: "Calvin Klein CK One Eau de Toilette",
+  title: "Calvin Klein CK One Eau de Toilette Review: Still Worth It?",
+  excerpt: "Calvin Klein CK One Eau de Toilette review: a fresh, unisex citrus scent from 1994. How it smells, how long it lasts, and who should skip it today.",
+  date: "2026-12-18",
+  rating: 4,
+  price: "Affordable designer pricing; check the current price at your store",
+  hero: "ck-one.jpg",
+  gallery: ["ck-one.jpg", "perfume-clear.jpg", "perfume-spray.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 3, Projection: 3.5, Value: 4.5, Bottle: 4 },
+  specs: {
+    "Product type": "Eau de toilette, unisex",
+    "Scent family": "Fresh, citrus and aromatic (check the brand's official note list)",
+    "Launched": "1994",
+    "Best for": "Daytime, office, warm weather, layering",
+    Bottle: "Clear glass bottle with a screw cap",
+    Note: "Sizes and prices vary by store; read the box on your own bottle"
+  },
+  pros: [
+    "Clean, bright citrus scent that is easy to wear",
+    "Unisex, so it works for almost anyone",
+    "Great for warm weather, work and school",
+    "Often one of the better-value designer scents"
+  ],
+  cons: [
+    "Longevity is moderate; I reapplied after a few hours",
+    "Projection is soft, so it stays close to the skin",
+    "Not a standout for a special evening",
+    "Very popular, so it is not unique"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Calvin Klein CK One Eau de Toilette review comes from several weeks of wearing the scent to work and on weekends. CK One launched in 1994 as one of the first mainstream unisex fragrances, and it is still easy to find. I wanted to know whether it holds up today, when there are so many sweeter, louder perfumes on the shelf.",
+        "I am not going to copy the brand's marketing copy or invent a note list I cannot verify. I will tell you how it smelled to me, how it behaved on skin, and where it fits next to other scents we have reviewed.",
+        "I tested it the way most people wear a daily scent: a quick spray after a shower, then out the door. I did not save it for special occasions. That matters, because CK One is a scent built for easy, everyday use, and it makes sense to judge it by how it feels on a normal Tuesday and not only on a perfect date night."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is bright and citrusy, like fresh lemon and bergamot with a green, slightly tea-like feel. After a few minutes it settles into something soft, clean and airy, with a hint of floral freshness and a light musky base. It does not smell sweet or heavy. It smells like clean skin and a fresh shirt.",
+        "Compared with the Dolce & Gabbana Light Blue Eau de Toilette we reviewed, CK One is less sweet and more green, while Light Blue leans toward lemon and apple. Next to the Marc Jacobs Daisy EDT we reviewed, it feels simpler and more neutral.",
+        "What I like most is that it does not demand attention. It smells the same on a cool morning as on a warm afternoon, just a little stronger in the heat. People who are new to perfume often find it a comfortable starting point, because it is clean and familiar and does not feel like a big commitment."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the neck and one on the wrists, I got a soft scent for a few hours in 30°C weather, then it faded to a skin scent. This is normal for a fresh citrus eau de toilette. In cooler weather, it stayed on my clothes a little longer than on my skin.",
+        "Projection is moderate to soft. People close to me could smell it, but it did not fill a room. That is a plus in an office or on public transport, and a minus if you want a scent trail. A small travel spray in the bag solves the longevity issue.",
+        "If you want it to last longer, spray a little on your clothes (test a hidden spot first) and on your hair brush. Moisturized skin also holds scent better than dry skin, so a plain, unscented lotion helps. I would not pay extra for the bigger bottle unless you plan to wear it daily, because fresh citrus scents can lose their brightness over a year or two."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "CK One works best in the daytime: work, school, errands, the gym bag, and hot summer days. It is also a very good gift because few people dislike it. For a date night or a winter party, I would reach for something warmer and sweeter, like the Burberry Her Eau de Parfum we reviewed.",
+        "It also layers well. A spray over a light body lotion helps it last a bit longer, and it can sit under a stronger scent without clashing. If you want something safe and fresh to wear every day, this is a strong pick."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "You can find CK One at most department stores, drugstores and large online retailers, often on sale. Check that the seller is reputable, and read the label so you know whether you are buying the eau de toilette or a flanker version. Sizes range from small travel bottles to large ones.",
+        "Start with two to three sprays on pulse points, such as the neck and wrists. Because it is fresh and light, four sprays is fine for a hot day. Do not rub your wrists together, because it can dull the opening. Store the bottle away from heat and sunlight."
+      ]
+    }
+  ],
+  verdict: "This Calvin Klein CK One Eau de Toilette review comes down to value and ease. It is a clean, citrus, unisex scent that is still worth it as an everyday fragrance, but it is not for people who want strong longevity or a bold, sweet scent.",
+  bestFor: "Daytime wear, warm weather, work, first-time perfume buyers, anyone who wants one scent to share.",
+},
+{
+  slug: "yankee-candle-christmas-cookie-wax-melts",
+  category: "home-scents",
+  brand: "Yankee Candle",
+  name: "Yankee Candle Christmas Cookie Wax Melts",
+  title: "Yankee Candle Christmas Cookie Wax Melts Review: Worth It?",
+  excerpt: "Yankee Candle Christmas Cookie wax melts review: how the sweet baked-cookie scent fills a room, how long a melt lasts, and who should pick a different scent.",
+  date: "2026-12-18",
+  rating: 4,
+  price: "Mid-range; check the current price at your store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-block.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Scented wax melts for a warmer",
+    "Scent family": "Sweet, baked goods, vanilla and spice (check the label for the official description)",
+    "Best for": "Holiday season, kitchens, living rooms, cozy evenings",
+    Format: "Pack of breakable wax cubes",
+    "Use with": "An electric or tealight wax warmer",
+    Note: "Pack sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Warm, sweet cookie scent that feels like the holidays",
+    "Wax cubes break into small pieces, so you control the strength",
+    "Fills a medium room quickly in my testing",
+    "No flame needed with an electric warmer"
+  ],
+  cons: [
+    "Too sweet for people who prefer fresh or woody scents",
+    "The scent fades after a few hours of heat",
+    "Strong in a small room, so start with a small piece",
+    "Needs a warmer, which is an extra cost"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Yankee Candle Christmas Cookie wax melts review comes from several evenings of melting them in a small living room and a kitchen. The scent is described by the brand as a sweet baked-cookie style, and that matches what I noticed. I wanted to know whether it smells like real cookies or like a sugary air freshener, how well it fills a room, and whether it is worth buying more than once.",
+        "I used an electric wax warmer, one cube segment at a time. I did not use any lab equipment, so treat the times below as one user's experience that depends on your room and your warmer.",
+        "I tested it over about a week, in the evening, with the windows closed for the first hour and then slightly open. I paid attention to three things: the first smell from the cold cube, the scent while melting, and what the room smelled like the next morning. A good wax melt should be pleasant at all three stages, not just when you first open the pack."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The cold wax smells sweet and buttery, with vanilla, sugar and a little warm spice. Once melted, the scent opens up and feels cozy, more like a bakery than a perfume. It is clearly a gourmand scent. It is not subtle, but it is not harsh either.",
+        "In a small living room, one segment was enough to be noticeable within about ten to fifteen minutes. In a bigger open kitchen, I needed two segments to get the same feel. Compared with the Yankee Candle Vanilla Cupcake Wax Melt we reviewed, Christmas Cookie is a little more spiced and less like frosting.",
+        "The next morning, the living room had a faint, soft cookie smell, not a heavy one. It did not cling to the sofa or curtains too much, and it was gone by midday once the windows were open. That is a plus if you do not want the smell to linger, and a minus if you want a long-lasting background scent."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "One segment gave me a strong scent for roughly two to three hours, and a lighter scent after that. When the scent faded, I added a new piece or stirred the melted wax. These are conditions-based estimates in a warm room with the door closed, and your results will differ.",
+        "To work out the cost per hour, divide the pack price by the number of segments, then by the hours you get from each. In my use, it came out as a fair value for a branded wax melt, though not the cheapest. If you want a bigger saving, buy during a sale and use half a segment in a small room.",
+        "Packaging is practical: the cubes are sold in a pack that is easy to store, and the segments snap apart cleanly. Keep the pack closed and away from heat so the scent stays fresh, and use older packs first. Scents in wax melts can soften with time, so I would not stock up on more than a season of packs."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, stable, heat-safe surface, away from kids, pets and curtains. Break a small segment off the cube and put it in the dish. Never leave an electric or candle warmer unattended, and never add water. When the scent fades, let the wax cool, then pop the old wax out and refill.",
+        "To keep the scent clean, do not mix old and new scents in the same dish. Wipe the dish with a paper towel while the wax is warm, and use a fresh piece for the next scent. If you notice a headache or irritation from fragrance, stop and ventilate the room."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This is a good pick if you love sweet, cozy, holiday scents and want your home to smell like baking without turning on the oven. It suits kitchens, living rooms and gifts. Compared with the Bath & Body Works Mistletoe Wax Melts we reviewed, this one is sweeter and more food-like.",
+        "Skip it if you prefer fresh, clean or woody scents, if you are sensitive to strong fragrances, or if you share a small space with someone who dislikes sweet smells. In that case, look at our Glade Cashmere Woods wax melts review for a calmer option."
+      ]
+    }
+  ],
+  verdict: "This Yankee Candle Christmas Cookie wax melts review ends with a clear answer: it is worth buying for a cozy, sweet holiday scent that fills a room well. It is not for fans of fresh scents or anyone sensitive to heavy fragrance.",
+  bestFor: "Holiday season, sweet and cozy scent lovers, kitchens and living rooms, gift buyers.",
+},
+{
   slug: "aveeno-daily-moisturizing-lotion",
   category: "beauty",
   brand: "Aveeno",
