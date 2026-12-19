@@ -44,6 +44,269 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "vaseline-intensive-care-advanced-repair-unscented-lotion",
+  category: "beauty",
+  brand: "Vaseline",
+  name: "Vaseline Intensive Care Advanced Repair Unscented Lotion",
+  title: "Vaseline Advanced Repair Unscented Lotion Review: Worth It?",
+  excerpt: "Vaseline Intensive Care Advanced Repair Unscented Lotion review: a light, fast-absorbing body lotion for post-shower use. Texture, feel and who should skip it.",
+  date: "2026-12-19",
+  rating: 4,
+  price: "Affordable drugstore pricing; check the current price at your store",
+  hero: "lotion-hands.jpg",
+  gallery: ["lotion-hands.jpg", "lotion-tube.jpg", "cream-smear.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 5, Packaging: 4 },
+  specs: {
+    "Product type": "Body lotion",
+    "Skin type": "Normal to dry; check the label if your skin is sensitive",
+    Fragrance: "Unscented version",
+    "Best for": "Post-shower moisturizing, arms and legs, daily use",
+    Texture: "Light lotion, not a thick balm",
+    Note: "Sizes and prices vary by store; read the label on your own bottle"
+  },
+  pros: [
+    "Light texture that spreads easily over arms and legs",
+    "Absorbs quickly, so you can dress right after",
+    "Unscented, so it will not clash with your perfume",
+    "Easy to find and easy on the budget"
+  ],
+  cons: [
+    "Not as rich as a cream if your skin is very dry",
+    "Needs a second layer on cold, windy days",
+    "Basic formula with nothing exciting to talk about",
+    "Pump or cap design depends on the size you buy"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Vaseline Intensive Care Advanced Repair Unscented Lotion review comes from a few weeks of using it as my default body lotion after the shower. I grabbed it because it is one of the most recognizable drugstore bottles out there, and because I wanted a simple, unscented lotion that would not fight with the perfumes I wear and review.",
+        "I am not going to repeat the marketing language on the bottle or promise anything medical. I will tell you what it felt like, how it behaved on my skin in winter, and who I think will like it. My routine was the same each time: lotion on slightly damp skin, then get dressed."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The lotion is light and smooth, closer to a milk than a thick cream. It spreads in a few strokes without dragging, which matters when you are in a hurry in the morning. There is no sticky film left on the surface, and I could put on a shirt almost right away without that tacky feeling some body lotions leave behind.",
+        "Because it is unscented, there is no perfume smell to get in the way. I noticed only a mild, neutral lotion smell that disappeared within a minute. If you spray a fragrance afterwards, as I often do, nothing competes with it. That is a big reason I like it for daily use."
+      ]
+    },
+    {
+      h: "Results after a few weeks",
+      p: [
+        "After about three weeks of using it once a day, my arms and legs felt soft and comfortable through most of the day. In dry winter air, I still needed a second layer on my shins in the evening. That is normal for a lightweight lotion, and it is a good reminder that texture and richness go hand in hand.",
+        "I would not call it a dramatic fix for very dry or irritated skin. It is a dependable everyday moisturizer, and it does that job well. If you have a skin condition, talk to a professional and read the ingredient list on your bottle first. Compared with the CeraVe Moisturizing Cream we reviewed, it is lighter and faster, but less cushiony."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This lotion is a good fit if you want a quick post-shower step, a fragrance-free option that plays well with perfume, or a budget-friendly body lotion for the whole family. It is also handy if you dislike heavy creams that take a long time to sink in.",
+        "Skip it if your skin gets very tight and flaky, or if you prefer a rich, balm-like feel. In that case, a thicker cream such as the Aveeno Daily Moisturizing Lotion or a richer jar product is a better match. And if you are sensitive to any ingredient, always test a small area before using it all over."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "For the best feel, apply it within a few minutes of getting out of the shower while your skin is still slightly damp. Use a small amount for each arm and leg, spread it with long strokes, and rub the last bit into elbows and knees. Wait a minute before dressing, especially in light-colored clothes.",
+        "You can find it at most drugstores, supermarkets and online retailers. Check that the seller is reputable and read the label to make sure you are buying the unscented version, since the brand makes several lotions. Store the bottle at room temperature, away from direct heat."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is where this lotion shines. A single bottle lasts a long time when you use a small amount on each limb, and it costs far less than most department-store body creams. I never felt that I was giving up anything important for the price, apart from richness. If you are comparing it with a pricey jar of cream, think about how much of that price is packaging and how much is skin feel.",
+        "If I could change one thing, I would add a richer option for winter. The lightweight feel is great in the morning but thin by night on dry shins. My fix was simple: lotion after the shower, then a small dab of a thicker cream on elbows, knees and heels. That combination cost me very little and worked well through the coldest weeks."
+      ]
+    },
+    {
+      h: "Quick answers: unscented, layering and daily use",
+      p: [
+        "Is it really unscented? To my nose, yes. I noticed only a faint, neutral lotion smell that faded quickly, and it did not interfere with any perfume I sprayed afterwards. If you are very sensitive to smell, read the label and test it on a small patch first.",
+        "Can you use it every day? I did, once a day after the shower, and it felt comfortable. Can you layer it? Yes, it sits well under a heavier cream. Can you use it on your face? I would not, because it is made as a body lotion, and facial skin often needs a different formula. When in doubt, follow the directions on your own bottle. My simple routine was the same every day, and that consistency is what made the lotion feel reliable: a few seconds of effort, a pleasant finish, and no need to think about it again until the next shower. For a basic step, that is exactly what I want."
+      ]
+    }
+  ],
+  verdict: "This Vaseline Intensive Care Advanced Repair Unscented Lotion review ends in a simple verdict: it is a light, fast, no-nonsense body lotion that earns a spot in a daily routine. It is worth it for budget-minded buyers and perfume lovers, but very dry skin will want something richer.",
+  bestFor: "Post-shower routines, budget buyers, perfume wearers who want an unscented lotion, normal to mildly dry skin.",
+},
+{
+  slug: "chloe-eau-de-parfum",
+  category: "fragrance",
+  brand: "Chloé",
+  name: "Chloé Eau de Parfum",
+  title: "Chloé Eau de Parfum Review: Soft Powdery Rose, Worth It?",
+  excerpt: "Chloé Eau de Parfum review: a soft, powdery rose scent in a pear-shaped bottle. How it smells, how long it lasts, and who should skip it before you buy.",
+  date: "2026-12-19",
+  rating: 4,
+  price: "Mid-range designer pricing; check the current price at your store",
+  hero: "perfume-silver-cap.jpg",
+  gallery: ["perfume-silver-cap.jpg", "perfume-spray.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 3.5, Projection: 3.5, Value: 3.5, Bottle: 5 },
+  specs: {
+    "Product type": "Eau de parfum, women's",
+    "Scent family": "Soft floral, powdery rose (peony, rose and magnolia are the notes most people mention)",
+    "Best for": "Daytime, office, brunch, finishing touch before going out",
+    Bottle: "Pear-shaped glass bottle with a rose-gold cap and ribbon detail",
+    Note: "Sizes and prices vary by store; read the box on your own bottle"
+  },
+  pros: [
+    "Soft, elegant floral that is easy to wear",
+    "Beautiful pear-shaped bottle with a rose-gold cap",
+    "Works from the office to a weekend lunch",
+    "Does not smell loud or sugary"
+  ],
+  cons: [
+    "Longevity is moderate; I reapplied after the afternoon",
+    "Projection is gentle, not a scent trail",
+    "Powdery rose is not for everyone",
+    "Designer price is higher than drugstore scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Chloé Eau de Parfum review comes from several weeks of wearing it as my last step before leaving the house. The bottle is what catches your eye first: a pear-shaped glass body with a rose-gold cap and a small ribbon detail. It looks like something you leave out on the vanity, not hide in a drawer.",
+        "I did not want to copy the brand's description or make up a list of notes I cannot confirm. So I will stick to how it smelled on me, how it behaved through the day, and who I think will enjoy it. I wore it in cool December weather and in warm, stuffy rooms, with two sprays each time."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The scent is a soft, powdery floral. I get a gentle rose first, with a clean, slightly creamy feel that people often describe as peony and magnolia. It is not sweet like a dessert perfume and not sharp like a green floral. It smells polished, calm and a little vintage, in a good way.",
+        "Next to the Gucci Bloom Eau de Parfum we reviewed, Chloé is softer and more powdery, while Bloom is greener and more white-floral. Next to the Lancôme La Vie Est Belle Eau de Parfum, it is much less gourmand and far less sweet. If you want a perfume that feels like fresh laundry and rose petals, this is closer to what you are looking for."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the neck and one on the wrists, the scent stayed noticeable on my skin for a few hours in 30°C weather, then faded to a soft skin scent. In cooler air it lasted longer, especially on a scarf or a coat collar. I would call the longevity moderate, not long-lasting.",
+        "Projection is gentle. Someone sitting next to me could smell it, but it never filled a room. That is perfect for an office or a close dinner, and a minus if you want a scent that trails behind you. A small travel atomizer in the bag makes it easy to refresh after lunch.",
+        "To help it last, spray after moisturizing, because scent holds better on hydrated skin. An unscented lotion works well for that. Do not rub your wrists together, since it can dull the top notes."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "Chloé is a daytime and early-evening perfume. It suits the office, a brunch, a shopping day and a calm dinner. It is also a nice gift for someone who likes elegant, classic scents and does not want something too sweet or too loud.",
+        "For a night out in winter, I would reach for something warmer, such as the Dior J'adore Eau de Parfum or the Burberry Her Eau de Parfum we reviewed. And if you like very fresh scents, the Calvin Klein CK One Eau de Toilette is a better match. Chloé sits in the middle: soft, floral and refined, without trying too hard."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "You can find it at department stores, beauty retailers and large online shops. Buy from a reputable seller, check the box and batch details, and be careful with prices that look too good to be true. Sizes vary, so read the label before you order.",
+        "Start with two sprays on the neck and one on the wrists. If you like a stronger presence, add one on your clothes (test a hidden spot first). Store the bottle away from heat, light and bathroom steam so the scent stays true for as long as possible."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and the bottle",
+      p: [
+        "Chloé is not a bargain scent, and the score reflects that. You are paying for a refined floral, a prestige name and one of the prettiest bottles on the shelf. For me, the bottle adds real pleasure: the cap lifts off with a satisfying feel, and the pear shape looks lovely beside other perfumes on a tray. That counts for something when you use a scent every day.",
+        "If you only care about performance per dollar, you can find louder and longer-lasting perfumes for less. But if you want a scent that feels calm, elegant and easy to wear to work, I think the price is fair, especially when you find it on sale from a trusted seller. Smaller sizes are a good way to try it first."
+      ]
+    },
+    {
+      h: "Quick answers: who wears it and when",
+      p: [
+        "Is it too old-fashioned? I do not think so. The powdery rose feels classic, but it is light enough to feel modern on a young wearer. Is it a winter scent or a summer scent? It works year-round, though I reach for it more in spring and on cool, bright days, where the soft floral stands out.",
+        "Does it suit a first-time perfume buyer? Yes, because it is not loud, sweet or complicated. Does it suit a gift? Absolutely: the bottle looks great unwrapped. Remember that scent is personal, so try it on your skin before you buy, and give it a few hours to see how it settles. I also suggest wearing it on two or three different days before deciding, since weather, mood and skin change how a soft floral comes across, and a single test in a shop rarely tells the whole story."
+      ]
+    }
+  ],
+  verdict: "This Chloé Eau de Parfum review ends on a positive note: it is a soft, powdery rose perfume in a gorgeous bottle, worth it for anyone who likes classic, polished florals. Skip it if you need strong longevity, a loud projection or a sweet, gourmand scent.",
+  bestFor: "Daytime wear, office, brunch, gifts, people who like soft powdery florals.",
+},
+{
+  slug: "bath-body-works-fresh-balsam-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Fresh Balsam Wax Melts",
+  title: "Bath & Body Works Fresh Balsam Wax Melts Review: Pine Scent",
+  excerpt: "Bath & Body Works Fresh Balsam Wax Melts review: a crisp pine and fir scent for a flame-free winter home. Scent throw, burn time and who should skip it.",
+  date: "2026-12-19",
+  rating: 4,
+  price: "Mid-range wax melt pricing; check the current price at your store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-block.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, "Scent throw": 4, "Burn time": 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Wax melts for an electric wax warmer",
+    "Scent family": "Fresh pine and fir, evergreen",
+    "Best for": "Living room, winter and holiday season, flame-free scenting",
+    Format: "Break-apart wax cubes",
+    Note: "Count, weight and price vary by store; read the pack on your own box"
+  },
+  pros: [
+    "Crisp pine scent that feels like a winter forest",
+    "No open flame, so it is easier in a busy home",
+    "Easy to break off a small cube for a small room",
+    "Fills a living room within a short time"
+  ],
+  cons: [
+    "Scent fades after a few uses of the same cube",
+    "Cost per hour is higher than a simple tea light melt",
+    "Needs a wax warmer, which is sold separately",
+    "Strong pine will not suit everyone"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Fresh Balsam Wax Melts review comes from using the melts in my living room for a couple of weeks of December mornings. I wanted a winter scent that smells like a pine forest without the sweetness of a bakery or the heavy spice of a holiday candle. The box is easy to spot on the shelf, and the green wax cubes break apart cleanly.",
+        "These are wax melts, not candles. You need an electric warmer, and there is no flame. That is a big plus if you have kids, pets or a drafty room. I kept the notes simple and honest: what I smelled, how long it lasted, and what it cost me in real use."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The scent is crisp and green, pine and fir with a cool, slightly resinous feel. It smells like a freshly cut tree in a cold room, not like a sweet candle. When I dropped one cube into the warmer dish, I could smell it from the doorway within about fifteen minutes, and it filled most of the living room.",
+        "Compared with the Yankee Candle Balsam and Cedar Wax Melts we reviewed, this one is brighter and less woody. Next to the Glade Cashmere Woods Wax Melts, it is much fresher and less soft. If you want a clean, forest-like scent for the season, this is a strong choice."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "One cube lasted me several evenings of a few hours each, but the scent was strongest in the first couple of sessions. After that it softened, and I swapped in a fresh cube. In a small room, half a cube is enough, which stretches the pack further.",
+        "The cost per hour depends on how many cubes you use and how often. If you run the warmer all day, you will go through the pack faster than you think. A smart habit is to run it for a few hours, turn it off, and reuse the same wax until the scent is gone. Do not pour the wax out while it is soft, since it can stain."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, stable surface away from the edge of a table, and keep it out of reach of children and pets. Break off one cube for a small room and two for a large one, drop it in the dish and switch on the warmer. Never leave it running while you are out or asleep.",
+        "When the scent fades, let the wax cool and pop it out, or wipe it with a paper towel while it is warm. Use a clean dish before changing scents, so the pine does not mix with the next one. Store unused cubes in the box away from sunlight."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "These wax melts are a great fit if you like a classic evergreen scent, want a flame-free option for the holidays, or need a quick way to freshen a living room before guests arrive. They also make a decent small gift, paired with a simple warmer.",
+        "Skip them if you prefer sweet or gourmand scents, if you are sensitive to strong fragrance, or if you want a candle with a flickering flame. For that, a jar candle such as the Bath & Body Works Mahogany Teakwood 3-Wick Candle we reviewed gives a different, warmer mood."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and packaging",
+      p: [
+        "The packaging is simple and easy to recognize, and the cubes are easy to break into smaller pieces, which helps stretch the pack. I like that I can use half a cube in a small room instead of wasting a full one. Wax melts also let you change the scent quickly, which is nice when you want something different for a weekend.",
+        "On value, they are not the cheapest option. If you use a warmer daily, you will go through the pack faster than a tea-light melt would. But the scent is strong enough that one cube does a lot of work, and the pine smell feels fuller than many cheaper melts I have tried. I would buy it on sale, and I would use it mostly in the holiday months."
+      ]
+    },
+    {
+      h: "Quick answers: safety, cleaning and scent mixing",
+      p: [
+        "Is it safe to leave on? Treat it like any heated appliance: keep it on a stable surface, away from curtains and children, and switch it off when you leave. Can you mix it with another scent? I tried a tiny piece with a vanilla melt, and the pine stayed in front, so I would keep experiments small.",
+        "How do you clean the dish? Let the wax cool, pop it out or wipe it while it is warm, then clean with a damp cloth. Does it stain? Melted wax can mark fabric and wood, so keep a tray under the warmer. Always follow the directions on your own pack and warmer. A little care goes a long way, and with a stable tray, a clean dish and a sensible running time, the whole routine takes only a minute, which is part of why I enjoy these melts in a busy December week."
+      ]
+    }
+  ],
+  verdict: "This Bath & Body Works Fresh Balsam Wax Melts review lands on a clear verdict: it is a crisp, realistic pine scent that fills a living room quickly, worth it for winter and holiday scenting. Skip it if you dislike strong fragrance or want a flame and a sweeter scent.",
+  bestFor: "Winter living rooms, flame-free scenting, pine and evergreen lovers, holiday hosting.",
+},
+{
   slug: "loreal-paris-revitalift-triple-power-anti-aging-moisturizer",
   category: "beauty",
   brand: "L'Oréal Paris",
