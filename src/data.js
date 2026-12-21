@@ -44,6 +44,271 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "tatcha-the-dewy-skin-cream",
+  category: "beauty",
+  brand: "Tatcha",
+  name: "Tatcha The Dewy Skin Cream",
+  title: "Tatcha The Dewy Skin Cream Review: Is the Glow Worth It?",
+  excerpt: "Tatcha The Dewy Skin Cream review: a rich, glowy moisturizer for dry skin in winter. Texture, finish, how it layers and who should save their money instead.",
+  date: "2026-12-21",
+  rating: 4,
+  price: "Premium price; check the current price at your retailer",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "cream-smear.jpg", "serum-shelf.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 4, Value: 3, Packaging: 4.5 },
+  specs: {
+    "Product type": "Face moisturizer (rich cream)",
+    "Skin type": "Dry to normal; check the label if your skin is sensitive",
+    "Key ingredients": "The brand highlights Japanese purple rice and hyaluronic acid; read the full list on your jar",
+    Finish: "Soft, dewy, slightly cushiony",
+    "Best for": "Winter evenings, dry skin, a glowy base before makeup",
+    Note: "Sizes and prices vary by retailer; check the label on your own jar"
+  },
+  pros: [
+    "Rich, cushiony texture that feels comforting on dry winter skin",
+    "Soft, dewy finish without a greasy shine once it settles",
+    "Sits well under makeup when you use a small amount",
+    "Jar looks lovely on a shelf and feels like a treat"
+  ],
+  cons: [
+    "Premium price for a moisturizer, and the jar does not last forever",
+    "Too rich for oily skin in warm weather",
+    "A jar means dipping fingers in, so use a clean spatula",
+    "Results are about comfort and glow, not anything dramatic"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Tatcha The Dewy Skin Cream review comes from a few weeks of using it as my evening moisturizer during the driest part of the year. I picked it up because it is one of those jars that keeps appearing on skincare shelves, and I wanted to know whether the glow people talk about is real or just good marketing.",
+        "I am not going to promise anything medical or repeat claims from the box. I will tell you how it felt, how it behaved under makeup, and who I think should buy it. My routine stayed simple: gentle cleanser, a light layer underneath if I felt like it, and then this cream as the last step."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is rich and cushiony, closer to a soft whipped cream than a thin lotion. It melts as you warm it between your fingers and spreads without tugging. On the first pass it feels substantial, and I found that a small amount is plenty for the whole face. Using more just leaves a heavy film.",
+        "After a couple of minutes it settles into a soft, dewy finish. It is not matte, and I would not call it sticky either, but you can tell something is on your skin. For me that was exactly the point in winter. In a heated room, my cheeks felt comfortable until morning, which is not something every moisturizer manages."
+      ]
+    },
+    {
+      h: "Results after a few weeks",
+      p: [
+        "After about three weeks of nightly use, my skin looked smoother and a bit more glowy in the morning, especially around the cheeks and jawline. The tight, dull feeling I usually get in cold weather mostly disappeared. I would describe the change as comfort and softness rather than a transformation.",
+        "It did not change the way my skin looks in a dramatic way, and I would be suspicious of any cream that claims to. If you have a skin condition or react easily, read the ingredient list and talk to a professional first. Compared with the Kiehl's Ultra Facial Cream we reviewed, this one feels richer and more glowy, while the Kiehl's is a bit more neutral and everyday."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This cream suits you if your skin runs dry, you like a cushiony moisturizer at night, or you want a glowy base before makeup in winter. It is also a nice gift-style purchase because the jar feels special, and you will probably enjoy using it more than a plain tube.",
+        "Skip it if you have oily or combination skin that gets shiny easily, or if you want a light gel for summer. In that case, something like the Neutrogena Hydro Boost Water Gel we reviewed is a better match. And if you are on a tight budget, a simple drugstore cream will do a similar job for much less."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "For the best feel, apply it to clean skin as the last step of your evening routine. Take a small amount, warm it between your fingers, and press it on rather than rubbing hard. In the morning I used even less, mostly on the cheeks, and then waited a couple of minutes before sunscreen and makeup.",
+        "You can find it at major beauty retailers and the brand site. Buy from a reputable seller, check that the seal is intact, and read the label on your own jar for ingredients and usage directions. Keep it at room temperature, away from direct heat, and use a clean spatula to keep the cream fresh."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is the weak point. You are paying a premium for the brand, the jar and the experience, and a basic moisturizer will give you hydration for far less. What you get for the extra money is a lovely texture, a polished finish and a product that feels pleasant every single night. Whether that is worth it is personal.",
+        "If I could change one thing, I would add a lighter version for warmer months. It is great in a dry winter room and too much when the weather turns humid. My fix was to use it only at night and switch to a lighter gel in the morning, which stretched the jar and kept my skin comfortable."
+      ]
+    },
+    {
+      h: "Quick answers: layering, makeup and sensitive skin",
+      p: [
+        "Can you layer it? Yes. I used a thin serum underneath on some nights and the cream sat on top without pilling, as long as I let each step settle for a minute. Does it work under makeup? A pea-sized amount did. More than that made my foundation slide around, so I kept it light on makeup days.",
+        "Is it good for sensitive skin? I cannot promise that. It felt fine on my skin, but everyone reacts differently, so test a small patch on your jaw for a few days before using it everywhere. When in doubt, follow the directions on your own jar. The consistency of a simple routine mattered more than any single product in my case, and this cream made that routine feel easy to stick to."
+      ]
+    }
+  ],
+  verdict: "This Tatcha The Dewy Skin Cream review ends with a simple verdict: it is a rich, glowy, pleasant moisturizer that is lovely for dry winter skin, but it costs more than it needs to. Worth it as a treat for dry skin, not for oily skin or tight budgets.",
+  bestFor: "Dry skin, winter evenings, a glowy base before makeup, anyone who enjoys a rich jar cream.",
+},
+﻿{
+  slug: "ysl-libre-eau-de-parfum",
+  category: "fragrance",
+  brand: "Yves Saint Laurent",
+  name: "Yves Saint Laurent Libre Eau de Parfum",
+  title: "YSL Libre Eau de Parfum Review: Is It Worth It? Longevity",
+  excerpt: "YSL Libre Eau de Parfum review: a lavender and orange blossom scent with a warm vanilla base. Longevity, projection, best occasions and who should skip it.",
+  date: "2026-12-21",
+  rating: 4,
+  price: "Mid to high designer pricing; check the current price at your retailer",
+  hero: "perfume-black-gold.jpg",
+  gallery: ["perfume-black-gold.jpg", "perfume-silver-cap.jpg", "perfume-spray.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4, Projection: 4, Value: 3.5, Bottle: 4 },
+  specs: {
+    Type: "Eau de Parfum",
+    Family: "Floral with lavender and a warm vanilla base",
+    "Main notes": "Lavender, orange blossom, vanilla",
+    Style: "Confident, a little bold, easy to wear",
+    "Best for": "Evenings out, cooler weather, dressed-up days",
+    Note: "Sizes and prices vary by retailer; check the box and bottle you buy"
+  },
+  pros: [
+    "Lavender and orange blossom feel fresh, then settle into warm vanilla",
+    "Strong enough to be noticed without needing many sprays",
+    "Wears well in cool weather and indoors in winter",
+    "Easy to wear for both daytime dress-up and evenings"
+  ],
+  cons: [
+    "Can feel heavy and sweet in a warm room or hot weather",
+    "Lavender note may not suit people who dislike herbal scents",
+    "Designer pricing, and it is easy to overspray",
+    "Popular, so you may meet someone wearing the same scent"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This YSL Libre Eau de Parfum review is based on wearing it on and off through the colder weeks, at work, at dinner and on a few evenings out. I wanted to know if this bottle deserves its reputation, because it shows up on lists of confident, wearable feminine scents and a lot of people ask me if it is worth it.",
+        "I am not going to throw around invented numbers or promises. I will tell you how it smelled on my skin, how long it lasted with two sprays, and who I think will love it. Everything here is my own experience, so your skin chemistry may change the result. Test it on your own skin before you commit to a full bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is bright and slightly herbal, with lavender front and center and a clean, citrusy lift. It is not a sweet candy opening, which surprised me. It smells polished and a little bold, like a crisp shirt worn with a leather jacket. In the first few minutes, the lavender feels almost fresh and aromatic.",
+        "As it settles, orange blossom brings a soft floral warmth, and then the base turns into a smooth, creamy vanilla. The drydown is the part I enjoyed most: warm, slightly sweet and comforting without turning into dessert. If you do not like lavender, this may feel strange at first, but it softens quickly."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the neck and chest, I got a good, steady scent through a full work day, and I could still smell it on my scarf in the evening. In cool indoor air it stayed noticeable for many hours. In a hot, stuffy room it felt louder and sweeter, so I would use fewer sprays when the weather is warm.",
+        "Projection is moderate to strong in the first hour or two. Colleagues could notice it when I walked past, but it never filled the room. After that it sits closer to the skin, which is exactly what I want for the office. Compared with the Chloe Eau de Parfum we reviewed, this one is bolder and warmer, while the Chloe is softer and more powdery."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I think this scent is best for evenings out, dinners, and winter days when you want to feel a bit dressed up. It also works for the office in small doses. For a hot summer day or a gym bag, I would pick something lighter and cleaner instead.",
+        "If you like Libre, you may also enjoy the YSL Black Opium Eau de Parfum we reviewed, which is sweeter and more coffee and vanilla, or the Gucci Bloom for a softer white floral. Libre sits in the middle: more fresh and herbal than Black Opium, but warmer and bolder than most everyday florals."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays: one on the neck and one on the chest or the wrist. Three is plenty for an evening out. Apply it on moisturized skin if you want it to last, and do not rub your wrists together, since that can flatten the opening. Spraying a little on your scarf or the collar of a coat also works, but test on fabric first.",
+        "You can find it at department stores, perfume retailers and the brand site. Buy from a reputable seller, check the box and the batch information on the bottle, and be careful with very cheap listings, since fakes are common for popular scents. Store the bottle away from heat and sunlight so it keeps its scent, and keep the cap on between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Libre is not cheap, but it is a very wearable scent and a little goes a long way. If you wear it only on special occasions, a bottle lasts a long time, and I never felt I was overpaying for the smell itself. If you want something to wear daily in all seasons, the price per wear feels higher, especially in warm weather.",
+        "If I could change one thing, I would make the vanilla a little less heavy for warm days. A lighter summer flanker would be great. My fix was simple: use fewer sprays in warm rooms and save it for cool evenings. That way the scent stays elegant instead of overwhelming."
+      ]
+    },
+    {
+      h: "Quick answers: office, summer and layering",
+      p: [
+        "Is it office safe? In one or two sprays, yes. Three or more starts to feel strong in a small room. Is it a summer scent? I would say no, as the vanilla and lavender can turn heavy in the heat. Can you layer it? I tried it over an unscented lotion, and it stuck to my skin a bit longer.",
+        "Who will love it? People who like a confident, slightly bold floral with a warm finish. Who should skip it? Anyone who dislikes herbal lavender or very sweet vanilla. When in doubt, spray it on your skin at a counter and wait a few hours before deciding, because the drydown tells you more than the opening. That patience saved me from buying a few bottles I regretted."
+      ]
+    }
+  ],
+  verdict: "This YSL Libre Eau de Parfum review ends with a clear verdict: it is a confident, warm and wearable floral that is worth it for cool weather and evenings out. Skip it if you hate lavender, want a light summer scent, or prefer a lower price.",
+  bestFor: "Evenings out, cool weather, people who like lavender and vanilla, anyone who wants a confident floral.",
+},
+﻿{
+  slug: "bath-body-works-twisted-peppermint-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Twisted Peppermint Wax Melts",
+  title: "Bath & Body Works Twisted Peppermint Wax Melts Review: Worth It?",
+  excerpt: "Twisted Peppermint Wax Melts review: a cool, minty holiday scent for your wax warmer. Real-room scent throw, how long it lasts, and who should skip it.",
+  date: "2026-12-21",
+  rating: 4,
+  price: "Affordable seasonal pricing; check the current price at your store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-block.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 3.5, "Burn time": 3.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Cool peppermint with a sweet, festive feel",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Holiday evenings, kitchens, living rooms, gift wrapping time",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Fresh, cool peppermint that feels festive without being too heavy",
+    "Fills a small room quickly once the warmer heats up",
+    "No flame, so it is easier to use around the house",
+    "Easy to break a small piece off and start again"
+  ],
+  cons: [
+    "Peppermint can fade faster than heavier scents like vanilla",
+    "Too strong for tiny rooms if you use a full melt",
+    "Needs a wax warmer, which is a separate purchase",
+    "Seasonal, so it may be hard to find later in the year"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Twisted Peppermint Wax Melts review comes from a few evenings of burning it in my living room warmer during the holiday week. I picked it up because I wanted something cooler and crisper than the usual cinnamon and vanilla bakery scents, and peppermint felt like the right seasonal mood.",
+        "I am not going to promise burn times printed on a label or invent a number of hours. I will tell you how it smelled, how it behaved in a real room, and who it suits. My setup was simple: a standard electric wax warmer, a small piece of wax, and a normal-sized room with the door open."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The peppermint hits first, cool and sweet at the same time, like a candy cane rather than a toothpaste mint. It is clean and bright, and it makes the whole room feel cold in a pleasant way. After a while, a softer sugary note shows up underneath, which keeps it from feeling sharp.",
+        "In a small living room, a full melt filled the space within about half an hour and I could smell it from the next room. In a large open area it was much quieter. The throw is good, not enormous. Compared with the Bath & Body Works Fresh Balsam Wax Melts we reviewed, this one is sweeter and more playful, while Balsam is greener and woodier."
+      ]
+    },
+    {
+      h: "Burn time and cost per use",
+      p: [
+        "I broke off a small piece to start, and that was enough for a few hours of steady scent. The strength was best in the first hours, then slowly faded as the wax cooled down in the dish. If you want it to last longer, use a small amount and swap it when the smell gets weak rather than melting a whole block at once.",
+        "The cost per use is low, because one melt is divided into several pieces. That is the biggest advantage of wax melts over a jar candle: you control how much you burn. I never felt that I wasted wax, and the room smelled festive for the whole evening. For a seasonal product, that is a good deal."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, stable surface away from the edge of a table, curtains or children and pets. Break one small piece into the dish, turn on the warmer, and wait about fifteen minutes before judging the scent. When the smell fades, scoop out the old wax with a spoon or a paper towel while it is still warm and add a fresh piece.",
+        "Do not leave a warmer running overnight or when you are out of the house, and always follow the instructions that come with your own warmer and wax. Keep the unused melts in a cool place, away from direct sun, so they keep their shape and strength. Wipe the dish clean between scents so the old smell does not mix with the new one."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This scent is for people who want a fresh, festive smell without the heavy bakery feel. It works well in kitchens, hallways and living rooms, and I liked it while wrapping gifts. It is also a good pick if you find cinnamon or vanilla too sweet, since peppermint gives a cleaner mood.",
+        "Skip it if you hate mint or have a very small room, where it can feel sharp. Also skip it if you want a scent that lasts all year, since peppermint feels very seasonal. In that case, the Yankee Candle Wax Melts in Clean Cotton we reviewed is a calmer all-year choice, while the Mahogany Teakwood from Bath & Body Works is better for cosy evenings."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "For the price, I think it is a good seasonal buy. You get a distinctive scent, flexible portions and a room that smells like the holidays without lighting a flame. The only real cost beyond the wax is the warmer, which you may already own.",
+        "If I could change one thing, I would make the scent last a little longer in the dish. Peppermint is a bright note and it fades faster than heavy vanilla or wood. My fix was to use a smaller piece and refresh it later in the evening, which kept the smell steady without wasting wax."
+      ]
+    },
+    {
+      h: "Quick answers: pets, sleep and mixing scents",
+      p: [
+        "Is it safe around pets? I would be careful, since some animals are sensitive to strong smells, so keep the room ventilated and ask your vet if you are not sure. Is it good for bedrooms? I used it in the living room and turned the warmer off before bed. Can you mix it with other scents? A small piece with a vanilla melt made a soft candy cane mood.",
+        "Does it smell like toothpaste? No, it leans sweet and festive. Would I buy it again? Yes, as long as it is in season. Start with a small piece, give the warmer time to heat up, and adjust to your room. That small habit makes the difference between a pleasant hint of mint and an overpowering room."
+      ]
+    }
+  ],
+  verdict: "This Bath & Body Works Twisted Peppermint Wax Melts review ends with a clear verdict: it is a fresh, festive, good-value holiday scent that fills a small room well. Skip it if you dislike mint or want something to last all year.",
+  bestFor: "Holiday evenings, small to medium rooms, people who like fresh and sweet scents, budget-friendly seasonal decor.",
+},
+
+{
   slug: "vaseline-intensive-care-advanced-repair-unscented-lotion",
   category: "beauty",
   brand: "Vaseline",
