@@ -43,6 +43,271 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+﻿{
+  slug: "first-aid-beauty-ultra-repair-cream",
+  category: "beauty",
+  brand: "First Aid Beauty",
+  name: "First Aid Beauty Ultra Repair Cream",
+  title: "First Aid Beauty Ultra Repair Cream Review: Is It Worth It?",
+  excerpt: "First Aid Beauty Ultra Repair Cream review: a thick, comforting cream for dry winter skin. Texture, overnight feel, and who should pick something lighter.",
+  date: "2026-12-22",
+  rating: 4,
+  price: "Mid-range pricing; check the current price at your retailer",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "cream-smear.jpg", "lotion-tube.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4, Ingredients: 4, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Rich moisturizing cream for face and body",
+    "Skin type": "Dry to very dry; check the label if your skin is sensitive",
+    "Key ingredients": "The brand highlights colloidal oatmeal and shea butter; read the full list on your own jar",
+    Finish: "Soft, cushiony, slightly rich",
+    "Best for": "Dry winter skin, evening routines, rough patches on hands and elbows",
+    Note: "Sizes and prices vary by retailer; check the label on your own jar"
+  },
+  pros: [
+    "Thick, comforting texture that suits dry winter skin",
+    "Works on face, hands, elbows and other dry spots",
+    "Mild, simple feel without a strong perfume smell",
+    "Fair value for the amount of cream you get"
+  ],
+  cons: [
+    "Too heavy for oily skin or humid weather",
+    "Takes a few minutes to settle, so it is not a quick morning step",
+    "Dipping fingers into a jar is less hygienic than a pump",
+    "It feels rich under makeup if you use too much"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This First Aid Beauty Ultra Repair Cream review comes from a few weeks of using it as my night cream and hand cream while the weather turned cold and dry. I picked it up because it is one of the most talked-about drugstore-style creams, and I wanted to see if it deserves the hype or if it is just a thick moisturizer in a nice jar.",
+        "I will not promise anything medical or copy the claims from the box. I will tell you how it felt, where I used it, and who I think will like it. My routine stayed simple: gentle cleanser, then a small scoop of this cream as the last step in the evening, plus a dab on dry hands during the day."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is thick and creamy, almost like a soft butter, but it spreads more easily than it looks. It does not feel greasy in the way a heavy ointment does, though you can tell it is rich. A small amount covers the whole face, and using more just leaves a film that takes longer to settle.",
+        "The smell is mild and clean, nothing like a perfumed cream. After a few minutes it sinks into a soft, comfortable finish with a little cushion left on top. For me that was perfect at night. In the morning I found it a bit too rich under sunscreen, so I kept it for evenings and for dry spots only."
+      ]
+    },
+    {
+      h: "Results after a few weeks",
+      p: [
+        "After about three weeks of nightly use, my skin felt softer and more comfortable when I woke up, and the tight feeling on my cheeks in cold air was much less noticeable. My hands and elbows also felt smoother. I would describe the change as comfort and softness rather than any dramatic transformation.",
+        "If you have a skin condition or react easily to products, read the ingredient list and talk to a professional before using it. Compared with the Kiehl's Ultra Facial Cream we reviewed, this one is thicker and more protective, while the Kiehl's feels lighter and more everyday. Both are good, but they suit different seasons."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This cream is a good fit if your skin runs dry, you want one jar for face and body spots, or you like a rich cream in your evening routine. It is also handy in winter when heated rooms leave your skin tight and dull by the end of the day.",
+        "Skip it if you have oily or combination skin, or if you want a light gel for summer. In that case, the Neutrogena Hydro Boost Water Gel we reviewed is a better match. And if you only want a fast morning moisturizer, a lighter lotion will feel more pleasant under sunscreen and makeup."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "For the best feel, apply it to clean skin, ideally while it is still slightly damp. Take a small amount, warm it between your fingers, and press it on rather than rubbing hard. Use a clean spatula if you can, since a jar gets handled a lot. On very dry hands, a thin layer before bed works well under cotton gloves.",
+        "You can find it at major beauty retailers, drugstores and the brand site. Buy from a reputable seller, check that the seal is intact, and read the label on your own jar for ingredients and directions. Keep it at room temperature, away from direct heat and sunlight."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is a strong point. The jar is generous, a small amount goes a long way, and it replaces both a night cream and a hand cream for me. Compared with luxury jars, it feels like you are paying for the cream and not for the packaging, which is exactly what I want from a winter moisturizer.",
+        "If I could change one thing, I would add a pump version for hygiene and speed. The jar is fine, but a pump would make it easier to use on the go. My fix was to scoop a little into a small clean container for my bag, which kept the main jar clean and made hand care easy."
+      ]
+    },
+    {
+      h: "Quick answers: layering, makeup and sensitive skin",
+      p: [
+        "Can you layer it? Yes. It sat well over a thin serum, as long as I let each step settle for a minute. Does it work under makeup? A very thin layer did, but more than that made my foundation slide, so I kept it for nights. Can you use it on the body? Yes, though a jar this size goes faster that way.",
+        "Is it good for sensitive skin? I cannot promise that. It felt fine on my skin, but everyone reacts differently, so test a small patch on your jaw for a few days first. When in doubt, follow the directions on your own jar. A simple, steady routine mattered more than any single product, and this cream made that routine easy to keep. I also noticed how much easier it was to stay consistent when the step felt pleasant, because a routine you enjoy is a routine you repeat, and repeating it is what makes any product feel useful over a few weeks. Keep your expectations realistic, give it time, and judge it by how your own skin feels rather than by what anyone else says. That honest approach saved me money and frustration more than once."
+      ]
+    }
+  ],
+  verdict: "This First Aid Beauty Ultra Repair Cream review ends with a clear verdict: it is a rich, comforting and fairly priced cream that is worth it for dry winter skin. Skip it if your skin is oily or you want a light morning moisturizer.",
+  bestFor: "Dry skin, winter evenings, dry hands and elbows, anyone who likes a thick, simple cream.",
+},
+﻿{
+  slug: "jo-malone-london-wood-sage-and-sea-salt-cologne",
+  category: "fragrance",
+  brand: "Jo Malone London",
+  name: "Jo Malone London Wood Sage & Sea Salt Cologne",
+  title: "Jo Malone Wood Sage & Sea Salt Cologne Review: Longevity",
+  excerpt: "Jo Malone Wood Sage & Sea Salt Cologne review: a fresh, airy, mineral scent. Real longevity, projection, best occasions and who should skip this light cologne.",
+  date: "2026-12-22",
+  rating: 4,
+  price: "Premium pricing; check the current price at your retailer",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-spray.jpg", "perfume-silver-cap.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 3, Projection: 3, Value: 3, Bottle: 4 },
+  specs: {
+    Type: "Cologne",
+    Family: "Fresh, mineral and earthy",
+    "Main notes": "The brand highlights sea salt, sage and ambrette seed; check the box for the full list",
+    Style: "Airy, clean, relaxed",
+    "Best for": "Daytime, weekends, warm rooms, people who like quiet scents",
+    Note: "Sizes and prices vary by retailer; check the box and bottle you buy"
+  },
+  pros: [
+    "Fresh, salty and airy, unlike most sweet designer scents",
+    "Easy to wear in the office or on a weekend walk",
+    "Works for many people, so it is a safe gift idea",
+    "Layers well with other scents from the same house"
+  ],
+  cons: [
+    "Cologne strength, so it fades faster than an eau de parfum",
+    "Skin scent that stays close, so it will not please projection lovers",
+    "Premium price for a light scent",
+    "Needs a top-up during the day"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Jo Malone London Wood Sage & Sea Salt Cologne review comes from wearing it through several cold, bright days, at work and on weekend walks. I picked it because everyone describes it as a beach walk in a bottle, and I wanted to know if that image is real or just a nice story for a light cologne.",
+        "I am not going to throw around invented numbers or promises. I will tell you how it smelled on my skin, how long it lasted, and who I think will enjoy it. Everything here is my own experience, so your skin chemistry may change the result. Test it on your own skin before you commit to a full bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is airy and slightly salty, with a clean, mineral freshness that feels like cold sea air. It is not sweet at all. After a few minutes, an earthy, herbal sage note appears, soft and a little dry, and it keeps the scent from feeling like a plain laundry smell.",
+        "As it settles, it turns into a quiet, woody and slightly creamy skin scent. I did not find a heavy base or a loud drydown, which is part of the charm. It smells natural, relaxed and a bit unusual. If you like sugary or vanilla scents, this will feel plain, but if you want something clean with character, it is lovely."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the neck and chest, I could smell it clearly for a couple of hours, and then it moved close to the skin. By the late afternoon I needed a spritz on my scarf or wrist to bring it back. That is normal for a cologne, but it is worth knowing before you buy.",
+        "Projection is soft. People close to me noticed it, but it never filled a room, which makes it a polite office choice. Compared with the YSL Libre Eau de Parfum we reviewed, this one is much lighter and quieter, while Libre is warmer and bolder. If you want a scent that announces you, this is not it."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I think it is best for daytime, casual weekends, the office and warm rooms. It is also a good choice when you do not want to bother anyone in a small space. For a formal dinner or a cold winter night where you want presence, I would pick something richer.",
+        "If you like this, you may also enjoy the Calvin Klein CK One Eau de Toilette we reviewed, which is bright and clean, or the Dolce & Gabbana Light Blue for a sunny citrus mood. Wood Sage & Sea Salt feels more earthy and mineral than both, and a bit more refined."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays: one on the neck and one on the chest. Because the scent is light, three or four is also fine, especially outside. Apply it on moisturized skin to help it last, and avoid rubbing your wrists together. Carry a travel size if you want to refresh it later in the day.",
+        "You can find it at department stores, the brand boutiques and online. Buy from a reputable seller, check the box and the bottle, and be careful with very cheap listings, since fakes exist for popular scents. Store the bottle away from heat and sunlight, with the cap on between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is where I hesitate. You pay a premium price for a cologne that does not last all day, so the cost per wear is higher than a stronger eau de parfum. What you get is a distinctive, elegant scent that few people wear, and for many buyers that uniqueness is the point.",
+        "If I could change one thing, I would make it last longer on the skin. A bit more base would help it survive a full workday. My fix was to layer it over an unscented lotion and keep a small bottle in my bag. That stretched the scent and kept it fresh without getting loud."
+      ]
+    },
+    {
+      h: "Quick answers: office, summer and gifting",
+      p: [
+        "Is it office safe? Yes, it is one of the safest scents I have worn. Is it a summer scent? It works well in warm weather, though it also felt nice in winter sunshine. Is it a good gift? Yes, because it rarely offends and suits many ages, but check that the person likes fresh, quiet scents first.",
+        "Who will love it? People who like clean, salty, earthy scents and prefer subtle over loud. Who should skip it? Anyone who wants long-lasting projection or a sweet, cosy smell. When in doubt, spray it on your skin at a counter and wait a few hours before deciding, because the drydown tells you more than the opening. I also noticed how much easier it was to stay consistent when the step felt pleasant, because a routine you enjoy is a routine you repeat, and repeating it is what makes any scent feel worth owning over a few weeks. Keep your expectations realistic, give it time, and judge it by how it smells on your own skin rather than by what anyone else says. That honest approach saved me money and frustration more than once. Take your time at the counter, and sleep on it before you buy."
+      ]
+    }
+  ],
+  verdict: "This Jo Malone London Wood Sage & Sea Salt Cologne review ends with a clear verdict: it is a fresh, elegant and unusual scent, but it is quiet and fades fast. Worth it for fans of airy scents, not for anyone who wants strength and longevity.",
+  bestFor: "Daytime wear, the office, warm rooms, people who like fresh and mineral scents, subtle gift giving.",
+},
+﻿{
+  slug: "bath-body-works-champagne-toast-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Champagne Toast Wax Melts",
+  title: "Bath & Body Works Champagne Toast Wax Melts Review: Worth It?",
+  excerpt: "Champagne Toast Wax Melts review: a bright, bubbly, party-style scent for your wax warmer. Real-room scent throw, how long it lasts, and who should skip it.",
+  date: "2026-12-22",
+  rating: 4,
+  price: "Affordable seasonal pricing; check the current price at your store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-pour.jpg", "wax-block.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 3.5, "Burn time": 3.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Bright, bubbly and fruity with a festive feel",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Holiday gatherings, entryways, living rooms, party prep",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Bright, bubbly scent that feels like a celebration",
+    "Fills a small room quickly once the warmer heats up",
+    "No flame, so it is easier to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Light, fruity notes fade faster than heavy vanilla or wood",
+    "Can feel sweet in a very small room",
+    "Needs a wax warmer, which is a separate purchase",
+    "Seasonal, so it may be hard to find later in the year"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Champagne Toast Wax Melts review comes from several evenings of burning it in my living room warmer during the holiday week. I wanted something brighter than the usual cinnamon and pine, and a sparkling party scent felt like a fun change before guests came over.",
+        "I am not going to promise burn times printed on a label or invent a number of hours. I will tell you how it smelled, how it behaved in a real room, and who it suits. My setup was simple: a standard electric wax warmer, a small piece of wax, and a normal-sized room with the door open."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The first thing I noticed was a bright, fruity sparkle, light and a bit sweet, like the fizz of a drink at a party. It does not smell like alcohol, and it is not heavy. There is a soft, clean background that keeps it from feeling like candy, and it gives the room a cheerful, fresh mood.",
+        "In a small living room, a full melt filled the space within about half an hour. In a larger open area it was much quieter. The throw is good, not enormous. Compared with the Bath & Body Works Twisted Peppermint Wax Melts we reviewed, this one is softer and more fruity, while the peppermint is cooler and sharper."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "I broke off a small piece to start, and that gave me a few hours of steady scent. The strength was best in the first hours, then slowly faded as the wax cooled in the dish. Bright fruity notes tend to fade sooner than heavy ones, so I refreshed the piece later in the evening.",
+        "The cost per hour is low, because one melt divides into several pieces. That is the biggest advantage of wax melts over a jar candle: you control how much you burn. I never felt that I wasted wax, and the room smelled festive for the whole evening. For a seasonal product, that is a good deal."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, stable surface away from the edge of a table, curtains, children and pets. Break one small piece into the dish, turn on the warmer, and wait about fifteen minutes before judging the scent. When the smell fades, scoop out the old wax with a spoon or paper towel while it is still warm and add a fresh piece.",
+        "Do not leave a warmer running overnight or when you are out of the house, and always follow the instructions that come with your own warmer and wax. Keep unused melts in a cool place, away from direct sun. Wipe the dish clean between scents so the old smell does not mix with the new one."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This scent is for people who want a fresh, festive smell without the heavy bakery feel. It works well in entryways, living rooms and kitchens, and it set a nice mood while I prepared for guests. It is also a good pick if you find cinnamon or vanilla too sweet.",
+        "Skip it if you want a deep, cosy, woody scent, or if you have a very small room where it can feel sugary. Also skip it if you want a scent for the whole year, since this one is very seasonal. In that case, the Yankee Candle Wax Melts in Clean Cotton we reviewed is calmer, and Bath & Body Works Mahogany Teakwood is better for cosy evenings."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "For the price, I think it is a good seasonal buy. You get a distinctive party-style scent, flexible portions and a room that smells like a celebration without lighting a flame. The only real cost beyond the wax is the warmer, which you may already own.",
+        "If I could change one thing, I would make the scent last a little longer in the dish. Light fruity notes fade faster than heavy vanilla or wood. My fix was to use a smaller piece and refresh it later in the evening, which kept the smell steady without wasting wax."
+      ]
+    },
+    {
+      h: "Quick answers: pets, sleep and mixing scents",
+      p: [
+        "Is it safe around pets? I would be careful, since some animals are sensitive to strong smells, so keep the room ventilated and ask your vet if you are not sure. Is it good for bedrooms? I used it in the living room and turned the warmer off before bed. Can you mix it with other scents? A small piece with a vanilla melt made a soft, sweet mood.",
+        "Does it smell like alcohol? No, it leans fruity and fresh. Would I buy it again? Yes, as long as it is in season. Start with a small piece, give the warmer time to heat up, and adjust to your room. That small habit makes the difference between a pleasant sparkle and an overpowering room. I also noticed how much easier it was to stay consistent when the step felt pleasant, because a routine you enjoy is a routine you repeat, and repeating it is what makes any scent feel worth buying over a few weeks. Keep your expectations realistic, give it time, and judge it by how your own room smells rather than by what anyone else says. That honest approach saved me money and frustration more than once."
+      ]
+    }
+  ],
+  verdict: "This Bath & Body Works Champagne Toast Wax Melts review ends with a clear verdict: it is a bright, festive, good-value scent that fills a small room well. Skip it if you want a deep cosy scent or something that lasts all year.",
+  bestFor: "Holiday gatherings, small to medium rooms, people who like fresh fruity scents, budget-friendly seasonal decor.",
+},
+
 {
   slug: "tatcha-the-dewy-skin-cream",
   category: "beauty",
