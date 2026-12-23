@@ -44,6 +44,273 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 ﻿{
+  slug: "eucerin-advanced-repair-lotion",
+  category: "beauty",
+  brand: "Eucerin",
+  name: "Eucerin Advanced Repair Lotion",
+  title: "Eucerin Advanced Repair Lotion Review: Is It Worth Buying?",
+  excerpt: "Eucerin Advanced Repair Lotion review: a thick, fragrance-free body lotion for dry winter skin. Texture, how it feels after weeks, and who should pick lighter.",
+  date: "2026-12-23",
+  rating: 4,
+  price: "Affordable drugstore pricing; check the current price at your store",
+  hero: "lotion-tube.jpg",
+  gallery: ["lotion-tube.jpg", "lotion-hands.jpg", "cream-smear.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4, Ingredients: 4, Value: 4.5, Packaging: 3.5 },
+  specs: {
+    "Product type": "Body lotion for dry skin",
+    "Skin type": "Dry to very dry; check the label if your skin is sensitive",
+    Fragrance: "Fragrance-free, per the label; check your own bottle",
+    Finish: "Soft, slightly rich, not greasy once absorbed",
+    "Best for": "Winter body care, after the shower, dry arms and legs",
+    Note: "Sizes and prices vary by store; read the label on your own bottle"
+  },
+  pros: [
+    "Rich but spreadable texture that suits dry winter skin",
+    "No perfume smell, so it will not fight your fragrance",
+    "Skin feels soft and comfortable for hours after applying",
+    "Good value for the amount of lotion you get"
+  ],
+  cons: [
+    "Too heavy for oily skin or humid weather",
+    "Takes a few minutes to sink in before dressing",
+    "Basic bottle design, nothing special on a shelf",
+    "Not a quick fix for very rough patches"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Eucerin Advanced Repair Lotion review comes from about three weeks of using it as my everyday body lotion while the weather turned cold and dry. I picked it up because it is a familiar drugstore name, and I wanted a plain, fragrance-free option that would not clash with the perfumes I wear and review.",
+        "I will not repeat the claims on the bottle or promise anything medical. I will tell you how it felt, how it behaved in winter, and who I think will like it. My routine was simple: lotion on slightly damp skin after the shower, then get dressed once it settled."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is thicker than a basic lotion but easier to spread than a heavy cream. It glides over arms and legs without dragging, and a small amount covers a lot of skin. Right after applying, there is a soft, slightly rich layer that needs a few minutes before you put on tight clothes.",
+        "There is no noticeable perfume, only a mild, neutral lotion smell that fades quickly. That is a big plus for me, because I can spray a fragrance afterwards and nothing competes with it. Once absorbed, the finish is smooth and comfortable, not sticky and not greasy."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After about three weeks of daily use, my arms and legs felt softer and less tight, especially on shins and elbows that usually get rough in winter. I still reapplied on very cold days, which is normal. I would call the change comfort and softness rather than a dramatic transformation.",
+        "If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first. Compared with the Vaseline Intensive Care Advanced Repair Unscented Lotion we reviewed, this one is richer and more cushioning, while the Vaseline is lighter and faster to absorb."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This lotion is a good fit if your skin runs dry, you want a fragrance-free body lotion, or you need something richer for winter. It also suits people who like to layer a perfume afterwards, since it will not add its own scent.",
+        "Skip it if you have oily skin or live somewhere warm and humid, where a thick lotion can feel heavy. In that case, the Aveeno Daily Moisturizing Lotion we reviewed is a lighter match. If you want a quick morning step, a thinner lotion will feel more pleasant under clothes."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "For the best feel, apply it within a few minutes of leaving the shower while your skin is still slightly damp. Use a small amount for each limb, spread it with long strokes, and add a little extra on elbows, knees and shins. Wait a couple of minutes before dressing, especially in light-colored clothes.",
+        "You can find it at most drugstores, supermarkets and online retailers. Buy from a reputable seller, check that the seal is intact, and read the label on your own bottle for ingredients and directions. Keep it at room temperature, away from direct heat."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is a strong point. A bottle lasts a long time when you use a small amount, and it costs far less than most department-store body creams. I never felt I was giving up anything important for the price, apart from a fancy bottle.",
+        "If I could change one thing, I would add a pump option for the larger size. Squeezing or pouring a thick lotion in a hurry is a small annoyance. My fix was to keep a small pump bottle by the shower and refill it, which made the daily step quicker and tidier."
+      ]
+    },
+    {
+      h: "Quick answers: face, layering and sensitive skin",
+      p: [
+        "Can you use it on your face? I would not, because it is made as a body lotion, and facial skin often needs a different formula. Can you layer it? Yes, it sits well under a heavier cream on very dry spots. Is it good for sensitive skin? I cannot promise that, so test a small patch first and follow the directions on your bottle.",
+        "Would I buy it again? Yes, for winter. A steady routine mattered more than any single product, and this lotion made the routine easy to keep. Keep your expectations realistic, give it a few weeks, and judge it by how your own skin feels rather than by what anyone else says. That honest approach saved me money more than once.",
+        "One more thing I noticed is how much the habit mattered. On the nights I skipped the lotion, my shins felt tight by the next afternoon, and on the nights I applied it, I barely thought about my skin at all. That quiet, boring reliability is what I want from a body lotion. It does not need to be exciting, it just needs to work every day, and it does that. I also liked that a single bottle covered the whole family when someone asked to borrow it, which stretched the value even further. If you are building a simple winter routine on a budget, this is a sensible place to start, and you can always add a richer cream on the driest spots later."
+      ]
+    }
+  ],
+  verdict: "This Eucerin Advanced Repair Lotion review ends with a clear verdict: it is a rich, fragrance-free and fairly priced body lotion that is worth it for dry winter skin. Skip it if your skin is oily or you want a light, fast lotion.",
+  bestFor: "Dry winter skin, fragrance-free routines, after-shower body care, budget buyers.",
+},
+﻿{
+  slug: "versace-bright-crystal-eau-de-toilette",
+  category: "fragrance",
+  brand: "Versace",
+  name: "Versace Bright Crystal Eau de Toilette",
+  title: "Versace Bright Crystal EDT Review: Is It Worth It? Longevity",
+  excerpt: "Versace Bright Crystal EDT review: a bright, fruity-floral scent for warm days. Real longevity, projection, best occasions and who should skip this light EDT.",
+  date: "2026-12-23",
+  rating: 3.5,
+  price: "Mid-range designer pricing; check the current price at your retailer",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-spray.jpg", "perfume-silver-cap.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 3, Projection: 3, Value: 4, Bottle: 4 },
+  specs: {
+    Type: "Eau de Toilette",
+    Family: "Fresh, fruity and floral",
+    Style: "Bright, youthful, easy to wear",
+    "Best for": "Daytime, spring and summer, casual outings",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Bright, juicy and floral without feeling heavy",
+    "Easy to wear for school, office or weekend plans",
+    "Pretty, light-catching bottle that looks nice on a shelf",
+    "Good price for a recognizable designer name"
+  ],
+  cons: [
+    "Eau de toilette strength, so it fades within a few hours on me",
+    "Soft projection that stays close to the skin",
+    "Feels thin in cold winter air",
+    "Fruity-floral style is not for fans of deep or smoky scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Versace Bright Crystal EDT review comes from wearing it over several days, at work and on weekend errands. I picked it because it is one of those bright, pink-toned scents people keep recommending as an easy daytime fragrance, and I wanted to know if it deserves that reputation or if it is just pleasant and forgettable.",
+        "I will not throw around invented numbers or promises. I will tell you how it smelled on my skin, how long it lasted with two sprays, and who I think will enjoy it. Everything here is my own experience, so your skin chemistry may change the result. Test it before you buy a full bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is bright and juicy, with a sparkling fruity freshness that feels light and cheerful. It is not sugary, and it does not smell heavy. After a few minutes, a soft floral heart appears, clean and slightly creamy, which keeps the fruit from feeling too sharp.",
+        "As it settles, the scent becomes a gentle, slightly musky skin scent. I did not find a loud or complex drydown, and that is both the charm and the limit. It smells like a fresh, put-together day. If you want depth or drama, this will feel simple, but for easy wear it is pleasant."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the neck and chest, I could smell it clearly for around three to four hours in cool indoor air, then it moved close to the skin. By the late afternoon I needed a touch-up. In warm weather it felt brighter but faded a little faster.",
+        "Projection is soft. People close to me noticed it, but it never filled a room, which makes it a polite office choice. Compared with the YSL Libre Eau de Parfum we reviewed, this one is far lighter and quieter, while Libre is warmer and bolder. If you want a scent that announces you, this is not it."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I think it is best for daytime, spring and summer, school, casual weekends and the office. It also works as a first designer perfume because it is so easy to like. For a formal dinner or a cold winter night, I would pick something richer.",
+        "If you like this, you may also enjoy the Dolce & Gabbana Light Blue Eau de Toilette we reviewed, which is sunnier and more citrus, or the Marc Jacobs Daisy for a softer floral mood. Bright Crystal sits between them: fruitier than Daisy, and more floral than Light Blue."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays: one on the neck and one on the chest. Because the scent is light, three is also fine outside. Apply it on moisturized skin to help it last, and avoid rubbing your wrists together. Carry a small bottle if you want to refresh it later in the day.",
+        "You can find it at department stores, perfume retailers and online. Buy from a reputable seller, check the box and bottle, and be careful with very cheap listings, since fakes exist for popular scents. Store the bottle away from heat and sunlight, with the cap on between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is decent. You get a recognizable designer name and a pretty bottle at a friendlier price than many niche options. The trade-off is lasting power, so the cost per wear rises if you need to reapply often.",
+        "If I could change one thing, I would make it last longer on the skin. My fix was to layer it over an unscented lotion and keep a small bottle in my bag. That stretched the scent and kept it fresh without getting loud."
+      ]
+    },
+    {
+      h: "Quick answers: office, winter and gifting",
+      p: [
+        "Is it office safe? Yes, very. Is it a winter scent? It works indoors, but it feels thin in cold air. Is it a good gift? Yes, because it rarely offends, but check that the person likes fruity-floral scents first. Can you layer it? A plain musky or vanilla scent underneath gave it more staying power.",
+        "Who will love it? People who like bright, juicy florals and prefer subtle over loud. Who should skip it? Anyone who wants long-lasting projection or a deep, cosy smell. When in doubt, spray it on your skin and wait a few hours before deciding, because the drydown tells you more than the opening. Take your time and sleep on it before you buy.",
+        "A few extra notes from wearing it. On a mild spring-like day it felt perfect, bright without being loud, and it paired well with light clothes and a clean, simple outfit. In a heavy winter coat, the scent got trapped less and seemed to disappear sooner, so I sprayed once on my scarf as well. I also found it pleasant for travel days, since it never bothered anyone nearby. It will not become a signature scent for someone who loves depth, but as an easy rotation pick it earns its place on the shelf. If you already own a heavier perfume, this makes a nice lighter partner for warm afternoons and casual plans."
+      ]
+    }
+  ],
+  verdict: "This Versace Bright Crystal EDT review ends with a clear verdict: it is a bright, easy and fairly priced daytime scent, but it is quiet and fades fast. Worth it for fans of light fruity florals, not for anyone who wants strength and longevity.",
+  bestFor: "Daytime wear, warm weather, the office, first designer perfume buyers, light fruity-floral lovers.",
+},
+﻿{
+  slug: "woodwick-frasier-fir-wax-melts",
+  category: "home-scents",
+  brand: "WoodWick",
+  name: "WoodWick Frasier Fir Wax Melts",
+  title: "WoodWick Frasier Fir Wax Melts Review: Is It Worth It?",
+  excerpt: "WoodWick Frasier Fir Wax Melts review: a fresh evergreen scent for your wax warmer. Real-room scent throw, how long it lasts, and who should skip it.",
+  date: "2026-12-23",
+  rating: 4,
+  price: "Affordable seasonal pricing; check the current price at your store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-tray.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 3.5, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Fresh evergreen, pine and fir, Christmas-tree feel",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Holiday evenings, living rooms, entryways, tree season",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Fresh, green fir scent that feels like a real tree",
+    "Fills a small room quickly once the warmer heats up",
+    "No flame, so it is easier to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Pine can feel sharp in a very small room",
+    "Fades faster than heavy vanilla or wood scents",
+    "Needs a wax warmer, which is a separate purchase",
+    "Seasonal feel, so it may sit unused after the holidays"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This WoodWick Frasier Fir Wax Melts review comes from several evenings of burning it in my living room warmer during the holiday week. I wanted a real evergreen scent without buying a tree, and fir felt like the cleanest way to get that cold, woodsy mood into the room.",
+        "I will not promise burn times printed on a label or invent a number of hours. I will tell you how it smelled, how it behaved in a real room, and who it suits. My setup was simple: a standard electric wax warmer, a small piece of wax, and a normal-sized room with the door open."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The first thing I noticed was a crisp, green fir smell, fresh and slightly resinous, like walking past a tree lot on a cold evening. It is not sweet and it is not a bakery scent. After a while, a soft woody warmth appears underneath, which keeps the pine from feeling sharp.",
+        "In a small living room, a full melt filled the space within about half an hour, and I could smell it from the next room. In a larger open area it was much quieter. The throw is good, not enormous. Compared with the Bath & Body Works Fresh Balsam Wax Melts we reviewed, this one is greener and a little drier, while Balsam is softer and sweeter."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "I broke off a small piece to start, and that gave me a few hours of steady scent. The strength was best in the first hours, then slowly faded as the wax cooled in the dish. If you want it to last longer, use a small amount and swap it when the smell gets weak rather than melting a whole block.",
+        "The cost per hour is low, because one block divides into several pieces. That is the biggest advantage of wax melts over a jar candle: you control how much you burn. I never felt I wasted wax, and the room smelled like the holidays all evening. For a seasonal product, that is a good deal."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, stable surface away from the edge of a table, curtains, children and pets. Break one small piece into the dish, turn on the warmer, and wait about fifteen minutes before judging the scent. When the smell fades, scoop out the old wax with a spoon or paper towel while it is still warm and add a fresh piece.",
+        "Do not leave a warmer running overnight or when you are out of the house, and always follow the instructions that come with your own warmer and wax. Keep unused melts in a cool place, away from direct sun. Wipe the dish clean between scents so the old smell does not mix with the new one."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This scent is for people who want a fresh, natural evergreen smell without the sweetness of cookies or candy. It works well in living rooms, entryways and near the tree, and it pairs nicely with a cosy blanket evening. It is also a good pick if you find cinnamon or vanilla too sweet.",
+        "Skip it if you dislike pine, or if you have a very small room where it can feel sharp. Also skip it if you want something for the whole year. In that case, the Yankee Candle Wax Melts in Clean Cotton we reviewed is calmer, and the WoodWick Fireside Wax Melts we reviewed is a warmer, smokier choice."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "For the price, I think it is a good seasonal buy. You get a distinctive, realistic fir scent, flexible portions and a room that smells like Christmas without lighting a flame. The only real cost beyond the wax is the warmer, which you may already own.",
+        "If I could change one thing, I would make the scent last a little longer in the dish. Fresh green notes fade faster than heavy vanilla or wood. My fix was to use a smaller piece and refresh it later in the evening, which kept the smell steady without wasting wax."
+      ]
+    },
+    {
+      h: "Quick answers: pets, sleep and mixing scents",
+      p: [
+        "Is it safe around pets? I would be careful, since some animals are sensitive to strong smells, so keep the room ventilated and ask your vet if you are not sure. Is it good for bedrooms? I used it in the living room and turned the warmer off before bed. Can you mix it with other scents? A small piece with a vanilla melt made a soft, cosy mood.",
+        "Does it smell like cleaning spray? No, it leans natural and woodsy. Would I buy it again? Yes, as long as it is in season. Start with a small piece, give the warmer time to heat up, and adjust to your room. That small habit makes the difference between a pleasant forest hint and an overpowering room.",
+        "A last tip: give the scent a little time. The first ten minutes can smell sharper than the rest of the evening, and once the wax is fully melted the fir settles into a rounder, softer smell that fills the room more evenly."
+      ]
+    }
+  ],
+  verdict: "This WoodWick Frasier Fir Wax Melts review ends with a clear verdict: it is a fresh, realistic and good-value evergreen scent that fills a small room well. Skip it if you dislike pine or want a scent that lasts all year.",
+  bestFor: "Holiday evenings, small to medium rooms, people who like fresh evergreen scents, budget-friendly seasonal decor.",
+},
+
+﻿{
   slug: "first-aid-beauty-ultra-repair-cream",
   category: "beauty",
   brand: "First Aid Beauty",
