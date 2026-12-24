@@ -44,6 +44,273 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 ﻿{
+  slug: "drunk-elephant-protini-polypeptide-cream",
+  category: "beauty",
+  brand: "Drunk Elephant",
+  name: "Drunk Elephant Protini Polypeptide Cream",
+  title: "Drunk Elephant Protini Polypeptide Cream Review: Worth It?",
+  excerpt: "Drunk Elephant Protini Polypeptide Cream review: a rich, bouncy face moisturizer. Texture, how it feels after weeks, price talk and who should pick lighter.",
+  date: "2026-12-24",
+  rating: 4,
+  price: "Premium pricing; check the current price at your retailer",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "cream-smear.jpg", "serum-dropper.jpg"],
+  videos: [],
+  scores: { Results: 3.5, Texture: 4.5, Ingredients: 4, Value: 3, Packaging: 4 },
+  specs: {
+    "Product type": "Face moisturizer",
+    "Skin type": "Normal to dry; check the label if your skin is sensitive",
+    "Key ingredients": "The brand highlights a signal peptide complex; read the full list on your own pack",
+    Finish: "Soft, bouncy, slightly dewy",
+    "Best for": "Day or night moisturizing in cooler weather",
+    Note: "Sizes and prices vary by retailer; check the label on your own pack"
+  },
+  pros: [
+    "Plush, bouncy texture that feels luxurious",
+    "Comfortable finish that sits well under makeup in small amounts",
+    "Works day or night for normal to dry skin",
+    "Packaging feels sturdy and looks good on a shelf"
+  ],
+  cons: [
+    "Premium price for a moisturizer",
+    "Too rich for oily skin or hot weather",
+    "Results feel like comfort, not a transformation",
+    "Requires a bit of patience to judge over several weeks"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Drunk Elephant Protini Polypeptide Cream review comes from about three weeks of using it as my main face moisturizer in cold, dry weather. I picked it up because it keeps showing up in routines I see online, and I wanted to know whether the hype matches what happens on a normal face on a normal week.",
+        "I will not promise anything medical or repeat the claims on the box. I will tell you how it felt, how it behaved under makeup, and who I think will like it. My routine stayed simple: gentle cleanser, a light serum on some days, then this cream as the last step."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is thick, soft and bouncy, a little like a whipped cream that gives when you press it. It spreads easily and a small amount covers the whole face. If you use too much, it leaves a film that takes longer to settle, so I kept to a pea-sized amount for most of my face.",
+        "After a couple of minutes it sinks into a soft, slightly dewy finish. It is not matte and not sticky. The scent is very mild, nothing like a perfumed cream. In a heated room, my cheeks felt comfortable through the day, which is what I want from a winter moisturizer."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After about three weeks, my skin felt softer and looked a little smoother in the morning, especially around the cheeks. The tight feeling I usually get in cold air was reduced. I would describe the change as comfort and softness rather than any dramatic transformation.",
+        "If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first. Compared with the Tatcha The Dewy Skin Cream we reviewed, this one feels bouncier and a little lighter, while the Tatcha is richer and glowier."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This cream suits people with normal to dry skin who enjoy a plush texture and want a polished, comfortable finish. It is also a nice treat if you like a moisturizer that feels special every time you open the pack.",
+        "Skip it if your skin is oily or you want a light gel for summer. In that case, the Neutrogena Hydro Boost Water Gel we reviewed is a better match. And if you are on a tight budget, a simple drugstore cream will do a similar job for far less, so weigh the price honestly."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply it to clean skin as the last step of your routine. Warm a small amount between your fingers and press it on rather than rubbing hard. In the morning, wait a couple of minutes before sunscreen and makeup so nothing pills.",
+        "You can find it at major beauty retailers and the brand site. Buy from a reputable seller, check that the seal is intact, and read the label on your own pack for ingredients and directions. Keep it at room temperature, away from direct heat and sunlight."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is the weak point. You pay a premium for the brand and the experience, and a basic moisturizer can give you hydration for much less. What the extra money buys is a lovely texture, a polished finish and a product that feels nice to use every day.",
+        "If I could change one thing, I would add a lighter version for warm weather. My fix was to use it mostly at night and switch to a lighter gel in the morning, which stretched the pack and kept my skin comfortable."
+      ]
+    },
+    {
+      h: "Quick answers: layering, makeup and sensitive skin",
+      p: [
+        "Can you layer it? Yes, it sat well over a thin serum when I let each step settle for a minute. Does it work under makeup? A small amount did, but more made my foundation slide. Is it good for sensitive skin? I cannot promise that, so test a small patch on your jaw for a few days first.",
+        "One more thing: judge it over weeks, not days. Skin changes with the weather, sleep and stress, so one good or bad morning tells you little. I kept notes on how my cheeks felt at the end of each day, and that gave me a calmer, more honest picture than any single glance in the mirror. A steady routine mattered more than any single product, and this cream made the routine pleasant enough to keep. If you already love your current moisturizer and your skin is happy, you do not need to switch. But if you want a plush winter cream and the price does not bother you, it is a comfortable choice that I would happily use again on my driest weeks.",
+        "A few extra notes from daily use. On rushed mornings I appreciated that the cream did not need any special steps, and on slower evenings I enjoyed massaging it in for a minute. I also tried it on a day when my skin felt a little tired after travel, and it felt calming and comfortable rather than heavy. That kind of reliable, unfussy comfort is what I want from a moisturizer, and it is why I would keep it in rotation for the cold months."
+      ]
+    }
+  ],
+  verdict: "This Drunk Elephant Protini Polypeptide Cream review ends with a clear verdict: it is a plush, comfortable moisturizer that is worth it as a treat for normal to dry skin. Skip it if your skin is oily or the price does not fit your budget.",
+  bestFor: "Normal to dry skin, cooler weather, anyone who loves a bouncy cream texture.",
+},
+﻿{
+  slug: "prada-paradoxe-eau-de-parfum",
+  category: "fragrance",
+  brand: "Prada",
+  name: "Prada Paradoxe Eau de Parfum",
+  title: "Prada Paradoxe Eau de Parfum Review: Is It Worth It? Longevity",
+  excerpt: "Prada Paradoxe Eau de Parfum review: a modern, clean floral with a soft musky base. Real longevity, projection, best occasions and who should skip it.",
+  date: "2026-12-24",
+  rating: 4,
+  price: "High designer pricing; check the current price at your retailer",
+  hero: "perfume-silver-cap.jpg",
+  gallery: ["perfume-silver-cap.jpg", "perfume-clear.jpg", "perfume-spray.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 4, Projection: 3.5, Value: 3, Bottle: 4.5 },
+  specs: {
+    Type: "Eau de Parfum",
+    Family: "Modern floral with a soft, clean base",
+    Style: "Polished, contemporary, easy to wear",
+    "Best for": "Office, dinners, cooler weather",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Clean, modern floral that feels polished",
+    "Soft, skin-like base that is not heavy",
+    "Good staying power through a work day",
+    "Elegant bottle that looks great on a shelf"
+  ],
+  cons: [
+    "High price for the amount of scent",
+    "Projection is moderate, not loud",
+    "Too quiet for fans of bold, sweet perfumes",
+    "Opening may feel plain until it settles"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Prada Paradoxe Eau de Parfum review comes from wearing it over a couple of weeks, at the office, at dinner and on a few quiet weekends. I picked it because it is often described as a clean, modern floral, and I wanted to know if that is a real personality or just a pretty bottle with a familiar scent.",
+        "I will not throw around invented numbers or promises. I will tell you how it smelled on my skin, how long it lasted with two sprays, and who I think will enjoy it. Everything here is my own experience, so your skin chemistry may change the result. Test it before you buy a full bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is fresh and softly floral, clean and a little bright, without the sugary punch of many popular perfumes. After a few minutes, it turns smoother and rounder, with a gentle powdery warmth that feels polished rather than sweet.",
+        "The drydown is a soft, musky skin scent that I enjoyed most. It smells like clean skin and a good shirt, quiet but with some character. If you like loud, gourmand scents this will feel restrained, but if you want elegant and wearable, it delivers."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the neck and chest, I could smell it for most of a work day, and it was still faintly there on my scarf in the evening. In cool indoor air it stayed steady. In a warm room it felt a bit louder and faded slightly faster.",
+        "Projection is moderate. Colleagues noticed it when I walked past, but it never filled a room. Compared with the YSL Libre Eau de Parfum we reviewed, this one is cleaner and quieter, while Libre is warmer and bolder. Compared with the Chloe Eau de Parfum we reviewed, it feels a little more modern and less powdery."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I think it is best for the office, dinners, and cooler days when you want to smell put together without being loud. It also works as a gentle date-night scent. For a hot summer day, I would pick something lighter and more citrus.",
+        "If you like this, you may also enjoy the Giorgio Armani Si Eau de Parfum we reviewed for a richer take, or the Gucci Bloom for a softer white floral. Paradoxe sits in between: cleaner than Si, and more modern than Bloom."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays: one on the neck and one on the chest. Three is plenty for an evening out. Apply it on moisturized skin to help it last, and avoid rubbing your wrists together. Spraying a little on a scarf also works, but test on fabric first.",
+        "You can find it at department stores, perfume retailers and online. Buy from a reputable seller, check the box and bottle, and be careful with very cheap listings, since fakes exist for popular scents. Store the bottle away from heat and sunlight, with the cap on between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is the weak point. This is a high designer price, and what you get is a refined, wearable scent rather than a dramatic one. If you wear perfume daily, the cost per wear is fair given the staying power, but it is not a bargain.",
+        "If I could change one thing, I would make the opening a little more distinctive. My fix was simple: layer it over an unscented lotion and give it ten minutes before judging, since it improves a lot as it settles."
+      ]
+    },
+    {
+      h: "Quick answers: office, summer and gifting",
+      p: [
+        "Is it office safe? Yes, very. Is it a summer scent? It works indoors, but I preferred it in cooler weather. Is it a good gift? Yes, if the person likes clean, modern florals, since it rarely offends. Can you layer it? A plain musk underneath gave it more staying power.",
+        "Who will love it? People who like polished, quiet florals and a soft musky finish. Who should skip it? Anyone who wants a loud, sweet or very distinctive perfume. When in doubt, spray it on your skin and wait a few hours before deciding, because the drydown tells you more than the opening. I also like to wear a new perfume on two different days before committing, since mood, weather and what I ate can change how it smells. That small habit saved me from buying bottles I later regretted, and it is a good test for a pricey scent like this one. Sleep on it, compare it with one cheaper option, and only then decide.",
+        "A few extra notes from wearing it. On a cold, bright morning it felt crisp and clean, and on a quiet evening it softened into a gentle, comforting skin scent. I tried it with a wool coat and a scarf, and it carried well without becoming heavy. I also asked two friends what they thought, and both described it as clean and elegant, which matches my impression. It will not become a signature for everyone, but as a refined rotation pick it earns its place on the shelf, especially for people who prefer to be pleasantly noticed instead of announced. If you already own a bolder perfume, this makes a lovely quieter partner for office days and relaxed plans."
+      ]
+    }
+  ],
+  verdict: "This Prada Paradoxe Eau de Parfum review ends with a clear verdict: it is a clean, polished floral with good staying power, but the price is high. Worth it for fans of elegant, quiet scents, not for anyone who wants a loud signature.",
+  bestFor: "Office wear, dinners, cooler weather, people who like clean modern florals.",
+},
+﻿{
+  slug: "bath-body-works-vanilla-bean-noel-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Vanilla Bean Noel Wax Melts",
+  title: "Bath & Body Works Vanilla Bean Noel Wax Melts Review: Worth It?",
+  excerpt: "Vanilla Bean Noel Wax Melts review: a creamy, cosy holiday vanilla for your wax warmer. Real-room scent throw, how long it lasts, and who should skip it.",
+  date: "2026-12-24",
+  rating: 4,
+  price: "Affordable seasonal pricing; check the current price at your store",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-block.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 4 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Creamy, warm vanilla with a festive feel",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Cosy evenings, living rooms, holiday baking days",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Warm, creamy vanilla that feels cosy right away",
+    "Good scent throw in a small to medium room",
+    "No flame, so it is easier to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Can feel sweet in a very small room",
+    "Needs a wax warmer, which is a separate purchase",
+    "Seasonal, so it may be hard to find later",
+    "Not for people who dislike gourmand scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Vanilla Bean Noel Wax Melts review comes from several evenings of burning it in my living room warmer during the holiday week. I wanted a warm, creamy scent after trying fresher ones like peppermint and fir, and vanilla felt like the cosiest way to finish the season.",
+        "I will not promise burn times printed on a label or invent a number of hours. I will tell you how it smelled, how it behaved in a real room, and who it suits. My setup was simple: a standard electric wax warmer, a small piece of wax, and a normal-sized room with the door open."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The first thing I noticed was a soft, creamy vanilla, sweet but not sugary, like warm milk and baking. There is a gentle festive spice feel in the background that keeps it from smelling like a plain candle. It is a comforting smell that makes the room feel lived in.",
+        "In a small living room, a full melt filled the space within about half an hour. In a larger open area it was quieter. The throw is good, and better than the lighter scents I tried. Compared with the Bath & Body Works Champagne Toast Wax Melts we reviewed, this one is warmer and heavier, while Champagne Toast is brighter and fruitier."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "I broke off a small piece to start, and that gave me several hours of steady scent. Heavy vanilla notes last longer in the dish than light fruity ones, and I did not need to refresh it as often. Use a small amount and swap it when the smell fades rather than melting a whole block.",
+        "The cost per hour is low, because one melt divides into several pieces. That is the biggest advantage of wax melts over a jar candle: you control how much you burn. I never felt I wasted wax, and the room smelled like a bakery all evening. For a seasonal product, that is a good deal."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, stable surface away from the edge of a table, curtains, children and pets. Break one small piece into the dish, turn on the warmer, and wait about fifteen minutes before judging the scent. When the smell fades, scoop out the old wax with a spoon or paper towel while it is still warm and add a fresh piece.",
+        "Do not leave a warmer running overnight or when you are out of the house, and always follow the instructions that come with your own warmer and wax. Keep unused melts in a cool place, away from direct sun. Wipe the dish clean between scents so the old smell does not mix with the new one."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This scent is for people who love cosy, creamy vanilla and want the house to smell like holiday baking. It works well in living rooms and kitchens, and it feels especially good on cold evenings with a blanket and a movie.",
+        "Skip it if you dislike sweet scents, or if you have a very small room where it can feel heavy. Also skip it if you want something fresh and green. In that case, the WoodWick Frasier Fir Wax Melts we reviewed is crisp and woodsy, and the Yankee Candle Wax Melts in Clean Cotton we reviewed is calmer."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "For the price, I think it is a good seasonal buy. You get a comforting, distinctive scent, flexible portions and a room that smells warm without lighting a flame. The only real cost beyond the wax is the warmer, which you may already own.",
+        "If I could change one thing, I would make it slightly less sweet for small rooms. My fix was to use a smaller piece and crack a window for a minute, which kept the smell cosy without being heavy."
+      ]
+    },
+    {
+      h: "Quick answers: pets, sleep and mixing scents",
+      p: [
+        "Is it safe around pets? I would be careful, since some animals are sensitive to strong smells, so keep the room ventilated and ask your vet if you are not sure. Is it good for bedrooms? I used it in the living room and turned the warmer off before bed. Can you mix it with other scents? A small piece with a fir or pine melt made a nice cosy forest mood.",
+        "Does it smell like a candle or a bakery? More like a bakery, soft and creamy. Would I buy it again? Yes, as long as it is in season. Start with a small piece, give the warmer time to heat up, and adjust to your room. A last tip: give the scent ten minutes, because the first minutes can smell sharper than the rounded, creamy smell that settles once the wax is fully melted.",
+        "Finally, I liked how this scent mixed with the rest of my holiday setup. Next to a tree and a few lights, the creamy vanilla made the room feel finished, and it never smelled artificial or sharp once the wax had fully melted. It was easy to enjoy during a quiet evening of wrapping gifts, and it also gave a warm welcome to guests walking in from the cold."
+      ]
+    }
+  ],
+  verdict: "This Bath & Body Works Vanilla Bean Noel Wax Melts review ends with a clear verdict: it is a warm, creamy, good-value holiday vanilla that fills a room well. Skip it if you dislike sweet scents or want something fresh.",
+  bestFor: "Cosy evenings, small to medium rooms, vanilla lovers, budget-friendly seasonal decor.",
+},
+
+﻿{
   slug: "eucerin-advanced-repair-lotion",
   category: "beauty",
   brand: "Eucerin",
