@@ -43,6 +43,274 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+{
+  slug: "youth-to-the-people-superfood-cleanser",
+  category: "beauty",
+  brand: "Youth To The People",
+  name: "Youth To The People Superfood Cleanser",
+  title: "Youth To The People Superfood Cleanser Review: Worth It?",
+  excerpt: "Youth To The People Superfood Cleanser review: a fresh gel face wash for daily use. Texture, how skin feels after weeks, price talk and who should skip it.",
+  date: "2026-12-25",
+  rating: 4,
+  price: "Premium pricing; check the current price at your retailer",
+  hero: "serum-shelf.jpg",
+  gallery: ["serum-shelf.jpg", "serum-dropper.jpg", "cream-smear.jpg"],
+  videos: [],
+  scores: { Results: 3.5, Texture: 4.5, Ingredients: 4, Value: 3, Packaging: 4 },
+  specs: {
+    "Product type": "Daily face cleanser",
+    "Skin type": "Normal, combination or oily; check the label if your skin is sensitive",
+    "Key ingredients": "The brand highlights a plant-based, greens-inspired formula; read the full list on your own pack",
+    Finish: "Fresh, clean, not squeaky when used gently",
+    "Best for": "Morning and evening cleansing",
+    Note: "Sizes and prices vary by retailer; check the label on your own pack"
+  },
+  pros: [
+    "Fresh, easy-to-spread gel texture that feels pleasant",
+    "Rinses off cleanly without a heavy film",
+    "Comfortable for daily use on normal to combination skin",
+    "Nice packaging that is easy to use with wet hands"
+  ],
+  cons: [
+    "Premium price for a wash-off product",
+    "Not enough on its own to remove heavy makeup",
+    "Can feel a little drying on very dry skin in winter",
+    "Results are about a clean feel, not a visible transformation"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Youth To The People Superfood Cleanser review comes from about three weeks of using it as my everyday face wash, morning and night, in cold weather. I picked it up because it shows up in so many routines and shelf photos, and I wanted to know whether a cleanser can really be worth a premium price when it only touches your skin for a minute.",
+        "I will not repeat the marketing claims or promise anything medical. I will tell you how it felt, how it rinsed, and who I think will enjoy it. My routine stayed simple: this cleanser, a light moisturizer, and sunscreen in the morning. I changed nothing else so I could judge the wash fairly."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is a soft, light gel that spreads easily over a damp face. A small amount, about the size of a coin, covers the whole face, and it lathers gently without turning into a big pile of foam. The smell is mild and fresh, a little green, and it fades quickly once you rinse.",
+        "Rinsing is where it feels best. It leaves no slippery film and no tight, squeaky feeling when I kept the massage short. If I scrubbed too long or used hot water, my cheeks felt a bit dry, so I settled on lukewarm water and about thirty to sixty seconds of gentle massage."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After about three weeks, my skin felt clean and calm after each wash, and my morning face looked a little fresher. I did not see any dramatic change, and I would not expect one from a cleanser. Its job is to clean without stripping, and for me it did that well on most days.",
+        "If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first. Compared with the CeraVe Hydrating Facial Cleanser we reviewed, this one feels fresher and more gel-like, while the CeraVe is creamier and kinder to very dry skin."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This cleanser suits people with normal, combination or slightly oily skin who like a fresh, light wash and a nicer daily ritual. It is also a good pick if you wear light makeup or only sunscreen and want one simple step for morning and night.",
+        "Skip it if your skin is very dry or you want a rich cream wash for winter. In that case, the CeraVe Hydrating Facial Cleanser is a better match, and the Garnier SkinActive Micellar Cleansing Water we reviewed is a gentler first step for makeup. If you are on a tight budget, a simple drugstore wash will clean your face just as well for far less."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Wet your face with lukewarm water, put a small amount in your palms, and massage it on in circles for under a minute. Avoid the eye area, rinse well, and pat dry with a clean towel. At night, I removed makeup first with a micellar water or balm, then used this as a second cleanse.",
+        "You can find it at major beauty retailers and the brand site. Buy from a reputable seller, check that the seal is intact, and read the label on your own pack for ingredients and directions. Keep the bottle away from direct heat, and close the cap firmly after each use."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is the weak point. You pay a premium for the brand, the formula and the pleasant feel, and a basic cleanser can clean your skin for much less. What the extra money buys is a nicer texture, a fresh scent and packaging that looks good by the sink.",
+        "If I could change one thing, I would offer a larger refill size. My fix was to use a small amount each time and not to pump a second time, which made the bottle last longer and kept my skin more comfortable."
+      ]
+    },
+    {
+      h: "Quick answers: makeup, eyes and sensitive skin",
+      p: [
+        "Does it remove makeup? It handles light makeup and sunscreen, but I used a separate remover for anything heavy. Can you use it around the eyes? I would avoid it and use a dedicated eye makeup remover. Is it good for sensitive skin? I cannot promise that, so test a small patch on your jaw for a few days first and follow the directions on your pack.",
+        "One more thing: judge a cleanser over weeks, not days. Skin changes with the weather, sleep and stress, so one good or bad morning tells you little. I kept simple notes on how my face felt after washing and again at the end of the day, and that gave me a calmer, more honest picture than any single look in the mirror.",
+        "A few extra notes from daily use. On rushed mornings I appreciated that it works quickly with no special steps, and on slower evenings I enjoyed a longer, gentle massage. On days when my skin felt tired after travel, it felt refreshing rather than harsh. If you already love your current cleanser and your skin is happy, you do not need to switch. But if you want a fresh, pleasant daily wash and the price does not bother you, it is a comfortable choice that I would happily use again.",
+        "Finally, pair it with a good moisturizer. A cleanser only cleans, and the comfort you feel through the day comes from what you put on after. I used a plain cream right after patting dry, and that kept my skin balanced through the cold weather. With a steady routine like that, this cleanser earned its spot in my bathroom for the season."
+      ]
+    }
+  ],
+  verdict: "This Youth To The People Superfood Cleanser review ends with a clear verdict: it is a fresh, pleasant gel wash that is worth it as a treat for normal to combination skin. Skip it if your skin is very dry or the price does not fit your budget.",
+  bestFor: "Normal to combination skin, daily morning and night cleansing, anyone who likes a fresh gel wash.",
+},
+{
+  slug: "tom-ford-black-orchid-eau-de-parfum",
+  category: "fragrance",
+  brand: "Tom Ford",
+  name: "Tom Ford Black Orchid Eau de Parfum",
+  title: "Tom Ford Black Orchid Eau de Parfum Review: Is It Worth It?",
+  excerpt: "Tom Ford Black Orchid Eau de Parfum review: a dark, rich evening scent. Real longevity, projection, best occasions, price talk and who should skip it.",
+  date: "2026-12-25",
+  rating: 4,
+  price: "Luxury designer pricing; check the current price at your retailer",
+  hero: "perfume-black-gold.jpg",
+  gallery: ["perfume-black-gold.jpg", "perfume-spray.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4.5, Projection: 4, Value: 3, Bottle: 4.5 },
+  specs: {
+    Type: "Eau de Parfum",
+    Family: "Dark, rich and dressy",
+    Style: "Bold, mysterious, evening-focused",
+    "Best for": "Evenings, dinners, cold weather, special occasions",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Rich, dark and memorable scent with real character",
+    "Strong staying power from just a couple of sprays",
+    "Good projection that feels dressy and confident",
+    "Striking dark bottle that looks great on a shelf"
+  ],
+  cons: [
+    "High price for a designer bottle",
+    "Too heavy for hot weather or a quiet office",
+    "Can feel intense if you spray too much",
+    "Not for people who prefer light, fresh scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Tom Ford Black Orchid Eau de Parfum review comes from wearing it over a couple of weeks of cold evenings, dinners and a few holiday parties. I picked it because it has a reputation as a bold, dark, dressy scent, and I wanted to know whether that reputation holds on a real person on a normal night out.",
+        "I will not throw around invented numbers or promises. I will tell you how it smelled on my skin, how long it lasted with a small number of sprays, and who I think will enjoy it. Everything here is my own experience, so your skin chemistry may change the result. Test it before you buy a full bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is dark and rich, with a slightly sweet, almost velvety feel that arrives right away. It is not fresh and it is not a daytime splash. It feels like putting on a dark coat before leaving the house, polished and a little mysterious.",
+        "As it settles, the scent turns smoother and warmer, with a deep, soft base that stays close to the skin. I enjoyed the drydown most, because it feels intimate and rounded, not sharp. If you like clean, airy scents this will feel heavy, but if you want a dramatic evening perfume, it delivers."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the chest and neck, I could smell it for most of the evening, and it was still there on my scarf the next morning. In cold air it stayed steady and rich. In a warm, crowded room it felt louder, so I would not add a third spray indoors.",
+        "Projection is strong without being rude. People nearby noticed it when I walked past, and it filled a small table at dinner. Compared with the YSL Libre Eau de Parfum we reviewed, this one is darker and more dramatic, while Libre is brighter and easier to wear in the day. Compared with the Prada Paradoxe Eau de Parfum we reviewed, it is much bolder and far less office friendly."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I think it is best for evenings, dinners, parties and cold-weather outings when you want to be noticed. It also works as a statement scent for a special night. For a hot summer day or a shared office, I would pick something lighter and cleaner.",
+        "If you like this, you may also enjoy the Viktor&Rolf Flowerbomb Eau de Parfum we reviewed for a sweeter take, or the Carolina Herrera Good Girl Eau de Parfum for a warmer, more playful mood. Black Orchid sits darker than both: deeper, moodier and more serious."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays: one on the chest and one on the neck. Three is plenty for a big night out, and more can feel overwhelming. Apply it on moisturized skin to help it last, and avoid rubbing your wrists together. Spraying a little on a scarf also works, but test on fabric first.",
+        "You can find it at department stores, perfume retailers and online. Buy from a reputable seller, check the box and bottle, and be careful with very cheap listings, since fakes exist for popular scents. Store the bottle away from heat and sunlight, with the cap on between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is the weak point. This is a luxury designer price, and what you get is a distinctive, long-lasting evening scent rather than an everyday workhorse. If you wear it a few times a month, the cost per wear is fair given the staying power, but it is not a bargain.",
+        "If I could change one thing, I would make it a little easier to wear in mild weather. My fix was simple: use fewer sprays, layer it over an unscented lotion, and save it for cold nights, which kept it elegant instead of heavy."
+      ]
+    },
+    {
+      h: "Quick answers: office, summer and gifting",
+      p: [
+        "Is it office safe? I would say no, it is too bold for close quarters. Is it a summer scent? Not for me, I preferred it in cold weather. Is it a good gift? Yes, if the person likes dark, dressy fragrances, but it can be a risk for someone who prefers fresh scents. Can you layer it? I kept it on its own, since it already has plenty of presence.",
+        "Who will love it? People who like rich, dramatic evening perfumes with strong staying power. Who should skip it? Anyone who wants a light, fresh or quiet scent. When in doubt, spray it on your skin and wait a few hours before deciding, because the drydown tells you more than the opening. I also like to wear a new perfume on two different days before committing, since mood, weather and what I ate can change how it smells.",
+        "A few extra notes from wearing it. On a cold, dark evening it felt perfectly at home, and with a wool coat it carried well without becoming sharp. I asked two friends what they thought, and both described it as dark and elegant, which matches my impression. It will not become a signature for everyone, but as a dressy rotation pick it earns its place on the shelf, especially for people who like to be noticed. If you already own a lighter perfume, this makes a lovely bold partner for special nights."
+      ]
+    }
+  ],
+  verdict: "This Tom Ford Black Orchid Eau de Parfum review ends with a clear verdict: it is a dark, rich and long-lasting evening scent, but the price is high. Worth it for fans of bold perfumes, not for anyone who wants something light or office friendly.",
+  bestFor: "Evenings, dinners, cold weather, people who like bold, dark and dressy perfumes.",
+},
+{
+  slug: "yankee-candle-sparkling-cinnamon-wax-melts",
+  category: "home-scents",
+  brand: "Yankee Candle",
+  name: "Yankee Candle Sparkling Cinnamon Wax Melts",
+  title: "Yankee Candle Sparkling Cinnamon Wax Melts Review: Worth It?",
+  excerpt: "Sparkling Cinnamon Wax Melts review: a warm, spicy holiday scent for your wax warmer. Real-room scent throw, how long it lasts, and who should skip it.",
+  date: "2026-12-25",
+  rating: 4,
+  price: "Affordable seasonal pricing; check the current price at your store",
+  hero: "wax-pour.jpg",
+  gallery: ["wax-pour.jpg", "wax-block.jpg", "wax-tray.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Warm, spicy cinnamon with a festive feel",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Holiday evenings, living rooms, kitchens, gift-wrapping days",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Warm, spicy cinnamon that feels festive right away",
+    "Good scent throw in a small to medium room",
+    "No flame, so it is easier to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Cinnamon can feel sharp in a very small room",
+    "Needs a wax warmer, which is a separate purchase",
+    "Seasonal, so it may be hard to find later",
+    "Not for people who dislike spicy or sweet scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Yankee Candle Sparkling Cinnamon Wax Melts review comes from several evenings of burning it in my living room warmer around the holidays. I wanted a warm, spicy scent after trying creamier vanilla and fresher fir, and cinnamon felt like the most classic way to make the house feel festive on the day itself.",
+        "I will not promise burn times printed on a label or invent a number of hours. I will tell you how it smelled, how it behaved in a real room, and who it suits. My setup was simple: a standard electric wax warmer, a small piece of wax, and a normal-sized room with the door open."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The first thing I noticed was a bright, warm cinnamon, spicy and a little sweet, like a holiday bakery. It is not a heavy dessert scent and it is not plain candy. A soft, rounded warmth sits underneath, which keeps the spice from feeling sharp once the wax is fully melted.",
+        "In a small living room, a full melt filled the space within about half an hour, and I could smell it from the next room. In a larger open area it was quieter. The throw is good, and better than the lighter scents I tried. Compared with the Yankee Candle Christmas Cookie Wax Melts we reviewed, this one is spicier and less buttery, while Christmas Cookie is softer and sweeter."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "I broke off a small piece to start, and that gave me several hours of steady scent. The strength was best in the first hours, then slowly faded as the wax cooled in the dish. If you want it to last longer, use a small amount and swap it when the smell gets weak rather than melting a whole block.",
+        "The cost per hour is low, because one melt divides into several pieces. That is the biggest advantage of wax melts over a jar candle: you control how much you burn. I never felt I wasted wax, and the room smelled like the holidays all evening. For a seasonal product, that is a good deal."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, stable surface away from the edge of a table, curtains, children and pets. Break one small piece into the dish, turn on the warmer, and wait about fifteen minutes before judging the scent. When the smell fades, scoop out the old wax with a spoon or paper towel while it is still warm and add a fresh piece.",
+        "Do not leave a warmer running overnight or when you are out of the house, and always follow the instructions that come with your own warmer and wax. Keep unused melts in a cool place, away from direct sun. Wipe the dish clean between scents so the old smell does not mix with the new one."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This scent is for people who love classic holiday spice and want the house to smell festive without a real fire or a baking session. It works well in living rooms, kitchens and entryways, and it feels especially good on cold evenings with friends and family around.",
+        "Skip it if you dislike cinnamon, or if you have a very small room where it can feel sharp. Also skip it if you want something fresh and green. In that case, the WoodWick Frasier Fir Wax Melts we reviewed is crisp and woodsy, and the Bath & Body Works Vanilla Bean Noel Wax Melts we reviewed is creamier and calmer."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "For the price, I think it is a good seasonal buy. You get a recognizable, cheerful scent, flexible portions and a room that smells like the holidays without lighting a flame. The only real cost beyond the wax is the warmer, which you may already own.",
+        "If I could change one thing, I would make it slightly softer for small rooms. My fix was to use a smaller piece and crack a window for a minute, which kept the smell warm without being sharp."
+      ]
+    },
+    {
+      h: "Quick answers: pets, sleep and mixing scents",
+      p: [
+        "Is it safe around pets? I would be careful, since some animals are sensitive to strong smells, so keep the room ventilated and ask your vet if you are not sure. Is it good for bedrooms? I used it in the living room and turned the warmer off before bed. Can you mix it with other scents? A small piece with a vanilla melt made a nice cosy bakery mood.",
+        "Does it smell like a candle or a bakery? More like a bakery with a little spice, bright and warm. Would I buy it again? Yes, as long as it is in season. Start with a small piece, give the warmer time to heat up, and adjust to your room. A last tip: give the scent ten minutes, because the first minutes can smell sharper than the rounded, warm smell that settles once the wax is fully melted.",
+        "Finally, I liked how this scent fit the rest of my holiday setup. Next to a tree and a few lights, the cinnamon made the room feel finished, and it never smelled artificial once the wax had fully melted. It was easy to enjoy during a quiet evening of wrapping gifts, and it also gave a warm welcome to guests walking in from the cold. Used in small amounts, it keeps the house cheerful all season without overwhelming it."
+      ]
+    }
+  ],
+  verdict: "This Yankee Candle Sparkling Cinnamon Wax Melts review ends with a clear verdict: it is a warm, spicy, good-value holiday scent that fills a room well. Skip it if you dislike cinnamon or want something fresh.",
+  bestFor: "Holiday evenings, small to medium rooms, cinnamon lovers, budget-friendly seasonal decor.",
+},
+
 ﻿{
   slug: "drunk-elephant-protini-polypeptide-cream",
   category: "beauty",
