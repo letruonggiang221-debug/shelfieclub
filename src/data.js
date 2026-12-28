@@ -43,6 +43,273 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+﻿{
+  slug: "bioderma-sensibio-h2o-micellar-water",
+  category: "beauty",
+  brand: "Bioderma",
+  name: "Bioderma Sensibio H2O Micellar Water",
+  title: "Bioderma Sensibio H2O Micellar Water Review: Is It Worth It?",
+  excerpt: "Bioderma Sensibio H2O Micellar Water review: a gentle, fragrance-light cleanser for makeup and daily use. Real texture, how skin feels, and who should skip it.",
+  date: "2026-12-28",
+  rating: 4,
+  price: "Mid-range pricing; check the current price at your retailer",
+  hero: "serum-shelf.jpg",
+  gallery: ["serum-shelf.jpg", "cosmetics-pink.jpg", "serum-dropper.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 4, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Micellar cleansing water",
+    "Skin type": "Normal to sensitive-feeling skin; check the label if your skin reacts easily",
+    "Key ingredients": "Read the full ingredient list on your own bottle",
+    Finish: "Clean, soft, no sticky film when pressed gently",
+    "Best for": "Light makeup removal and a quick morning or evening cleanse",
+    Note: "Sizes and prices vary by retailer; check the label on your own bottle"
+  },
+  pros: [
+    "Water-like texture that feels light and comfortable",
+    "Removes light makeup and sunscreen without harsh rubbing",
+    "Mild feel that suits a simple daily routine",
+    "Easy to use on a cotton pad, even when you are tired"
+  ],
+  cons: [
+    "Waterproof mascara still needs a dedicated remover",
+    "Mid-range price for a product that is mostly a first step",
+    "Some people prefer to rinse afterwards, which adds a step",
+    "Results are about a clean feel, not a visible transformation"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bioderma Sensibio H2O Micellar Water review comes from about three weeks of using it as my first cleansing step, mostly in the evening and sometimes in the morning. I picked it up because it is one of the best-known micellar waters, and I wanted to know if the reputation holds on a normal face with normal makeup on a normal week.",
+        "I will not repeat the claims on the bottle or promise anything medical. I will tell you how it felt, how well it removed makeup, and who I think will like it. My routine stayed simple: this on a cotton pad, a gentle wash if I wore a lot of makeup, then a plain moisturizer."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is almost exactly like water, clear and light, with no slippery or oily feel. A cotton pad soaked with a little of it glides over the face easily, and I did not need to drag or scrub. The smell is very faint and clean, nothing like a perfumed toner.",
+        "After wiping, my skin felt fresh and comfortable, without the tight feeling some cleansers leave. If I pressed the pad on my eyelids for a few seconds before wiping, even eye makeup came off with little effort. If I skipped that step and rubbed quickly, I needed more passes and my skin felt a little irritated."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After about three weeks, my skin felt calm and clean after each use, and my mornings were easier because there was no heavy residue from the night before. I would not call it a transformation. It is a cleanser, and its job is to remove makeup and daily grime without making the skin feel stripped.",
+        "If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first. Compared with the Garnier SkinActive Micellar Cleansing Water we reviewed, this one feels a little gentler and more refined, while the Garnier is cheaper and works just as well for everyday light makeup."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This micellar water suits people who want a simple, mild first cleanse, who wear light to medium makeup, or who need a quick option for busy mornings and tired nights. It is also handy for travel, because a small bottle replaces several steps.",
+        "Skip it if you wear heavy or waterproof makeup every day, because you will need a balm or dedicated eye remover anyway. Also skip it if you are on a tight budget, since a drugstore micellar water can do a very similar job. If you want a fresh gel wash instead, the Youth To The People Superfood Cleanser we reviewed is a pleasant next step."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Soak a clean cotton pad, press it on the face or eyes for a few seconds, then wipe gently in one direction. Repeat with a fresh pad until it comes away clean. If your skin feels sticky or you wore a lot of makeup, follow with a gentle wash and rinse well.",
+        "You can find it at pharmacies, beauty retailers and online. Buy from a reputable seller, check that the seal is intact, and read the label on your own bottle for ingredients and directions. Keep the cap closed after each use and store it away from direct heat and sunlight."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is average. You pay a bit more than basic drugstore options, and what you get is a mild, reliable formula and a comfortable feel. For a product you may use every day, the cost adds up, so judge it by how often you really wear makeup.",
+        "If I could change one thing, I would add a pump option for the larger bottle. My fix was to pour a little on the pad at the sink and tip the bottle back right away, which kept the amount under control and made the bottle last longer."
+      ]
+    },
+    {
+      h: "Quick answers: eyes, rinsing and sensitive skin",
+      p: [
+        "Can you use it around the eyes? Yes, I used a pressed pad on closed eyes, but I kept it away from the eyeball and followed the directions on the bottle. Do you need to rinse? I often did not on light days, but I rinsed after heavy makeup. Is it good for sensitive skin? I cannot promise that, so test a small patch on your jaw for a few days first.",
+        "One more thing: judge a cleanser over weeks, not days. Skin changes with the weather, sleep and stress, so one good or bad evening tells you little. I kept simple notes on how my face felt after cleansing and again the next morning, and that gave me a calmer, more honest picture than any single look in the mirror.",
+        "A few extra notes from daily use. On rushed evenings I appreciated that it works fast with no sink needed, and on slower nights I enjoyed a longer, gentle wipe. After a long trip, it felt refreshing instead of harsh. If you already love your current cleanser and your skin is happy, you do not need to switch. But if you want a mild, simple first step and the price does not bother you, it is a comfortable choice that I would happily use again."
+      ]
+    }
+  ],
+  verdict: "This Bioderma Sensibio H2O Micellar Water review ends with a clear verdict: it is a mild, comfortable and reliable first cleanse that is worth it for light makeup and simple routines. Skip it if you wear heavy waterproof makeup or want the cheapest option.",
+  bestFor: "Light makeup removal, simple daily routines, travel, anyone who wants a gentle first cleanse.",
+},
+﻿{
+  slug: "jean-paul-gaultier-le-male-eau-de-toilette",
+  category: "fragrance",
+  brand: "Jean Paul Gaultier",
+  name: "Jean Paul Gaultier Le Male Eau de Toilette",
+  title: "Jean Paul Gaultier Le Male Eau de Toilette Review: Worth It?",
+  excerpt: "Jean Paul Gaultier Le Male EDT review: a warm, sweet and fresh classic for men. Real longevity, projection, best occasions, price talk and who should skip it.",
+  date: "2026-12-28",
+  rating: 4,
+  price: "Mid-range designer pricing; check the current price at your retailer",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-spray.jpg", "versace-eros.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 3.5, Projection: 4, Value: 4, Bottle: 4.5 },
+  specs: {
+    Type: "Eau de Toilette",
+    Family: "Warm, sweet and fresh",
+    Style: "Playful, confident, easy to notice",
+    "Best for": "Evenings, dates, cooler weather, casual nights out",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Warm, sweet and slightly fresh scent that gets compliments",
+    "Good projection from just a couple of sprays",
+    "Distinctive, collectible bottle shape",
+    "Fair price for a famous designer fragrance"
+  ],
+  cons: [
+    "Sweetness can feel strong in hot weather",
+    "Staying power is good, not outstanding",
+    "Not subtle enough for a quiet office",
+    "Not for people who dislike sweet or vanilla-like scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Jean Paul Gaultier Le Male Eau de Toilette review comes from wearing it over a couple of weeks of cool evenings, casual dinners and a few weekends out. I picked it because it is one of the most recognized men's fragrances around, and I wanted to know if it still feels fun today or just familiar.",
+        "I will not throw around invented numbers or promises. I will tell you how it smelled on my skin, how long it lasted with two sprays, and who I think will enjoy it. Everything here is my own experience, so your skin chemistry may change the result. Test it before you buy a full bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is bright and fresh with a clean, slightly minty lift, and then it quickly turns warm and sweet. It reminds me of a soft, creamy warmth wrapped around something cool, which is a combination I enjoy. It feels playful, not serious.",
+        "As it settles, the sweetness becomes smoother and a little powdery, and it stays close to the skin with a comfortable, cosy feel. If you like fresh, sporty or woody scents, this will feel sweeter than you expect. If you like warm, friendly fragrances that people notice, it delivers."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the chest and neck, I could smell it for most of an evening, and it faded to a soft skin scent a few hours later. In cool air it stayed steady. In a warm room it felt louder and faded faster, so I would not add a third spray indoors.",
+        "Projection is good. People near me noticed it when I walked past, and it filled a small table at dinner. Compared with the Versace Eros Eau de Toilette we reviewed, this one is softer and creamier, while Eros is louder and more minty-sweet. Compared with the Dior Sauvage Eau de Toilette we reviewed, it is much sweeter and less fresh."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I think it is best for evenings, dates and casual nights out when you want a friendly, noticeable scent. It also works on cool weekends with a jacket. For a hot summer day or a quiet office, I would pick something lighter and cleaner.",
+        "If you like this, you may also enjoy the Bleu de Chanel Eau de Parfum we reviewed for a more refined, woody take, or the Valentino Uomo Born in Roma EDT for a modern, spicy mood. Le Male sits warmer and sweeter than both, with a more playful personality."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays: one on the chest and one on the neck. Three is plenty for a big night out, and more can feel overwhelming. Apply it on moisturized skin to help it last, and avoid rubbing your wrists together. Spraying a little on a scarf also works, but test on fabric first.",
+        "You can find it at department stores, perfume retailers and online. Buy from a reputable seller, check the box and bottle, and be careful with very cheap listings, since fakes exist for popular scents. Store the bottle away from heat and sunlight, with the cap on between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is a strong point for a famous designer name. You get a recognizable scent, good projection and a bottle that looks great on a shelf, at a price that is more reasonable than many luxury options. It is not a bargain, but it feels fair for what it delivers.",
+        "If I could change one thing, I would make it last a little longer. My fix was simple: layer it over an unscented lotion and keep a small travel spray for a top-up, which kept the scent steady through a long evening."
+      ]
+    },
+    {
+      h: "Quick answers: office, summer and gifting",
+      p: [
+        "Is it office safe? In small amounts, maybe, but it is sweet enough that I would save it for after work. Is it a summer scent? Not for me, I preferred it in cool weather. Is it a good gift? Yes, if the person likes warm, sweet fragrances, since it is well known and rarely feels boring. Can you layer it? I kept it on its own, since it already has plenty of personality.",
+        "Who will love it? People who like warm, sweet and friendly fragrances with good projection. Who should skip it? Anyone who wants a light, fresh or very subtle scent. When in doubt, spray it on your skin and wait a few hours before deciding, because the drydown tells you more than the opening. I also like to wear a new perfume on two different days before committing, since mood and weather can change how it smells.",
+        "A few extra notes from wearing it. On a cold evening it felt perfectly at home, and with a wool coat it carried well without becoming sharp. I asked two friends what they thought, and both described it as warm and fun, which matches my impression. It will not become a signature for everyone, but as a friendly rotation pick it earns its place on the shelf, especially for people who like to be pleasantly noticed. If you already own a fresher fragrance, this makes a lovely warm partner for evenings out."
+      ]
+    }
+  ],
+  verdict: "This Jean Paul Gaultier Le Male Eau de Toilette review ends with a clear verdict: it is a warm, sweet and fresh classic with good projection and fair pricing. Skip it if you want something light, subtle or office friendly.",
+  bestFor: "Evenings, dates, cooler weather, people who like warm, sweet and playful fragrances.",
+},
+﻿{
+  slug: "bath-body-works-marshmallow-fireside-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Marshmallow Fireside Wax Melts",
+  title: "Bath & Body Works Marshmallow Fireside Wax Melts: Worth It?",
+  excerpt: "Marshmallow Fireside Wax Melts review: a sweet, smoky and cosy scent for your wax warmer. Real-room scent throw, how long it lasts, and who should skip it.",
+  date: "2026-12-28",
+  rating: 4,
+  price: "Affordable seasonal pricing; check the current price at your store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-tray.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Sweet marshmallow with a soft, smoky fireside feel",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Cosy evenings, living rooms, cold weekends",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Sweet, toasty scent that feels cosy right away",
+    "Good scent throw in a small to medium room",
+    "No flame, so it is easier to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Can feel very sweet in a small room",
+    "Needs a wax warmer, which is a separate purchase",
+    "Seasonal, so it may be hard to find later",
+    "Not for people who dislike sweet gourmand scents"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Marshmallow Fireside Wax Melts review comes from several evenings of burning it in my living room warmer during the holiday week. I wanted something cosy and a little playful after trying fir, cinnamon and vanilla, and a marshmallow by the fire felt like the best way to round out the season.",
+        "I will not promise burn times printed on a label or invent a number of hours. I will tell you how it smelled, how it behaved in a real room, and who it suits. My setup was simple: a standard electric wax warmer, a small piece of wax, and a normal-sized room with the door open."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "The first thing I noticed was a soft, sweet marshmallow, fluffy and warm, like a campfire treat. A gentle smoky feel sits underneath, which stops it from smelling like plain candy. It is a comforting smell that makes a room feel lived in and relaxed.",
+        "In a small living room, a full melt filled the space within about half an hour, and I could smell it from the next room. In a larger open area it was quieter. The throw is good. Compared with the WoodWick Fireside Wax Melts we reviewed, this one is sweeter and softer, while WoodWick is smokier and woodier."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "I broke off a small piece to start, and that gave me several hours of steady scent. Sweet, heavy notes tend to last longer in the dish than light fruity ones, and I did not need to refresh it as often. Use a small amount and swap it when the smell fades rather than melting a whole block.",
+        "The cost per hour is low, because one melt divides into several pieces. That is the biggest advantage of wax melts over a jar candle: you control how much you burn. I never felt I wasted wax, and the room smelled cosy all evening. For a seasonal product, that is a good deal."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Place the warmer on a flat, stable surface away from the edge of a table, curtains, children and pets. Break one small piece into the dish, turn on the warmer, and wait about fifteen minutes before judging the scent. When the smell fades, scoop out the old wax with a spoon or paper towel while it is still warm and add a fresh piece.",
+        "Do not leave a warmer running overnight or when you are out of the house, and always follow the instructions that come with your own warmer and wax. Keep unused melts in a cool place, away from direct sun. Wipe the dish clean between scents so the old smell does not mix with the new one."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This scent is for people who love sweet, cosy, dessert-like smells and want the house to feel like a campfire evening without the smoke. It works well in living rooms and kitchens, and it feels especially good on cold nights with a blanket and a warm drink.",
+        "Skip it if you dislike sweet scents, or if you have a very small room where it can feel heavy. Also skip it if you want something fresh and green. In that case, the WoodWick Frasier Fir Wax Melts we reviewed is crisp and woodsy, and the Bath & Body Works Mistletoe Wax Melts we reviewed is brighter and calmer."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "For the price, I think it is a good seasonal buy. You get a comforting, distinctive scent, flexible portions and a room that smells warm without lighting a flame. The only real cost beyond the wax is the warmer, which you may already own.",
+        "If I could change one thing, I would make it slightly less sweet for small rooms. My fix was to use a smaller piece and crack a window for a minute, which kept the smell cosy without being heavy."
+      ]
+    },
+    {
+      h: "Quick answers: pets, sleep and mixing scents",
+      p: [
+        "Is it safe around pets? I would be careful, since some animals are sensitive to strong smells, so keep the room ventilated and ask your vet if you are not sure. Is it good for bedrooms? I used it in the living room and turned the warmer off before bed. Can you mix it with other scents? A small piece with a fir or pine melt made a nice cosy cabin mood.",
+        "Does it smell like a candle or a dessert? More like a dessert, soft and sweet with a little smoke. Would I buy it again? Yes, as long as it is in season. Start with a small piece, give the warmer time to heat up, and adjust to your room. A last tip: give the scent ten minutes, because the first minutes can smell sharper than the rounded, creamy smell that settles once the wax is fully melted.",
+        "Finally, I liked how this scent fit the rest of my cold-weather setup. Next to a blanket and a few soft lights, the marshmallow made the room feel finished, and it never smelled artificial once the wax had fully melted. It was easy to enjoy during a quiet evening of movies or board games, and it also gave a warm welcome to guests walking in from the cold. Used in small amounts, it keeps the house cosy without overwhelming it."
+      ]
+    }
+  ],
+  verdict: "This Bath & Body Works Marshmallow Fireside Wax Melts review ends with a clear verdict: it is a sweet, smoky, good-value cosy scent that fills a room well. Skip it if you dislike sweet scents or want something fresh.",
+  bestFor: "Cosy evenings, small to medium rooms, marshmallow and dessert scent lovers, budget-friendly seasonal decor.",
+},
+
 {
   slug: "youth-to-the-people-superfood-cleanser",
   category: "beauty",
