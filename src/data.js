@@ -43,6 +43,513 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+{
+  slug: "beauty-of-joseon-glow-serum-propolis-niacinamide",
+  category: "beauty",
+  brand: "Beauty of Joseon",
+  name: "Beauty of Joseon Glow Serum: Propolis + Niacinamide",
+  title: "Beauty of Joseon Glow Serum Review: Propolis + Niacinamide Worth It?",
+  excerpt: "Beauty of Joseon Glow Serum Propolis + Niacinamide review: texture, how skin feels, the sticky-film question, and who should skip this popular Korean serum.",
+  date: "2026-12-28",
+  rating: 4,
+  price: "Affordable Korean-beauty pricing; check the current price at your retailer",
+  hero: "serum-dropper.jpg",
+  gallery: ["serum-dropper.jpg", "serum-shelf.jpg", "amber-dropper.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 3.5, Ingredients: 4, Value: 4.5, Packaging: 4 },
+  specs: {
+    "Product type": "Brightening and soothing serum",
+    "Skin type": "Normal, dry and combination skin; oily skin may prefer a lighter texture",
+    "Key ingredients": "Propolis extract and niacinamide; read the full list on your own box",
+    Finish: "Dewy, slightly tacky until it settles",
+    "Best for": "Evening routines and anyone who likes a glowy, hydrated look",
+    Note: "Sizes and prices vary by retailer; check the label on your own box"
+  },
+  pros: [
+    "Hydrating, comfortable feel that suits dry winter skin",
+    "Skin looks more even and glowy after consistent use",
+    "Simple dropper format that is easy to dose",
+    "Fair price for a serum with this much attention"
+  ],
+  cons: [
+    "Slightly sticky feel for the first minute",
+    "Can feel heavy for very oily skin in warm weather",
+    "Propolis is a no-go if you react to bee products",
+    "Glow is subtle, not a dramatic overnight change"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Beauty of Joseon Glow Serum review comes from roughly three weeks of using the Propolis + Niacinamide formula every evening after cleansing. I picked it because it keeps showing up in routines and recommendation lists, and I wanted to know whether the hype matches a normal face on a normal week with a normal schedule.",
+        "I will not promise anything medical or repeat marketing lines. I will tell you how it felt, how my skin looked, and who I think will like it. My routine stayed simple: gentle cleanser, this serum, then a plain moisturizer. Skin reacts differently, so patch test before you commit to a full bottle."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The serum is a light golden liquid with a slightly syrupy slip. A few drops spread easily over the face and neck, and it pats in without dragging. Right after application it feels a little tacky, like a thin layer of hydration sitting on the surface, and it calms down after a minute or two.",
+        "Layered under moisturizer, the tackiness disappears and the skin feels soft and comfortable. In dry winter air I loved that feeling. On a warmer day I found it a bit rich, so I used fewer drops. If you dislike any sticky stage at all, you may find this one slightly annoying at first."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After three weeks my skin looked a little more even and softly glowy, especially in the morning after sleeping with it on. Dry patches around my cheeks felt calmer. It did not erase marks or change my skin overnight, and I would be suspicious of any serum that claims to do that.",
+        "Compared with The Ordinary Niacinamide 10% + Zinc 1% we reviewed, this feels far more comfortable and hydrating, while The Ordinary is lighter and more targeted. If you want a pure niacinamide workhorse, pick that one. If you want comfort and glow, this is the nicer daily experience."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This serum suits people with normal, dry or combination skin who want a hydrated, glowy finish and a simple routine. It is also a good choice for winter, when skin feels dull and tight. Beginners will like how forgiving and easy the dropper format is.",
+        "Skip it if you have a known reaction to propolis or other bee products, if your skin is very oily and breaks out under richer textures, or if you want a dramatic fix. If you want a fresher, lighter option, the Laneige Water Sleeping Mask we reviewed is another hydrating step worth a look."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply two or three drops to clean, slightly damp skin, press it in gently, then follow with moisturizer. In the morning, finish with sunscreen. Start every other evening for the first week to see how your skin reacts, then move to daily if all is calm.",
+        "You can find it at beauty retailers and online. Buy from a reputable seller, check that the seal is intact, and read the label on your own box for ingredients and directions. Keep the bottle closed, away from heat and sunlight, and finish it within the period shown on the pack."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is a real strength. You get a pleasant, well-made serum at a friendly price, and one bottle lasts a good while because you only need a few drops. For the comfort and the glow, it feels fairer than many serums that cost far more.",
+        "If I could change one thing, I would make the texture a touch lighter. My fix was to use fewer drops and apply on damp skin, which made it spread more easily and removed most of the tackiness. Judge a serum over weeks, not days, and keep notes on how your skin looks each morning."
+      ]
+    },
+    {
+      h: "Quick answers: layering, sensitivity and timing",
+      p: ["Can you use it with other actives? I kept it simple and used it alone with a plain moisturizer, because stacking many actives makes it hard to tell what is working. Does it work in the morning? Yes, as long as you finish with sunscreen, though I preferred it at night for the extra glow by morning. Is it good for sensitive skin? I cannot promise that, so test a small patch on your jaw for a few days first, and skip it if you react to bee products.","One more thing: judge a serum over weeks, not days. Skin changes with weather, sleep and stress, so one good or bad morning tells you little. I kept short notes on how my face felt and looked each day, and that gave me a calmer, more honest picture than any single look in the mirror.","A few extra notes from daily use. On rushed evenings I appreciated that two or three drops were enough, and on slower nights I enjoyed a gentle press of the serum into my cheeks. If you already love your current serum and your skin is happy, you do not need to switch. But if you want a comfortable, glowy step that does not cost much, this is an easy one to enjoy and a bottle that I would happily buy again."]
+    }
+  ],
+  verdict: "This Beauty of Joseon Glow Serum review ends with a clear verdict: it is a comfortable, glowy and good-value serum that is worth it for normal to dry skin. Skip it if you react to propolis or want a very light, matte feel.",
+  bestFor: "Normal to dry skin, winter routines, anyone who likes a hydrated, glowy finish.",
+},
+{
+  slug: "giorgio-armani-acqua-di-gio-eau-de-toilette",
+  category: "fragrance",
+  brand: "Giorgio Armani",
+  name: "Giorgio Armani Acqua di Gio Eau de Toilette",
+  title: "Giorgio Armani Acqua di Gio Eau de Toilette Review: Worth It?",
+  excerpt: "Giorgio Armani Acqua di Gio EDT review: a fresh, aquatic and citrus classic. Real longevity, projection, best occasions, comparisons and who should skip it.",
+  date: "2026-12-28",
+  rating: 4,
+  price: "Mid-range designer pricing; check the current price at your retailer",
+  hero: "perfume-silver-cap.jpg",
+  gallery: ["perfume-silver-cap.jpg", "perfume-clear.jpg", "perfume-spray.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 3, Projection: 3.5, Value: 4, Bottle: 4 },
+  specs: {
+    Type: "Eau de Toilette",
+    Family: "Fresh, aquatic and citrus",
+    Style: "Clean, easy and low-effort",
+    "Best for": "Warm days, the office, daytime, casual weekends",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Clean, airy and refreshing without feeling loud",
+    "Very easy to wear almost anywhere",
+    "Great for warm weather and daytime",
+    "Fair price for a famous designer fragrance"
+  ],
+  cons: [
+    "Staying power is modest and needs a reapply",
+    "Not very distinctive if you know many aquatic scents",
+    "Feels thin on cold winter nights",
+    "Projection softens after the first hour"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Giorgio Armani Acqua di Gio Eau de Toilette review comes from wearing it on and off for about three weeks, mostly on warm afternoons and a few office days. It is one of the best-known fresh men's fragrances, and I wanted to know whether it still feels good today or only feels familiar.",
+        "I will not quote invented numbers or promises. I will tell you how it smelled on my skin, how long it lasted with two sprays, and who I think will enjoy it. Everything here is my own experience, so your skin chemistry may change the result. Test it before you commit to a full bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is bright and citrusy with a salty, watery lift, like a breeze over the sea. After a few minutes it turns softer and rounder, with a gentle floral and herbal feel and a faint woody base. It never turns sweet or heavy, and that clean character is the whole point.",
+        "I would describe it as the scent of fresh laundry and sea air on a warm day. If you like sweet, dark or spicy fragrances, this will feel too light. If you like clean, easy scents that nobody objects to, it delivers exactly that."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the chest and neck, I smelled it clearly for about three to four hours in mild weather, then it faded to a soft skin scent. In heat it felt brighter but also vanished a little faster. I kept a small travel spray for a midday top-up, and that solved most of the problem.",
+        "Projection is moderate. Colleagues noticed it when I was close, but it never filled a room. Compared with the Dior Sauvage Eau de Toilette we reviewed, it is softer and more watery, while Sauvage is sharper and louder. Compared with the Dolce & Gabbana Light Blue Eau de Toilette we reviewed, it feels more masculine and less sweet."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "This is a daytime, warm-weather and office-friendly fragrance. I enjoyed it for lunches, walks and casual weekends, and it worked well after a shower on a hot morning. For a date night or a cold evening, I would pick something warmer.",
+        "If you like this one, you may also enjoy the Calvin Klein CK One Eau de Toilette we reviewed for a lighter, unisex take, or the Bleu de Chanel Eau de Parfum for a more refined, woody step up. Acqua di Gio sits cleaner and more marine than both."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays on the chest and neck, and add a third on a hot day because light fragrances fade faster. Apply on moisturized skin to help it last, and avoid rubbing your wrists together. Spraying it before you put on a shirt also works well.",
+        "You can find it at department stores, perfume retailers and online. Buy from a reputable seller, check the box and bottle, and be careful with very cheap listings, since fakes exist for popular scents. Store the bottle away from heat and sunlight, with the cap on between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good for a famous designer name. You get a recognizable, safe and pleasant scent that suits many situations, and it usually costs less than the luxury options. It is not exciting, but it is reliable, which counts for a lot in an everyday fragrance.",
+        "If I could change one thing, I would make it last longer. My fix was to layer it over an unscented lotion and keep a small travel spray for a top-up. If you want more drama, this is not the one. If you want an easy daily scent, it is a comfortable choice that I would happily wear again."
+      ]
+    },
+    {
+      h: "Quick answers: office, summer and gifting",
+      p: ["Is it office safe? Yes, in two sprays it is one of the safest choices I know, because it reads as clean rather than perfumed. Is it a summer scent? Absolutely, that is where it shines, especially after a shower. Is it a good gift? Yes, if the person likes clean, fresh fragrances, since it is well known and rarely feels offensive. Can you layer it? I kept it on its own, since it already has a clear identity.","Who will love it? People who like fresh, aquatic and citrus scents with an easy, calm personality. Who should skip it? Anyone who wants a bold, sweet or dark fragrance. When in doubt, spray it on your skin and wait a few hours before deciding, because the drydown tells you more than the opening. I also like to wear a new perfume on two different days before committing, since mood and weather change how it smells.","A few extra notes from wearing it. On a hot afternoon it felt perfectly at home, and after a workout and a shower it made me feel instantly fresh. I asked two friends what they thought, and both described it as clean and pleasant, which matches my impression. It will not become a signature for everyone, but as a dependable everyday choice it earns its place on the shelf."]
+    }
+  ],
+  verdict: "This Giorgio Armani Acqua di Gio Eau de Toilette review ends with a clear verdict: it is a clean, fresh and easy classic that is worth it for warm days and the office. Skip it if you want strong projection or a standout, memorable scent.",
+  bestFor: "Warm weather, office days, daytime wear, people who like clean aquatic fragrances.",
+},
+{
+  slug: "yankee-candle-red-apple-wreath-wax-melts",
+  category: "home-scents",
+  brand: "Yankee Candle",
+  name: "Yankee Candle Red Apple Wreath Wax Melts",
+  title: "Yankee Candle Red Apple Wreath Wax Melts Review: Worth It?",
+  excerpt: "Yankee Candle Red Apple Wreath Wax Melts review: a crisp, festive apple scent. Real scent throw in a room, burn time, cost per hour and who should skip it.",
+  date: "2026-12-28",
+  rating: 4,
+  price: "Affordable wax melt pricing; check the current price at your retailer",
+  hero: "wax-tray.jpg",
+  gallery: ["wax-tray.jpg", "wax-block.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    Type: "Wax melts for a warmer",
+    Scent: "Crisp red apple with a festive, wintery feel",
+    Style: "Fruity, cosy, seasonal",
+    "Best for": "Living rooms, hallways, December evenings",
+    Note: "Scent notes and sizes vary by pack; check the label on your own box"
+  },
+  pros: [
+    "Crisp apple scent that feels festive, not sugary",
+    "Fills a medium room with a small piece",
+    "Easy to use with any electric or tealight warmer",
+    "Clean, flame-free option for small spaces"
+  ],
+  cons: [
+    "Scent fades after a few hours of melting",
+    "Fruity notes can feel sharp for some noses",
+    "Seasonal feel, less suited to summer",
+    "Wax can stain a warmer dish if not cleaned"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Yankee Candle Red Apple Wreath Wax Melts review comes from using the pack in my living room over about two weeks of December evenings. I picked it because apple scents often smell artificial, and I wanted to know whether this seasonal one feels like a real fruit bowl or a cleaning product.",
+        "I will not quote invented numbers or promises. I will tell you how it smelled in a real room, how long a piece lasted, and who I think will like it. Everything here is my own experience, and your room size and warmer will change the result."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "Cold from the pack, the scent is bright and juicy with a crisp apple note. Once melted, it softens into a warmer, slightly spiced apple that feels like a winter table. It is fruity but not candy-like, which I appreciated.",
+        "In a medium living room, one small piece was enough to be noticed from the doorway within about half an hour. In a larger open space I needed two pieces. The throw is steady at first and mellows over the evening, and the room still smelled pleasant after I turned the warmer off."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "A single piece gave me roughly three to four hours of good scent before it thinned out, and the wax was still soft enough to refresh with a tiny new piece. I reused the same wax once, and the scent was lighter but still pleasant.",
+        "Cost per hour is low compared with a scented candle, especially if you use only one piece at a time. Compared with the Yankee Candle Sparkling Cinnamon Wax Melts we reviewed, this one is fresher and less spicy, and it lasts about the same."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Break off one or two pieces, place them in the dish of your warmer, and keep the warmer on a flat, stable surface away from curtains and pets. Never leave it running while you are out of the house or asleep, and follow the instructions printed on the pack.",
+        "When the scent fades, pour out the wax while it is warm with a paper towel, or wait for it to harden and pop it out. Wipe the dish before changing scents, otherwise the notes mix. Keep unused pieces sealed so the fragrance does not dry out."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This pack suits people who like fruity, cosy and seasonal home fragrance, and who want a flame-free option for a small living room or hallway. It is also a nice gift for someone who enjoys changing scents with the seasons.",
+        "Skip it if you prefer dark, woody or heavy candle scents, or if you dislike apple notes. If you want a more grown-up winter mood, the WoodWick Frasier Fir Wax Melts we reviewed is a better pick. For plain value and a friendly scent, this one is hard to fault."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The pack costs little, each piece goes a long way, and the scent is pleasant enough that I used it daily. It is not the strongest or the longest lasting wax melt, but it is easy to like and easy to use.",
+        "If I could change one thing, I would make the scent last a bit longer. My fix was to add a tiny new piece to the old wax after two hours. Keep your warmer clean, use small amounts, and you will get a lot more out of each pack."
+      ]
+    },
+    {
+      h: "Quick answers: safety, storage and mixing scents",
+      p: ["Is it safe around pets and children? Keep the warmer out of reach, never leave it unattended, and follow the instructions on the pack. Can you mix it with other scents? I kept it separate to judge it fairly, though a small piece with a neutral vanilla wax could be a nice experiment. How should you store leftovers? Keep them sealed in the pack, away from heat and sunlight, so the scent stays fresh.","Does the scent linger in fabrics? A little, especially on curtains and throw blankets, but it never felt heavy. Does it work in a bathroom or kitchen? It was pleasant in a hallway and a living room, and I would keep it away from strongly cooking spaces. If a scent ever feels too strong, simply use a smaller piece or open a window for a few minutes.","A few extra notes from daily use. After about a week I found myself reaching for it each evening, because it set a friendly mood with almost no effort. If you already own a warmer, a single pack is a cheap way to try the scent before you stock up. If you are new to wax melts, this is a gentle, forgiving place to start."]
+    }
+  ],
+  verdict: "This Yankee Candle Red Apple Wreath Wax Melts review ends with a clear verdict: it is a crisp, festive and good-value fruity scent that is worth it for cosy December evenings. Skip it if you dislike apple notes or want something deep and woody.",
+  bestFor: "Medium living rooms, festive evenings, anyone who likes fresh, fruity seasonal scents.",
+},
+{
+  slug: "origins-ginzing-energy-boosting-moisturizer",
+  category: "beauty",
+  brand: "Origins",
+  name: "Origins GinZing Energy-Boosting Moisturizer",
+  title: "Origins GinZing Energy-Boosting Moisturizer Review: Worth It?",
+  excerpt: "Origins GinZing Energy-Boosting Moisturizer review: a light, citrus-scented gel cream for tired skin. Real texture, how skin feels, and who should skip it.",
+  date: "2026-12-28",
+  rating: 3.5,
+  price: "Mid-range pricing; check the current price at your retailer",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "cream-smear.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 3.5, Texture: 4.5, Ingredients: 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Light daily moisturizer",
+    "Skin type": "Normal and combination skin; very dry skin may want something richer",
+    "Key ingredients": "Ginseng and coffee-bean extracts; read the full list on your own box",
+    Finish: "Fresh, soft, slightly dewy",
+    "Best for": "Morning routines and tired-looking skin",
+    Note: "Fragrance is noticeable; check the label if your skin reacts to scent"
+  },
+  pros: [
+    "Light, bouncy texture that absorbs quickly",
+    "Refreshing citrus scent that wakes up a morning routine",
+    "Sits well under sunscreen and makeup",
+    "Comfortable on normal and combination skin"
+  ],
+  cons: [
+    "Noticeable fragrance that may bother sensitive skin",
+    "Not rich enough for very dry winter skin",
+    "Glow is mild, not a dramatic energy boost",
+    "Price is above basic drugstore creams"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Origins GinZing Energy-Boosting Moisturizer review comes from about three weeks of using it every morning before sunscreen. I picked it because the name promises an energy lift, and I wanted to know whether a moisturizer can really make tired skin look more awake or whether it is mostly marketing.",
+        "I will not repeat claims from the box or promise anything medical. I will tell you how it felt, how my skin looked through the day, and who I think will like it. My routine stayed simple: gentle cleanser, this moisturizer, then sunscreen. Skin reacts differently, so patch test first."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The cream is a soft, bouncy gel-cream with a pale, creamy look. It spreads easily, melts in within a minute, and leaves a fresh, slightly dewy finish with no heavy film. The citrus scent is bright and clean, and it fades to a faint note after a few minutes.",
+        "I loved how well it sat under sunscreen and makeup, with no pilling when I waited a minute between layers. In warm weather it felt perfect. In dry winter air I wanted a richer layer on top, especially on my cheeks."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After three weeks my skin felt comfortable and looked a little fresher in the morning, especially on days when I had slept badly. I would call the glow mild and pleasant, not dramatic. It is a moisturizer, and its job is to hydrate and make the skin feel good, which it does well.",
+        "Compared with the Clinique Dramatically Different Moisturizing Lotion+ we reviewed, this one feels lighter and fresher, while the Clinique is plainer and easier on sensitive skin. If you like a more scented, sensorial routine, this one is more fun to use."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This moisturizer suits people with normal or combination skin who enjoy a fresh, lightly scented morning routine. It is also a good pick for warm months, for layering under sunscreen, and for anyone who finds heavy creams uncomfortable.",
+        "Skip it if you have very dry or very sensitive skin, or if you avoid fragrance. For a richer, comforting option, the First Aid Beauty Ultra Repair Cream we reviewed is a better match. Anyone looking for a dramatic change should keep expectations realistic."
+      ]
+    },
+    {
+      h: "How to use it and where to buy",
+      p: [
+        "Apply a small amount to clean skin, warm it between your fingers, and press it over the face and neck. Wait a minute, then apply sunscreen. If your skin feels tight later in the day, add a drop of facial oil or switch to a richer cream at night.",
+        "You can find it at beauty retailers, department stores and online. Buy from a reputable seller, check the seal, and read the label on your own box for ingredients and directions. Keep the jar closed, away from heat and sunlight, and use clean hands or a spatula."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is average. You pay more than for a basic cream, and you get a pleasant texture, a lovely feel and good layering. If you enjoy the scent and the fresh finish, the extra cost feels fair. If you only want plain hydration, cheaper options do the same job.",
+        "If I could change one thing, I would offer a fragrance-light version. My fix was to use a small amount and rely on a plain night cream for extra moisture. Judge any moisturizer over weeks, and keep notes on how your skin looks each morning."
+      ]
+    },
+    {
+      h: "Quick answers: scent, sunscreen and night use",
+      p: ["Is the scent strong? It is bright and noticeable for the first few minutes, then it settles, so choose something else if you avoid fragrance. Can you wear it under sunscreen? Yes, I did every morning and found that it layered well when I waited a minute. Can you use it at night? Yes, but in winter I added a richer cream on top, since it is a light formula.","One more thing: judge a moisturizer over weeks, not days. Skin changes with weather, sleep and stress, so one good or bad morning tells you little. I kept short notes on how my face felt by lunchtime and again in the evening, and that gave me a calmer, more honest picture than a single look in the mirror.","A few extra notes from daily use. On busy mornings I liked that it absorbed fast and let me move on, and on slower days I enjoyed the fresh scent as a small ritual. If your current moisturizer works and your skin is happy, you do not need to switch. But if you want a light, refreshing step and you enjoy a little scent, this one is a comfortable, pleasant choice that I would use again."]
+    }
+  ],
+  verdict: "This Origins GinZing Energy-Boosting Moisturizer review ends with a clear verdict: it is a light, fresh and pleasant daily moisturizer that is worth it for normal and combination skin. Skip it if your skin is very dry, sensitive or fragrance-averse.",
+  bestFor: "Normal to combination skin, morning routines, layering under sunscreen.",
+},
+{
+  slug: "narciso-rodriguez-for-her-eau-de-parfum",
+  category: "fragrance",
+  brand: "Narciso Rodriguez",
+  name: "Narciso Rodriguez For Her Eau de Parfum",
+  title: "Narciso Rodriguez For Her Eau de Parfum Review: Worth It?",
+  excerpt: "Narciso Rodriguez For Her EDP review: a soft, sensual musky floral. Real longevity, projection, best occasions, comparisons and who should skip it.",
+  date: "2026-12-28",
+  rating: 4,
+  price: "Mid-range designer pricing; check the current price at your retailer",
+  hero: "perfume-black-gold.jpg",
+  gallery: ["perfume-black-gold.jpg", "perfume-spray.jpg", "perfume-clear.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 4, Projection: 3.5, Value: 4, Bottle: 3.5 },
+  specs: {
+    Type: "Eau de Parfum",
+    Family: "Musky, floral and woody",
+    Style: "Soft, sensual, close to the skin",
+    "Best for": "Evenings, cooler weather, quiet confidence",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Soft, skin-like musk that feels personal and elegant",
+    "Lasts well on skin, even in cool weather",
+    "Easy to wear, rarely offensive to people nearby",
+    "Fair price for a well-known designer scent"
+  ],
+  cons: [
+    "Musk can feel heavy in hot weather",
+    "Projection stays close, not for people who like a trail",
+    "Can smell a little powdery on some skin",
+    "Plain bottle compared with flashier designs"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Narciso Rodriguez For Her Eau de Parfum review comes from wearing it across about three weeks of cool evenings, quiet days and a few dinners. I picked it because it is often described as a modern musk classic, and I wanted to know whether it feels timeless or simply familiar.",
+        "I will not quote invented numbers or promises. I will tell you how it smelled on my skin, how long it lasted with two sprays, and who I think will enjoy it. Everything here is my own experience, so your skin chemistry may change the result. Test it before you buy a full bottle."
+      ]
+    },
+    {
+      h: "How it actually smells",
+      p: [
+        "The opening is soft and clean with a hint of floral brightness, and then it sinks quickly into a warm, creamy musk. It feels like the scent of clean skin after a warm shower, with a faint sensual edge underneath. It is quiet, not loud.",
+        "As it settles, a smooth, slightly woody and amber base appears, and the scent turns intimate. If you like sweet or fruity fragrances, this will feel plain. If you like skin-close, elegant musk, it is hard to beat for the price."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "With two sprays on the neck and chest, I could smell it for about six hours in mild weather, and it stayed as a soft skin scent after that. In cold air it lasted even better. In a hot room it felt a little heavier, so I used just one spray.",
+        "Projection is moderate to low. People near me noticed it, but it never filled a room, which I liked for the office. Compared with the Chloé Eau de Parfum we reviewed, it is muskier and less powdery-rose. Compared with the Burberry Her Eau de Parfum, it is calmer and less fruity."
+      ]
+    },
+    {
+      h: "Occasions and comparison",
+      p: [
+        "I think it is best for evenings, cool weather and quiet confidence, and it works for the office if you keep to two sprays. It is not a hot-day or sporty scent. For a very feminine, floral mood, I would pick something brighter.",
+        "If you like this, you may also enjoy the Giorgio Armani Sì Eau de Parfum we reviewed for a sweeter, richer take, or the YSL Libre Eau de Parfum for a bolder, more modern mood. For Her sits softer and more intimate than both."
+      ]
+    },
+    {
+      h: "Where to buy and how many sprays",
+      p: [
+        "Start with two sprays: one on the neck and one on the chest. Three is plenty for a night out. Apply on moisturized skin to help it last, and avoid rubbing your wrists together. A spray on a scarf also works well in winter.",
+        "You can find it at department stores, perfume retailers and online. Buy from a reputable seller, check the box and bottle, and be careful with very cheap listings, since fakes exist for popular scents. Store the bottle away from heat and sunlight, with the cap on between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is strong. You get a well-known, long-lasting and easy-to-wear scent at a price that is fair for a designer name. A few sprays go a long way, so a bottle lasts, and the scent is gentle enough to suit many occasions.",
+        "If I could change one thing, I would make the opening a little brighter. My fix was to spray it earlier, on slightly damp skin, so the soft musk bloomed faster. If you want a loud or sweet scent, this is not the one. If you want quiet elegance, I would happily wear it again."
+      ]
+    },
+    {
+      h: "Quick answers: office, summer and gifting",
+      p: ["Is it office safe? Yes, in two sprays it is soft enough for most workplaces. Is it a summer scent? Not for me, I preferred it in cool weather and in the evening. Is it a good gift? Yes, for someone who likes soft, clean musk, since it is well known and feels grown-up. Can you layer it? I kept it on its own, since the musk is the whole charm.","Who will love it? People who like skin-close, musky and floral fragrances with a calm personality. Who should skip it? Anyone who wants a sweet, fruity or loud scent. When in doubt, spray it on your skin and wait a few hours before deciding, because the drydown tells you more than the opening. I also like to wear a new perfume on two different days before committing, since mood and weather change how it smells.","A few extra notes from wearing it. On a cold evening it felt perfectly at home, and under a wool coat it stayed warm and soft without turning sharp. I asked two friends what they thought, and both called it clean and elegant, which matches my impression. It will not suit everyone, but as a quiet, dependable favorite it earns a place on the shelf."]
+    }
+  ],
+  verdict: "This Narciso Rodriguez For Her Eau de Parfum review ends with a clear verdict: it is a soft, long-lasting and elegant musk that is worth it for evenings and cool weather. Skip it if you want a sweet, fruity or loud fragrance.",
+  bestFor: "Evenings, cool weather, people who like soft, skin-close musky florals.",
+},
+{
+  slug: "yankee-candle-soft-blanket-wax-melts",
+  category: "home-scents",
+  brand: "Yankee Candle",
+  name: "Yankee Candle Soft Blanket Wax Melts",
+  title: "Yankee Candle Soft Blanket Wax Melts Review: Worth It?",
+  excerpt: "Yankee Candle Soft Blanket Wax Melts review: a clean, cosy, comforting scent. Real scent throw in a room, burn time, cost per hour and who should skip it.",
+  date: "2026-12-28",
+  rating: 4,
+  price: "Affordable wax melt pricing; check the current price at your retailer",
+  hero: "wax-pour.jpg",
+  gallery: ["wax-pour.jpg", "wax-tray.jpg", "wax-block.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 3.5, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    Type: "Wax melts for a warmer",
+    Scent: "Soft, clean and comforting, like fresh linens",
+    Style: "Cosy, calm, easy to live with",
+    "Best for": "Bedrooms, living rooms, quiet evenings",
+    Note: "Scent notes and sizes vary by pack; check the label on your own box"
+  },
+  pros: [
+    "Calm, clean scent that feels like fresh bedding",
+    "Not sugary or heavy, easy to live with",
+    "Gentle throw that suits bedrooms and small rooms",
+    "Easy to use with any electric or tealight warmer"
+  ],
+  cons: [
+    "Throw is soft and weaker in large rooms",
+    "Scent can feel generic if you like bold notes",
+    "Fades after a few hours of melting",
+    "Wax can stain a warmer dish if not cleaned"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Yankee Candle Soft Blanket Wax Melts review comes from using the pack in my bedroom and living room over about two weeks. I picked it because comforting, clean scents are popular in winter, and I wanted to know whether this one feels cosy or just like generic laundry spray.",
+        "I will not quote invented numbers or promises. I will tell you how it smelled in a real room, how long a piece lasted, and who I think will like it. Everything here is my own experience, and your room size and warmer will change the result."
+      ]
+    },
+    {
+      h: "Scent and throw in a real room",
+      p: [
+        "Cold from the pack, the scent is soft, clean and slightly powdery, with a gentle musky warmth. Once melted, it turns smoother and calmer, like a clean throw blanket fresh from the dryer. It is not sweet, and it never turns sharp or chemical.",
+        "In a bedroom, one small piece was enough to give a pleasant, steady scent within about half an hour. In my larger living room it was too faint, and I needed two pieces to notice it. The throw is gentle by design, which suits quiet evenings but not big open spaces."
+      ]
+    },
+    {
+      h: "Burn time and cost per hour",
+      p: [
+        "A single piece gave me roughly three to four hours of good scent before it thinned out, and the soft character held up well even near the end. Reusing the same wax once gave a lighter but still pleasant result.",
+        "Cost per hour is low compared with a scented candle, especially with one piece at a time. Compared with the Yankee Candle Christmas Cookie Wax Melts we reviewed, this one is much calmer and less sweet, and it suits bedtime better."
+      ]
+    },
+    {
+      h: "How to use it properly",
+      p: [
+        "Break off one or two pieces, place them in the dish of your warmer, and keep the warmer on a flat, stable surface away from curtains and pets. Never leave it running while you are out of the house or asleep, and follow the instructions printed on the pack.",
+        "When the scent fades, pour out the wax while it is warm with a paper towel, or wait for it to harden and pop it out. Wipe the dish before changing scents, otherwise the notes mix. Keep unused pieces sealed so the fragrance does not dry out."
+      ]
+    },
+    {
+      h: "Who it is for",
+      p: [
+        "This pack suits people who like clean, calm and comforting home fragrance, and who want a gentle scent for a bedroom, a study or a small living room. It is also a nice gift for someone who prefers soft scents over bold, festive ones.",
+        "Skip it if you want a strong, room-filling scent or a deep, woody mood. For a richer, more dramatic winter fragrance, the WoodWick Fireside Wax Melts we reviewed is a better pick. For quiet evenings and easy comfort, this one is a safe, pleasant choice."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The pack costs little, each piece goes far in a small room, and the scent is easy to live with every day. It is not the strongest wax melt, but it never overwhelms, and that is the main reason I kept reaching for it.",
+        "If I could change one thing, I would make the throw a bit stronger. My fix was to use two pieces in larger rooms and to keep the door closed. Keep your warmer clean and use small amounts, and you will get a lot more out of each pack."
+      ]
+    },
+    {
+      h: "Quick answers: safety, storage and mixing scents",
+      p: ["Is it safe around pets and children? Keep the warmer out of reach, never leave it unattended, and follow the instructions on the pack. Can you mix it with other scents? I kept it separate to judge it fairly, though a small piece with a light vanilla wax could be a nice experiment. How should you store leftovers? Keep them sealed in the pack, away from heat and sunlight, so the scent stays fresh.","Does the scent linger in fabrics? A little, especially on bedding and throw blankets, which suits a clean, soft scent well. Does it work in a bathroom or kitchen? It was pleasant in a bedroom and a small living room, and I would keep it away from strongly cooking spaces. If a scent ever feels too faint, use two pieces or close the door for a short while.","A few extra notes from daily use. After about a week I found myself reaching for it before bed, because it set a calm mood with almost no effort. If you already own a warmer, a single pack is a cheap way to try the scent before you stock up. If you are new to wax melts, this is a gentle, forgiving place to start."]
+    }
+  ],
+  verdict: "This Yankee Candle Soft Blanket Wax Melts review ends with a clear verdict: it is a calm, clean and good-value scent that is worth it for bedrooms and small rooms. Skip it if you want a strong throw or a bold, festive fragrance.",
+  bestFor: "Bedrooms, small rooms, quiet evenings, anyone who likes clean, comforting scents.",
+},
+
 ﻿{
   slug: "bioderma-sensibio-h2o-micellar-water",
   category: "beauty",
