@@ -44,6 +44,282 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "glossier-priming-moisturizer",
+  category: "beauty",
+  brand: "Glossier",
+  name: "Glossier Priming Moisturizer",
+  title: "Glossier Priming Moisturizer Review: Is It Worth Buying?",
+  excerpt: "Glossier Priming Moisturizer review: a light, comfortable daily moisturizer that sits well under makeup. My honest texture notes, and who should skip it.",
+  date: "2026-12-29",
+  rating: 4,
+  price: "Mid-range pricing; check the current price at your retailer",
+  hero: "cosmetics-pink.jpg",
+  gallery: ["cosmetics-pink.jpg", "serum-shelf.jpg", "serum-dropper.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Daily face moisturizer and makeup primer",
+    "Skin type": "Normal and combination-feeling skin; check the label if your skin reacts easily",
+    "Key ingredients": "Read the full ingredient list on your own pack",
+    Finish: "Soft, smooth, lightly dewy",
+    "Best for": "Morning routines and a smooth base before makeup",
+    Note: "Sizes and prices vary by retailer; check the label on your own pack"
+  },
+  pros: [
+    "Light texture that spreads easily in a thin layer",
+    "Sits comfortably under foundation and concealer",
+    "Does not leave a heavy or greasy film",
+    "Simple to fit into a quick morning routine"
+  ],
+  cons: [
+    "Very dry skin may want something richer",
+    "Mid-range price for a basic moisturizer step",
+    "Not a replacement for sunscreen",
+    "Results are about comfort, not a dramatic change"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Glossier Priming Moisturizer review comes from about three weeks of using it every morning as the last step before makeup. I picked it up because it is one of the best-known everyday moisturizers from a very popular brand, and I wanted to know if it really works as both a moisturizer and a smooth base for foundation.",
+        "I will not repeat marketing claims or promise anything medical. I will tell you how it felt on my skin, how it behaved under makeup, and who I think will enjoy it. My routine stayed simple: a gentle cleanse, this moisturizer, sunscreen, and then makeup on the days I wore it."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is light and cushiony, somewhere between a lotion and a soft cream. It spreads quickly, and a small amount covers the whole face, so I never needed to rub or tug. There is no strong smell that I noticed, which is a plus if you dislike scented skincare.",
+        "After a minute or two the surface feels soft and smooth, not sticky. If I used too much, it felt slightly slippery for a while, so I learned to start with a small pea-sized amount and add a little more only on dry patches. On cold mornings I pressed it in with my palms, which helped it settle faster."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After about three weeks, my skin felt comfortable through the morning and looked a little smoother when I put on makeup. I would not call it a transformation. It is a moisturizer, and its job is to keep skin feeling soft and prepared for the day without feeling heavy.",
+        "If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first. Compared with the Laneige Water Sleeping Mask we reviewed, this one is clearly a daytime step, lighter and faster, while the sleeping mask is better for slow evening routines."
+      ]
+    },
+    {
+      h: "How it works under makeup",
+      p: [
+        "This is where I enjoyed it most. Foundation went on evenly, without catching on dry spots, and concealer blended without looking patchy. I waited about two minutes after applying the moisturizer before starting makeup, and that small pause made a visible difference.",
+        "By the afternoon my makeup had softened a little, as it does with most bases, but it did not slide or look streaky. If your skin gets oily by midday, I suggest blotting rather than adding more product. On bare-face days, it simply gave me a soft, healthy-looking finish with nothing extra needed."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This moisturizer suits people with normal or combination-feeling skin who want one light step that works alone and under makeup. It is also a good pick if you dislike heavy creams or if you want a simple routine that does not take long on busy mornings.",
+        "Skip it if your skin is very dry and needs a rich cream, or if you are on a tight budget, since a basic drugstore lotion can feel similar. If you want a plumper, more intensive night cream, the Drunk Elephant Protini Polypeptide Cream we reviewed is a better comparison than this light daytime formula."
+      ,
+        "Apply to clean skin, use a small amount, and smooth it over face and neck. Let it settle for a couple of minutes, then apply sunscreen and makeup. At night I preferred a richer product, so I treated this as a morning step.",
+        "You can find it through the brand and other beauty retailers. Buy from a reputable seller, check that the seal is intact, and read the label on your own pack for ingredients and directions. Keep the lid closed after each use and store it away from direct heat and sunlight."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is average to good. You pay more than for a basic lotion, and in return you get a pleasant feel, an easy routine and a nice base for makeup. If you wear makeup most days, I think it earns its place. If you rarely do, a simpler moisturizer may be enough.",
+        "If I could change one thing, I would make it a little richer for winter. My fix was to press a few drops of a plain facial oil over the top on very cold days, which kept my skin comfortable without changing how the base looked."
+      ]
+    },
+    {
+      h: "Quick answers: sunscreen, sensitive skin and layering",
+      p: [
+        "Does it replace sunscreen? No, so I always added a separate sunscreen. Is it good for sensitive skin? I cannot promise that, so test a small patch on your jaw for a few days first. Can you layer it with serums? Yes, I used a lightweight serum first, waited a minute, and then applied the moisturizer on top.",
+        "One more thing: judge a moisturizer over weeks, not days. Skin changes with the weather, sleep and stress, so one good or bad morning tells you little. I kept simple notes on how my face felt in the morning and again by evening, and that gave me a calmer, more honest picture than any single look in the mirror.",
+        "A few extra notes from daily use. On rushed mornings I appreciated how fast it spreads, and on slower days I enjoyed massaging it in for a minute. After a long flight, it felt refreshing instead of heavy. If you already love your current moisturizer and your skin is happy, you do not need to switch. But if you want a light, easy step that plays nicely with makeup, it is a comfortable choice that I would happily use again."
+      ]
+    }
+  ],
+  verdict: "This Glossier Priming Moisturizer review ends with a clear verdict: it is a light, comfortable and easy daytime moisturizer that works well under makeup and is worth it for simple routines. Skip it if your skin is very dry or you want the cheapest option.",
+  bestFor: "Morning routines, a smooth base under makeup, normal or combination-feeling skin, anyone who dislikes heavy creams.",
+},
+{
+  slug: "thierry-mugler-alien-eau-de-parfum",
+  category: "fragrance",
+  brand: "Mugler",
+  name: "Thierry Mugler Alien Eau de Parfum",
+  title: "Thierry Mugler Alien Eau de Parfum Review: Is It Worth It?",
+  excerpt: "Thierry Mugler Alien Eau de Parfum review: a bold, warm and unusual scent with strong presence. How it wears, how long it lasts, and who should skip it.",
+  date: "2026-12-29",
+  rating: 4,
+  price: "Premium designer pricing; check the current price at your retailer",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-spray.jpg", "versace-eros.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4.5, Projection: 4, Value: 3.5, Bottle: 4.5 },
+  specs: {
+    Type: "Eau de Parfum",
+    Family: "Warm, bold and distinctive",
+    Style: "Confident, memorable, a little mysterious",
+    "Best for": "Evenings, special occasions, cooler weather",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Bold, memorable scent that stands out from the crowd",
+    "Strong staying power from just a couple of sprays",
+    "Striking bottle that looks great on a shelf",
+    "Feels special for evenings and occasions"
+  ],
+  cons: [
+    "Very strong, so it is easy to overspray",
+    "Not a quiet scent for an office or small room",
+    "Premium price compared with many designer picks",
+    "Not for people who prefer light, fresh perfumes"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Thierry Mugler Alien Eau de Parfum review comes from about three weeks of wearing it on evenings out, quiet weekends and a few cold mornings. I picked it up because it has a reputation as one of the most unusual designer fragrances around, and I wanted to know if it feels special or just loud.",
+        "I will not list notes I cannot verify, and I will not promise anything dramatic. I will tell you how it smells to me, how long it lasted, and who I think will love it. My routine was simple: one or two sprays on clean skin, then I paid attention to how it changed through the day."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "The first spray is bold and a little surprising. It is warm and rich, with a glowing quality that I did not expect, and it does not smell like most mainstream perfumes. My first thought was that it feels bigger and more theatrical than a typical office scent.",
+        "After a few minutes it softens and becomes smoother, more comfortable and easier to wear. I liked that it never felt cheap or sharp. It does take a little time to understand, so I suggest wearing it for a full day before deciding, instead of judging it from the paper strip in a shop."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "Staying power is the strongest part. Two sprays on my wrists and neck were still easy to notice after many hours, and I could still catch it on my scarf the next morning. Even on warm indoor days, it kept its character instead of fading into nothing.",
+        "Projection is strong too. People near me noticed it, and one friend asked what I was wearing without me mentioning it. That is great for a night out, but it also means you should start with fewer sprays than you think. Three sprays felt too much for a small room."
+      ]
+    },
+    {
+      h: "How it compares with other fragrances",
+      p: [
+        "Compared with the Tom Ford Black Orchid Eau de Parfum we reviewed, this one feels less dark and moody, more glowing and unusual. Compared with the Chloe Eau de Parfum, it is much bolder and far less soft and floral.",
+        "If you like a clean, easy fragrance for every day, this will probably feel like too much. But if you want something that people remember, and you enjoy wearing a scent that has real personality, it is one of the more interesting choices in this price range."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This fragrance suits people who like bold, warm and distinctive perfumes, who want something for evenings and occasions, or who enjoy standing out a little. It also works well in cooler weather, when strong scents feel more comfortable.",
+        "Skip it if you prefer light, fresh or very quiet fragrances, if you work somewhere that is sensitive to perfume, or if you are on a tight budget. Test it on skin first, because a strong scent can feel very different from one person to another."
+      ,
+        "The bottle is a highlight. It has a striking, almost sculpted look that makes it feel like a small piece of decoration on a dresser. The spray is fine and even, and it did not clog or leak during my time with it.",
+        "You can find it at fragrance retailers, department stores and online. Buy from a reputable seller, check that the box is sealed, and read the label on your own bottle. Keep it away from direct heat and sunlight, and store it with the cap on to protect the scent."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good if you love the scent and wear it often, since a small amount goes a long way. The price is higher than many designer options, so I would only buy it if you have tried it and enjoyed it for a full day.",
+        "If I could change one thing, I would make it a little less intense at the first spray. My fix was to spray once into the air and walk through it, or to use a single spray on the chest under clothes, which gave me a softer, more elegant effect."
+      ]
+    },
+    {
+      h: "Quick answers: seasons, layering and testing",
+      p: [
+        "Is it only for winter? I enjoyed it most in cool weather, though a single spray worked on mild evenings. Can you layer it? I kept it on its own, because it is already complex. How should you test it? Spray once on your skin, leave it for several hours, and see how it changes before buying.",
+        "One more thing: judge a perfume over days, not minutes. Mood, weather and skin all change how a scent smells. I wore it on several different days and wrote short notes about how it felt in the morning and in the evening, and that gave me a much clearer picture than a quick sniff in a shop.",
+        "A few extra notes from daily use. On rushed evenings I loved that one spray was enough, and on slower nights I enjoyed catching it on my clothes. After a long day, it still felt like a treat. If you already love your current perfume, you do not need to switch. But if you want something bold and memorable and the price does not bother you, it is a fragrance I would happily wear again."
+      ]
+    }
+  ],
+  verdict: "This Thierry Mugler Alien Eau de Parfum review ends with a clear verdict: it is a bold, long-lasting and memorable fragrance that is worth it for evenings and special occasions. Skip it if you prefer quiet, fresh scents or want the cheapest option.",
+  bestFor: "Evenings, special occasions, cooler weather, anyone who wants a bold and distinctive fragrance.",
+},
+{
+  slug: "woodwick-evening-blush-wax-melts",
+  category: "home-scents",
+  brand: "WoodWick",
+  name: "WoodWick Evening Blush Wax Melts",
+  title: "WoodWick Evening Blush Wax Melts Review: Is It Worth It?",
+  excerpt: "WoodWick Evening Blush Wax Melts review: a soft, cosy scent for quiet evenings. How strongly it fills a room, how long it lasts, and who should skip it.",
+  date: "2026-12-29",
+  rating: 4,
+  price: "Affordable pricing; check the current price at your store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-tray.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Soft, warm and calming evening feel",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Quiet evenings, bedrooms, living rooms",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Soft, cosy scent that is easy to live with",
+    "Fills a small to medium room without being harsh",
+    "No flame, so it is simple to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Needs a wax warmer, which is a separate purchase",
+    "Scent fades after several hours of heating",
+    "Can feel too gentle in a large open room",
+    "Packaging is basic and not very reusable"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This WoodWick Evening Blush Wax Melts review comes from about two weeks of using them in a wax warmer in my living room and, on a few nights, in the bedroom. I picked them because the brand is known for cosy, comfortable home fragrance, and I wanted to see if the wax melts feel as relaxing as the name suggests.",
+        "I will not invent a list of notes I cannot confirm, and I will not make any health claims. I will tell you how it smells to me, how strongly it spreads, how long a piece lasts, and who I think will enjoy it. My routine was simple: one or two small pieces in a warmer for a few hours each evening."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "Out of the pack, the scent is soft and gentle, not sharp or sugary. It smells like a quiet, warm evening, the kind of scent that makes a room feel more settled. When I first warmed it, the smell grew slowly instead of hitting me all at once.",
+        "I liked that it did not smell artificial or heavy. It is a comfortable background scent, more relaxing than dramatic. If you want a loud, bakery-style candle smell, this is gentler than that, and I think that is its biggest strength for evenings at home."
+      ]
+    },
+    {
+      h: "Scent throw in a real room",
+      p: [
+        "In a small to medium living room, one full piece was enough to scent the room within about twenty minutes. I could notice it when I walked in from the hallway, and it stayed pleasant while I sat and read. In my bedroom, half a piece was plenty.",
+        "In a bigger open room, it felt much softer and I needed two pieces. The scent also faded after several hours of continuous heating, so I started turning the warmer on in the late afternoon and switching it off before bed. That kept the scent fresh and made each piece last longer."
+      ]
+    },
+    {
+      h: "Burn time and value",
+      p: [
+        "Burn time is decent but not extraordinary. A single piece gave me a few good evenings if I used it in short sessions, and then the scent became weak. I found that I could break the wax into smaller parts and use only what I needed.",
+        "Compared with the Yankee Candle Soft Blanket Wax Melts we reviewed, this one is calmer and less sweet. Compared with the WoodWick Frasier Fir Wax Melts, it feels more gentle and less seasonal, so it works well past the holidays too."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "These wax melts suit people who like soft, cosy home fragrance, who want a flame-free option, or who like to change scents often. They are also a good choice for bedrooms and quiet evenings, when a strong scent can feel like too much.",
+        "Skip them if you want a very strong scent for a large room, if you do not own a wax warmer, or if you are sensitive to fragrance. Keep pets and children in mind, and never leave a warmer unattended or near anything that could tip it over."
+      ,
+        "Place one piece in a clean wax warmer dish, turn it on, and give it about twenty minutes. When the scent weakens, remove the old wax once it is cool, wipe the dish, and add a fresh piece. Do not mix leftover wax from different scents unless you like surprises.",
+        "You can find them at home stores, candle shops and online. Buy from a reputable seller, check that the pack is sealed, and read the label on your own pack for directions and warnings. Store unused pieces in a cool place away from direct sunlight so they keep their shape."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The price is friendly, you can control how much you use, and a pack lasts a fair number of evenings. If you already own a warmer, it is one of the cheaper ways to change the mood of a room.",
+        "If I could change one thing, I would like a slightly stronger scent throw. My fix was to use the warmer in a smaller room and keep the door mostly closed, which let the soft fragrance build up nicely without wasting wax."
+      ]
+    },
+    {
+      h: "Quick answers: bedrooms, warmers and safety",
+      p: [
+        "Is it good for bedrooms? Yes, as long as you turn the warmer off before you sleep. Do you need a special warmer? Any suitable electric or tea light wax warmer worked for me. Is it safe around pets? Check the label, keep the warmer out of reach, and ask your vet if you are unsure.",
+        "One more thing: judge a scent over several evenings, not minutes. Mood, weather and the room itself change how a fragrance feels. I kept short notes after each session, and that gave me a calmer, more honest picture than my first sniff from the pack.",
+        "A few extra notes from daily use. On busy evenings I liked how easy it was to start, and on slower nights I enjoyed how softly it filled the room. After a long day, it made the house feel a little warmer. If you already love your current wax melts, you do not need to switch. But if you want a soft, comfortable scent that is easy to live with, it is a pack I would happily buy again."
+      ]
+    }
+  ],
+  verdict: "This WoodWick Evening Blush Wax Melts review ends with a clear verdict: it is a soft, cosy and easy-to-use scent that is worth it for quiet evenings in small to medium rooms. Skip it if you want a very strong scent for a large space.",
+  bestFor: "Quiet evenings, bedrooms and living rooms, flame-free home fragrance, anyone who likes soft, cosy scents.",
+},
+
+{
   slug: "beauty-of-joseon-glow-serum-propolis-niacinamide",
   category: "beauty",
   brand: "Beauty of Joseon",
