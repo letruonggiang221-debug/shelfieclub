@@ -44,6 +44,282 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "fresh-soy-face-cleanser",
+  category: "beauty",
+  brand: "Fresh",
+  name: "Fresh Soy Face Cleanser",
+  title: "Fresh Soy Face Cleanser Review: Is This Gentle Cleanser Worth It?",
+  excerpt: "Fresh Soy Face Cleanser review: a soft, gel-like daily cleanser that removes the day without a tight feel. My honest texture notes, and who should skip it.",
+  date: "2026-12-30",
+  rating: 4,
+  price: "Mid-range pricing; check the current price at your retailer",
+  hero: "cosmetics-pink.jpg",
+  gallery: ["cosmetics-pink.jpg", "serum-shelf.jpg", "serum-dropper.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Daily gel-style face cleanser",
+    "Skin type": "Normal, dry and combination-feeling skin; check the label if your skin reacts easily",
+    "Key ingredients": "Read the full ingredient list on your own pack",
+    Finish: "Soft, clean, comfortable",
+    "Best for": "Morning and evening cleansing",
+    Note: "Sizes and prices vary by retailer; check the label on your own pack"
+  },
+  pros: [
+    "Gentle, soft feel that does not leave skin tight",
+    "Lathers lightly and rinses off cleanly",
+    "Easy to fit into a morning or evening routine",
+    "Pleasant, mild experience from the first use"
+  ],
+  cons: [
+    "Mid-range price for a rinse-off step",
+    "Not made to remove heavy waterproof makeup alone",
+    "Light foam may feel too gentle for very oily skin",
+    "Results are about comfort, not a dramatic change"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Fresh Soy Face Cleanser review comes from about three weeks of using it every morning and most evenings. I picked it up because it is one of the best-known gentle cleansers from a popular beauty brand, and I wanted to know if it really leaves skin clean without that squeaky, tight feeling many cleansers cause.",
+        "I will not repeat marketing claims or promise anything medical. I will tell you how it felt on my skin, how it behaved with my everyday routine, and who I think will enjoy it. My routine stayed simple: this cleanser, a light moisturizer, sunscreen in the morning, and makeup on the days I wore it."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is soft and gel-like, somewhere between a light gel and a gentle cream. A small amount, about the size of a pea or a little larger, is enough for the whole face. It spreads easily on damp skin, and it turns into a soft, light foam rather than a thick, bubbly lather.",
+        "I liked that it did not have a harsh or heavy smell. The scent is mild and fades quickly once you rinse. It rinses off cleanly with lukewarm water, and I never felt a film left behind. If you dislike scented skincare, check the label and test it first, because mild does not mean fragrance-free."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After about three weeks, my skin felt comfortable and calm after each wash. It did not feel stripped, and I did not get that urgent need to apply moisturizer right away. I would not call it a transformation. It is a cleanser, and its job is to clean gently and prepare the skin for the next step.",
+        "If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first. Compared with the CeraVe Hydrating Facial Cleanser we reviewed, this one feels a little softer and more pleasant to use, while the CeraVe feels simpler and more budget friendly."
+      ]
+    },
+    {
+      h: "How it works with makeup and sunscreen",
+      p: [
+        "On days with light makeup, one wash in the evening took everything off for me. When I wore heavier foundation or long-wear products, I started with a cleansing balm or oil, then used this as a second step. That is the normal approach with most gentle cleansers, so I did not count it against this one.",
+        "In the morning I used it only when my skin felt a little oily, and on other days I simply rinsed with water. Sunscreen applied smoothly afterwards, with no sticky patches. For comparison, the Youth to the People Superfood Cleanser we reviewed feels more active and fresh, while this one is calmer and more quiet."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This cleanser suits people with normal, dry or combination-feeling skin who want one gentle step that does the job without drama. It is also a good pick if you dislike strong foaming washes, or if you want a simple routine that does not take long on busy mornings.",
+        "Skip it if your skin is very oily and you prefer a deep, foamy clean, or if you are on a tight budget, since a basic drugstore cleanser can feel similar. Always test a small amount on your jawline first if your skin is reactive."
+      ,
+        "Wet your face, massage a small amount for about thirty to sixty seconds, and rinse well with lukewarm water. Pat dry with a clean towel, then follow with your usual moisturizer. Keep it away from your eyes, and rinse thoroughly if any gets in.",
+        "You can find it through the brand and other beauty retailers. Buy from a reputable seller, check that the seal is intact, and read the label on your own pack for ingredients and directions. Store it away from direct heat and keep the cap closed between uses."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is average to good. You pay more than for a basic drugstore cleanser, and in return you get a pleasant feel, a soft finish and an easy routine. If you enjoy your cleansing step as a small daily treat, I think it earns its place. If not, a simpler cleanser may be enough.",
+        "If I could change one thing, I would like a slightly bigger size for the price, since I used a generous amount at first. My fix was to use less, about a pea-sized drop, and I found it worked just as well and lasted noticeably longer."
+      ]
+    },
+    {
+      h: "Quick answers: sensitive skin, makeup and frequency",
+      p: [
+        "Is it good for sensitive skin? I cannot promise that, so test a small patch first for a few days. Does it remove makeup? Light makeup yes, heavy or waterproof makeup needs a first cleanse. How often can you use it? I used it once or twice a day without any trouble, but listen to your own skin.",
+        "One more thing: judge a cleanser over weeks, not days. Skin changes with the weather, sleep and stress, so one good or bad morning tells you little. I kept simple notes on how my face felt after washing and again by evening, and that gave me a calmer, more honest picture than any single look in the mirror.",
+        "A few extra notes from daily use. On rushed mornings I appreciated how quickly it rinses, and on slower evenings I enjoyed massaging it in for a full minute. After a long day, it felt refreshing instead of harsh. If you already love your current cleanser and your skin is happy, you do not need to switch. But if you want a gentle, comfortable step that is easy to like, it is a choice I would happily use again."
+      ]
+    }
+  ],
+  verdict: "This Fresh Soy Face Cleanser review ends with a clear verdict: it is a gentle, comfortable and easy-to-use cleanser that is worth it for simple daily routines. Skip it if your skin is very oily, you wear heavy makeup, or you want the cheapest option.",
+  bestFor: "Morning and evening routines, normal or dry skin, anyone who dislikes tight, squeaky-clean feeling washes.",
+},
+{
+  slug: "byredo-gypsy-water-eau-de-parfum",
+  category: "fragrance",
+  brand: "Byredo",
+  name: "Byredo Gypsy Water Eau de Parfum",
+  title: "Byredo Gypsy Water Eau de Parfum Review: Is It Worth It?",
+  excerpt: "Byredo Gypsy Water Eau de Parfum review: a soft, airy and woody scent with a relaxed feel. How it wears, how long it lasts, and who should skip it.",
+  date: "2026-12-30",
+  rating: 4,
+  price: "Luxury niche pricing; check the current price at your retailer",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-silver-cap.jpg", "perfume-spray.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 3.5, Projection: 3.5, Value: 3, Bottle: 4 },
+  specs: {
+    Type: "Eau de Parfum",
+    Family: "Soft, airy and woody",
+    Style: "Relaxed, quiet and a little bohemian",
+    "Best for": "Daytime, casual days, relaxed evenings",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Soft, airy scent that feels relaxed and easy to wear",
+    "Stays comfortable on skin without becoming heavy",
+    "Clean, minimal bottle that looks great on a shelf",
+    "Works for many casual occasions and many tastes"
+  ],
+  cons: [
+    "Premium price for a quiet scent",
+    "Staying power is moderate, not marathon",
+    "Too gentle if you want a loud, bold fragrance",
+    "Not the most unusual choice for fragrance collectors"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Byredo Gypsy Water Eau de Parfum review comes from about three weeks of wearing it on casual days, weekend walks and quiet evenings at home. I picked it up because it has a reputation as one of the most loved niche fragrances, and I wanted to know if the soft, relaxed style lives up to the hype or just carries a premium name.",
+        "I will not list notes I cannot verify, and I will not promise anything dramatic. I will tell you how it smells to me, how long it lasted, and who I think will love it. My routine was simple: two sprays on clean skin, then I paid attention to how it changed through the day."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "The first spray is fresh, airy and a little woody. It feels like walking outside on a cool, calm day rather than entering a fragrance counter. My first thought was that it smells natural and relaxed, not sugary or sharp, and not like most mainstream perfumes.",
+        "After a few minutes it softens and becomes warmer and smoother on the skin. I liked that it never felt cheap or loud. It does take a little time to understand, so I suggest wearing it for a full day before deciding, instead of judging it from the paper strip in a shop."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "Staying power is decent but not extraordinary. Two sprays on my wrists and neck were easy to notice for several hours, then the scent became a soft skin-close glow. By the late evening I needed to lift my wrist to catch it, though a little remained on my scarf the next morning.",
+        "Projection is moderate. People close to me noticed it, but it did not fill a room, which is exactly what I wanted for the office and for shared spaces. If you love strong trails, this will feel too quiet, but I found the gentle presence to be the main reason to wear it."
+      ]
+    },
+    {
+      h: "How it compares with other fragrances",
+      p: [
+        "Compared with the Jo Malone London Wood Sage and Sea Salt Cologne we reviewed, this one feels warmer and more rounded, while the Jo Malone is breezier and more coastal. Compared with the YSL Libre Eau de Parfum, it is much quieter and far less bold.",
+        "If you like a clean, easy fragrance for every day, this will probably feel just right. But if you want something loud that people remember from across the room, you might find it too polite. For me it sits in a comfortable middle: noticeable, yet never tiring."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This fragrance suits people who like soft, airy and woody perfumes, who want something for daytime and casual days, or who enjoy a calm, relaxed style. It also works well in spring and autumn, when strong scents can feel too much.",
+        "Skip it if you prefer very bold or sweet fragrances, if you want maximum staying power, or if you are on a tight budget. Test it on skin first, because a scent can feel very different from one person to another."
+      ,
+        "The bottle is simple and minimal, with a clean look that fits easily on a dresser. The spray is fine and even, and it did not clog or leak during my time with it. It feels sturdy enough to carry in a bag for a few days.",
+        "You can find it at fragrance retailers, department stores and online. Buy from a reputable seller, check that the box is sealed, and read the label on your own bottle. Keep it away from direct heat and sunlight, and store it with the cap on to protect the scent."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is the weak point. The price is clearly higher than many designer options, and you are paying for a quiet scent with moderate staying power. I would only buy it if you have tried it and enjoyed it for a full day, and ideally start with a smaller size.",
+        "If I could change one thing, I would like a little more longevity. My fix was to spray once on my chest under clothes and once on my wrists, and to moisturize skin first, which helped it stay a bit longer without becoming louder."
+      ]
+    },
+    {
+      h: "Quick answers: seasons, layering and testing",
+      p: [
+        "Is it only for spring? I enjoyed it most in mild weather, though it also worked on cool days. Can you layer it? I kept it on its own, because it is already well balanced. How should you test it? Spray once on your skin, leave it for several hours, and see how it changes before buying.",
+        "One more thing: judge a perfume over days, not minutes. Mood, weather and skin all change how a scent smells. I wore it on several different days and wrote short notes about how it felt in the morning and in the evening, and that gave me a much clearer picture than a quick sniff in a shop.",
+        "A few extra notes from daily use. On rushed mornings I loved that two sprays were enough, and on slower days I enjoyed catching it on my clothes. After a long day, it still felt calm and pleasant. If you already love your current perfume, you do not need to switch. But if you want something soft and relaxed and the price does not bother you, it is a fragrance I would happily wear again."
+      ]
+    }
+  ],
+  verdict: "This Byredo Gypsy Water Eau de Parfum review ends with a clear verdict: it is a soft, airy and elegant fragrance that is worth it if you love quiet, relaxed scents. Skip it if you want a bold scent, maximum staying power or the lowest price.",
+  bestFor: "Daytime, casual days, relaxed evenings, anyone who likes soft, airy and woody fragrances.",
+},
+﻿{
+  slug: "bath-body-works-japanese-cherry-blossom-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Japanese Cherry Blossom Wax Melts",
+  title: "Bath & Body Works Japanese Cherry Blossom Wax Melts Review: Worth It?",
+  excerpt: "Bath & Body Works Japanese Cherry Blossom Wax Melts review: a soft floral scent for bright rooms. Scent throw, burn time, and who should skip it.",
+  date: "2026-12-30",
+  rating: 4,
+  price: "Affordable pricing; check the current price at your store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-tray.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Soft, floral and fresh",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Bedrooms, bathrooms, bright living rooms",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Soft, fresh floral scent that is easy to live with",
+    "Fills a small to medium room without being harsh",
+    "No flame, so it is simple to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Needs a wax warmer, which is a separate purchase",
+    "Scent fades after several hours of heating",
+    "Floral scents are not for everyone",
+    "Packaging is basic and not very reusable"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Japanese Cherry Blossom Wax Melts review comes from about two weeks of using them in a wax warmer in my bedroom and, on a few afternoons, in the living room. I picked them because the brand is known for easy, friendly home fragrance, and I wanted to see if a floral scent still feels welcome in the middle of winter.",
+        "I will not invent a list of notes I cannot confirm, and I will not make any health claims. I will tell you how it smells to me, how strongly it spreads, how long a piece lasts, and who I think will enjoy it. My routine was simple: one or two small pieces in a warmer for a few hours each day."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "Out of the pack, the scent is soft, light and clearly floral, with a gentle sweetness that is not sticky. It smells bright and clean, the kind of scent that makes a room feel fresh. When I first warmed it, the smell grew slowly instead of hitting me all at once.",
+        "I liked that it did not smell artificial or heavy. It is a comfortable background scent, more relaxing than dramatic. If you want a loud, bakery-style candle smell, this is gentler than that, and I think that is its biggest strength on grey winter days."
+      ]
+    },
+    {
+      h: "Scent throw in a real room",
+      p: [
+        "In a small to medium bedroom, one full piece was enough to scent the room within about twenty minutes. I could notice it when I walked in from the hallway, and it stayed pleasant while I got dressed and read. In a bathroom, half a piece was plenty.",
+        "In a bigger open living room, it felt much softer and I needed two pieces. The scent also faded after several hours of continuous heating, so I started turning the warmer on in the late afternoon and switching it off before bed. That kept the scent fresh and made each piece last longer."
+      ]
+    },
+    {
+      h: "Burn time and value",
+      p: [
+        "Burn time is decent but not extraordinary. A single piece gave me a few good days if I used it in short sessions, and then the scent became weak. I found that I could break the wax into smaller parts and use only what I needed.",
+        "Compared with the Bath & Body Works Fresh Balsam Wax Melts we reviewed, this one is lighter and less woody, so it works well past the holidays too. Compared with the WoodWick Frasier Fir Wax Melts, it feels more floral and more spring-like."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "These wax melts suit people who like soft, fresh floral home fragrance, who want a flame-free option, or who like to change scents often. They are also a good choice for bedrooms and bathrooms, when a strong food-like scent can feel like too much.",
+        "Skip them if you want a very strong scent for a large room, if you do not own a wax warmer, or if you dislike floral smells. Keep pets and children in mind, and never leave a warmer unattended or near anything that could tip it over."
+      ,
+        "Place one piece in a clean wax warmer dish, turn it on, and give it about twenty minutes. When the scent weakens, remove the old wax once it is cool, wipe the dish, and add a fresh piece. Do not mix leftover wax from different scents unless you like surprises.",
+        "You can find them at Bath & Body Works stores and online. Buy from a reputable seller, check that the pack is sealed, and read the label on your own pack for directions and warnings. Store unused pieces in a cool place away from direct sunlight so they keep their shape."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The price is friendly, you can control how much you use, and a pack lasts a fair number of days. If you already own a warmer, it is one of the cheaper ways to change the mood of a room, and a floral scent is a nice change from the usual winter spice.",
+        "If I could change one thing, I would like a slightly stronger scent throw. My fix was to use the warmer in a smaller room and keep the door mostly closed, which let the soft fragrance build up nicely without wasting wax."
+      ]
+    },
+    {
+      h: "Quick answers: bedrooms, warmers and safety",
+      p: [
+        "Is it good for bedrooms? Yes, as long as you turn the warmer off before you sleep. Do you need a special warmer? Any suitable electric or tea light wax warmer worked for me. Is it safe around pets? Check the label, keep the warmer out of reach, and ask your vet if you are unsure.",
+        "One more thing: judge a scent over several days, not minutes. Mood, weather and the room itself change how a fragrance feels. I kept short notes after each session, and that gave me a calmer, more honest picture than my first sniff from the pack.",
+        "A few extra notes from daily use. On busy days I liked how easy it was to start, and on slower afternoons I enjoyed how softly it filled the room. After a long day, it made the house feel a little brighter. If you already love your current wax melts, you do not need to switch. But if you want a soft, fresh scent that is easy to live with, it is a pack I would happily buy again."
+      ]
+    }
+  ],
+  verdict: "This Bath & Body Works Japanese Cherry Blossom Wax Melts review ends with a clear verdict: it is a soft, fresh and easy-to-use floral scent that is worth it for bedrooms and small to medium rooms. Skip it if you want a very strong scent or dislike florals.",
+  bestFor: "Bedrooms, bathrooms and bright living rooms, flame-free home fragrance, anyone who likes soft floral scents.",
+},
+
+{
   slug: "glossier-priming-moisturizer",
   category: "beauty",
   brand: "Glossier",
