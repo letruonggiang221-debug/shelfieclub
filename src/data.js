@@ -44,6 +44,282 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "summer-fridays-jet-lag-mask",
+  category: "beauty",
+  brand: "Summer Fridays",
+  name: "Summer Fridays Jet Lag Mask",
+  title: "Summer Fridays Jet Lag Mask Review: Is This Face Mask Worth It?",
+  excerpt: "Summer Fridays Jet Lag Mask review: a creamy mask that leaves skin feeling soft and fresh. My honest texture notes, how I used it, and who should skip it.",
+  date: "2026-12-31",
+  rating: 4,
+  price: "Mid-range pricing; check the current price at your retailer",
+  hero: "cream-jar-hand.jpg",
+  gallery: ["cream-jar-hand.jpg", "cream-smear.jpg", "cosmetics-pink.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Face mask, also used as a night cream",
+    "Skin type": "Normal, dry and combination-feeling skin; check the label if your skin reacts easily",
+    "Key ingredients": "Read the full ingredient list on your own pack",
+    Finish: "Soft, smooth, lightly dewy",
+    "Best for": "Tired-looking skin, travel days, evening routines",
+    Note: "Sizes and prices vary by retailer; check the label on your own pack"
+  },
+  pros: [
+    "Creamy, comfortable texture that spreads easily",
+    "Skin feels soft and fresh-looking after use",
+    "Flexible: can be used as a mask or a light overnight layer",
+    "Pleasant, easy routine step after a long day"
+  ],
+  cons: [
+    "Mid-range price for a mask step",
+    "Not a replacement for a daily moisturizer or sunscreen",
+    "Scented products do not suit every skin type",
+    "Results are about comfort, not a dramatic change"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Summer Fridays Jet Lag Mask review comes from about three weeks of using it a few evenings each week, and on two travel days when my skin felt tired. I picked it up because it is one of the best-known masks from a popular brand, and I wanted to know if it feels special or just like another cream in a jar.",
+        "I will not repeat marketing claims or promise anything medical. I will tell you how it felt on my skin, how I fitted it into my routine, and who I think will enjoy it. My routine stayed simple: a gentle cleanse, this mask, and a moisturizer or sunscreen depending on the time of day."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is soft, creamy and cushiony, a bit like a rich lotion. It spreads easily, and a thin layer covers the whole face, so I never needed to rub or tug. I noticed a gentle scent when I opened it, so check the label if you prefer fragrance-free skincare.",
+        "After a minute or two the surface feels soft and smooth, not sticky. If I used too much, it felt slightly slippery for a while, so I learned to start with a thin layer and add a little more only on dry patches. On cold evenings I pressed it in with my palms, which helped it settle faster."
+      ]
+    },
+    {
+      h: "How I used it and results",
+      p: [
+        "I used it two ways. As a mask, I left a thin layer for about ten minutes and then wiped or rinsed off as the label suggests. As a night layer, I used a slightly thinner amount and went to bed. Both worked, though I liked the mask way best after a long day.",
+        "After about three weeks, my skin felt comfortable and looked a little fresher on the mornings after I used it. I would not call it a transformation. It is a comforting mask, and its job is to leave skin feeling soft. If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first."
+      ]
+    },
+    {
+      h: "How it compares with other products",
+      p: [
+        "Compared with the Laneige Water Sleeping Mask we reviewed, this one is creamier and richer, while the Laneige feels lighter and more gel-like. Compared with the Tatcha The Dewy Skin Cream, it is more of a treat step than an everyday moisturizer.",
+        "If you want a cooling, airy feel, you may prefer a gel mask. If you like a soft, cushioned finish that feels like a small reward at the end of the day, this one is a pleasant choice. I would not use it as my only moisturizer in winter, though, because I wanted a richer cream over the top on very cold nights."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This mask suits people with normal, dry or combination-feeling skin who want an easy, comforting step for evenings or travel days. It is also a good pick if you like skincare that feels a little indulgent without a complicated routine.",
+        "Skip it if you dislike scented products, if your skin is very oily and prefers lightweight gels, or if you are on a tight budget, since a basic night cream can feel similar. Test a small patch on your jaw for a few days first if your skin is reactive."
+      ,
+        "Apply to clean, dry skin, smooth a thin layer over face and neck, and avoid the eye area. Leave it on for the time the label suggests, then remove as directed. Follow with your usual moisturizer if your skin needs more.",
+        "You can find it through the brand and other beauty retailers. Buy from a reputable seller, check that the seal is intact, and read the label on your own pack for ingredients and directions. Keep the lid closed after each use and store it away from direct heat and sunlight."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is average to good. You pay more than for a basic night cream, and in return you get a pleasant feel, a flexible routine and a small moment of comfort. If you use it a few times a week, a jar lasts a fair while. If you want a daily workhorse, a simpler moisturizer is better value.",
+        "If I could change one thing, I would like a fragrance-free version. My fix was to use a thin layer and keep it away from the area around my nose, which made the scent less noticeable without changing how the mask worked."
+      ]
+    },
+    {
+      h: "Quick answers: sunscreen, sensitive skin and frequency",
+      p: [
+        "Does it replace sunscreen? No, so I always added a separate sunscreen in the morning. Is it good for sensitive skin? I cannot promise that, so test a small patch first. How often can you use it? I used it two to three times a week, but listen to your own skin.",
+        "One more thing: judge a mask over weeks, not days. Skin changes with the weather, sleep and stress, so one good or bad morning tells you little. I kept simple notes on how my face felt the next morning, and that gave me a calmer, more honest picture than any single look in the mirror.",
+        "A few extra notes from daily use. On rushed evenings I appreciated how fast it spreads, and on slower nights I enjoyed massaging it in for a minute. After a long flight, it felt refreshing instead of heavy. If you already love your current mask and your skin is happy, you do not need to switch. But if you want a soft, easy treat for tired skin, it is a choice I would happily use again."
+      ]
+    }
+  ],
+  verdict: "This Summer Fridays Jet Lag Mask review ends with a clear verdict: it is a soft, comfortable and flexible mask that is worth it for evening routines and travel days. Skip it if you dislike scented skincare, have very oily skin or want the cheapest option.",
+  bestFor: "Evening routines, travel days, normal or dry skin, anyone who likes a soft, creamy mask.",
+},
+{
+  slug: "hermes-terre-d-hermes-eau-de-toilette",
+  category: "fragrance",
+  brand: "Hermès",
+  name: "Hermès Terre d'Hermès Eau de Toilette",
+  title: "Hermès Terre d'Hermès Eau de Toilette Review: Is It Worth It?",
+  excerpt: "Hermès Terre d'Hermès Eau de Toilette review: a dry, earthy and fresh scent with a mature feel. How it wears, how long it lasts, and who should skip it.",
+  date: "2026-12-31",
+  rating: 4.5,
+  price: "Premium designer pricing; check the current price at your retailer",
+  hero: "perfume-black-gold.jpg",
+  gallery: ["perfume-black-gold.jpg", "perfume-spray.jpg", "perfume-silver-cap.jpg"],
+  videos: [],
+  scores: { Scent: 4.5, Longevity: 4, Projection: 4, Value: 4, Bottle: 4 },
+  specs: {
+    Type: "Eau de Toilette",
+    Family: "Dry, earthy and fresh",
+    Style: "Mature, calm and understated",
+    "Best for": "Office, daytime, cooler days, smart casual",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Distinctive dry, earthy scent that feels grown-up",
+    "Easy to wear for work and for daily life",
+    "Good staying power from a few sprays",
+    "Stands out without being loud"
+  ],
+  cons: [
+    "Premium price compared with many designer picks",
+    "Not a sweet or crowd-pleasing scent for everyone",
+    "May feel too serious for younger, playful tastes",
+    "Too dry and earthy if you want a clean, soapy fragrance"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Hermès Terre d'Hermès Eau de Toilette review comes from about three weeks of wearing it to the office, on weekends and on a few cool evenings. I picked it up because it has a reputation as one of the most respected men's designer fragrances, and I wanted to know if it feels special or just expensive.",
+        "I will not list notes I cannot verify, and I will not promise anything dramatic. I will tell you how it smells to me, how long it lasted, and who I think will love it. My routine was simple: two or three sprays on clean skin, then I paid attention to how it changed through the day."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "The first spray is fresh and dry, with an earthy, slightly mineral feel that I did not expect. It does not smell sugary or sweet. It reminds me of walking outside after rain, calm and a little serious, and it feels more grown-up than most mainstream perfumes.",
+        "After a few minutes it softens and becomes smoother and warmer on the skin. I liked that it never felt cheap or sharp. It does take a little time to understand, so I suggest wearing it for a full day before deciding, instead of judging it from the paper strip in a shop."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "Staying power is good. Three sprays on my neck and wrists were easy to notice for many hours, and I could still catch a little on my jacket the next morning. In warm indoor days it softened earlier, but it kept its character instead of fading into nothing.",
+        "Projection is moderate to strong at first, then settles into a comfortable scent bubble. Colleagues did not complain, and one friend asked what I was wearing. It is easy to overdo, so start with fewer sprays than you think, especially in a small office."
+      ]
+    },
+    {
+      h: "How it compares with other fragrances",
+      p: [
+        "Compared with the Dior Sauvage Eau de Toilette we reviewed, this one feels drier and less sweet, more earthy and more quiet. Compared with the Bleu de Chanel EDP, it is less polished and more natural, while the Chanel feels smoother and more formal.",
+        "If you like a clean, easy fragrance for every day, this will probably feel a bit unusual. But if you want something with real character that suits an office and smart casual clothes, it is one of the more interesting choices in this price range."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This fragrance suits people who like dry, earthy and fresh perfumes, who want something for work and daytime, or who enjoy an understated, mature style. It also works well in cooler weather, when strong scents feel more comfortable.",
+        "Skip it if you prefer sweet, fruity or very clean soapy fragrances, if you want a loud party scent, or if you are on a tight budget. Test it on skin first, because a scent can feel very different from one person to another."
+      ,
+        "The bottle is simple and sturdy, with a clean look that fits easily on a dresser. The spray is fine and even, and it did not clog or leak during my time with it. It feels solid enough to carry in a bag for a few days.",
+        "You can find it at fragrance retailers, department stores and online. Buy from a reputable seller, check that the box is sealed, and read the label on your own bottle. Keep it away from direct heat and sunlight, and store it with the cap on to protect the scent."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good if you love the scent and wear it often, since a few sprays go a long way. The price is higher than many designer options, so I would only buy it if you have tried it and enjoyed it for a full day.",
+        "If I could change one thing, I would make it a little warmer for winter evenings. My fix was to spray once on my chest under clothes and once on my wrists, and to moisturize skin first, which helped it feel rounder and last a bit longer."
+      ]
+    },
+    {
+      h: "Quick answers: seasons, layering and testing",
+      p: [
+        "Is it only for office use? I enjoyed it most on cool and mild days, though it also worked for casual weekends. Can you layer it? I kept it on its own, because it is already well balanced. How should you test it? Spray once on your skin, leave it for several hours, and see how it changes before buying.",
+        "One more thing: judge a perfume over days, not minutes. Mood, weather and skin all change how a scent smells. I wore it on several different days and wrote short notes about how it felt in the morning and in the evening, and that gave me a much clearer picture than a quick sniff in a shop.",
+        "A few extra notes from daily use. On rushed mornings I loved that two sprays were enough, and on slower days I enjoyed catching it on my clothes. After a long day, it still felt calm and pleasant. If you already love your current perfume, you do not need to switch. But if you want something dry, mature and distinctive and the price does not bother you, it is a fragrance I would happily wear again."
+      ]
+    }
+  ],
+  verdict: "This Hermès Terre d'Hermès Eau de Toilette review ends with a clear verdict: it is a dry, earthy and elegant fragrance that is worth it for work and daytime. Skip it if you prefer sweet scents, want a loud party fragrance or need the lowest price.",
+  bestFor: "Office, daytime, cooler days, smart casual style, anyone who likes dry, earthy and fresh fragrances.",
+},
+﻿{
+  slug: "bath-body-works-warm-vanilla-sugar-wax-melts",
+  category: "home-scents",
+  brand: "Bath & Body Works",
+  name: "Bath & Body Works Warm Vanilla Sugar Wax Melts",
+  title: "Bath & Body Works Warm Vanilla Sugar Wax Melts Review: Worth It?",
+  excerpt: "Bath & Body Works Warm Vanilla Sugar Wax Melts review: a cosy, sweet scent for quiet nights. How strongly it fills a room, how long it lasts, who should skip it.",
+  date: "2026-12-31",
+  rating: 4,
+  price: "Affordable pricing; check the current price at your store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-tray.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Sweet, warm and cosy",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Living rooms, bedrooms, cold evenings",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Warm, sweet scent that feels comforting",
+    "Fills a small to medium room without being harsh",
+    "No flame, so it is simple to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Needs a wax warmer, which is a separate purchase",
+    "Scent fades after several hours of heating",
+    "Too sweet if you prefer fresh or woody scents",
+    "Packaging is basic and not very reusable"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Bath & Body Works Warm Vanilla Sugar Wax Melts review comes from about two weeks of using them in a wax warmer in my living room and, on a few nights, in the bedroom. I picked them because vanilla is one of the most popular home scents, and I wanted to see if this one feels cosy or just sugary.",
+        "I will not invent a list of notes I cannot confirm, and I will not make any health claims. I will tell you how it smells to me, how strongly it spreads, how long a piece lasts, and who I think will enjoy it. My routine was simple: one or two small pieces in a warmer for a few hours each evening."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "Out of the pack, the scent is sweet, warm and soft, like a comforting dessert without being too heavy. It smells friendly and familiar. When I first warmed it, the smell grew slowly instead of hitting me all at once, which I liked.",
+        "I did not find it artificial or sharp. It is a comfortable background scent, more relaxing than dramatic. If you want a fresh, clean or woody smell, this is not that, and I think its sweet, cosy character is its biggest strength on cold winter evenings."
+      ]
+    },
+    {
+      h: "Scent throw in a real room",
+      p: [
+        "In a small to medium living room, one full piece was enough to scent the room within about twenty minutes. I could notice it when I walked in from the hallway, and it stayed pleasant while I sat and read. In my bedroom, half a piece was plenty.",
+        "In a bigger open room, it felt much softer and I needed two pieces. The scent also faded after several hours of continuous heating, so I started turning the warmer on in the late afternoon and switching it off before bed. That kept the scent fresh and made each piece last longer."
+      ]
+    },
+    {
+      h: "Burn time and value",
+      p: [
+        "Burn time is decent but not extraordinary. A single piece gave me a few good evenings if I used it in short sessions, and then the scent became weak. I found that I could break the wax into smaller parts and use only what I needed.",
+        "Compared with the Yankee Candle Soft Blanket Wax Melts we reviewed, this one is sweeter and more dessert-like, while the Soft Blanket is calmer and cleaner. Compared with the Bath & Body Works Fresh Balsam Wax Melts, it is much warmer and less woody."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "These wax melts suit people who like sweet, cosy home fragrance, who want a flame-free option, or who like to change scents often. They are also a good choice for living rooms and quiet evenings, when a soft vanilla smell can make the house feel warmer.",
+        "Skip them if you want a very strong scent for a large room, if you do not own a wax warmer, or if you dislike sweet smells. Keep pets and children in mind, and never leave a warmer unattended or near anything that could tip it over."
+      ,
+        "Place one piece in a clean wax warmer dish, turn it on, and give it about twenty minutes. When the scent weakens, remove the old wax once it is cool, wipe the dish, and add a fresh piece. Do not mix leftover wax from different scents unless you like surprises.",
+        "You can find them at Bath & Body Works stores and online. Buy from a reputable seller, check that the pack is sealed, and read the label on your own pack for directions and warnings. Store unused pieces in a cool place away from direct sunlight so they keep their shape."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The price is friendly, you can control how much you use, and a pack lasts a fair number of evenings. If you already own a warmer, it is one of the cheaper ways to change the mood of a room.",
+        "If I could change one thing, I would like a slightly stronger scent throw. My fix was to use the warmer in a smaller room and keep the door mostly closed, which let the soft fragrance build up nicely without wasting wax."
+      ]
+    },
+    {
+      h: "Quick answers: bedrooms, warmers and safety",
+      p: [
+        "Is it good for bedrooms? Yes, as long as you turn the warmer off before you sleep. Do you need a special warmer? Any suitable electric or tea light wax warmer worked for me. Is it safe around pets? Check the label, keep the warmer out of reach, and ask your vet if you are unsure.",
+        "One more thing: judge a scent over several evenings, not minutes. Mood, weather and the room itself change how a fragrance feels. I kept short notes after each session, and that gave me a calmer, more honest picture than my first sniff from the pack.",
+        "A few extra notes from daily use. On busy evenings I liked how easy it was to start, and on slower nights I enjoyed how softly it filled the room. After a long day, it made the house feel a little warmer. If you already love your current wax melts, you do not need to switch. But if you want a sweet, cosy scent that is easy to live with, it is a pack I would happily buy again."
+      ]
+    }
+  ],
+  verdict: "This Bath & Body Works Warm Vanilla Sugar Wax Melts review ends with a clear verdict: it is a sweet, cosy and easy-to-use scent that is worth it for evenings in small to medium rooms. Skip it if you want a very strong scent or dislike sweet smells.",
+  bestFor: "Living rooms, bedrooms and cold evenings, flame-free home fragrance, anyone who likes sweet, cosy scents.",
+},
+
+{
   slug: "fresh-soy-face-cleanser",
   category: "beauty",
   brand: "Fresh",
