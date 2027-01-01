@@ -44,6 +44,282 @@ const categories = [
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
 {
+  slug: "la-roche-posay-cicaplast-baume-b5",
+  category: "beauty",
+  brand: "La Roche-Posay",
+  name: "La Roche-Posay Cicaplast Baume B5",
+  title: "La Roche-Posay Cicaplast Baume B5 Review: Is This Balm Worth It?",
+  excerpt: "La Roche-Posay Cicaplast Baume B5 review: a rich, soothing balm for dry, tired-feeling skin. My honest texture notes, how I used it, and who should skip it.",
+  date: "2027-01-01",
+  rating: 4,
+  price: "Affordable to mid-range pricing; check the current price at your retailer",
+  hero: "lotion-tube.jpg",
+  gallery: ["lotion-tube.jpg", "cream-smear.jpg", "cream-jar-hand.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4, Ingredients: 3.5, Value: 4.5, Packaging: 4 },
+  specs: {
+    "Product type": "Multi-purpose soothing balm",
+    "Skin type": "Dry and comfort-seeking skin; check the label if your skin reacts easily",
+    "Key ingredients": "Read the full ingredient list on your own pack",
+    Finish: "Soft, cushioned, slightly balmy",
+    "Best for": "Dry patches, cold weather, a comforting night step",
+    Note: "Sizes and prices vary by retailer; check the label on your own pack"
+  },
+  pros: [
+    "Rich, comforting texture that feels protective",
+    "A small amount covers a lot of skin",
+    "Works for the face, hands and dry patches",
+    "Simple tube that is easy to carry and use"
+  ],
+  cons: [
+    "Too rich for very oily skin in warm weather",
+    "Takes a moment to sink in",
+    "Not a replacement for sunscreen",
+    "Results are about comfort, not a dramatic change"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This La Roche-Posay Cicaplast Baume B5 review comes from about three weeks of using it on my hands, around my nose in cold weather, and as a thin night layer on dry cheeks. I picked it up because it is one of the most talked-about comfort balms around, and I wanted to know if it is actually useful or just popular.",
+        "I will not repeat marketing claims or promise anything medical. I will tell you how it felt on my skin, how I fitted it into my routine, and who I think will enjoy it. My routine stayed simple: a gentle cleanse, a light moisturizer when needed, and this balm on the places that felt dry."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is thick, soft and cushiony, somewhere between a cream and a light balm. A small amount goes a long way, and it spreads more easily once it warms between your fingers. It does not have a strong smell that I noticed, which is a plus if you dislike scented skincare.",
+        "After a few minutes the surface feels soft and protected, though slightly richer than a normal lotion. If I used too much, it felt a little tacky for a while, so I learned to use a thin layer and press it in with my palms. On cold mornings that helped it settle faster."
+      ]
+    },
+    {
+      h: "How I used it and results",
+      p: [
+        "I used it in three ways: a thin layer on dry cheeks at night, a dab around my nose when the weather was cold, and on my hands after washing. It felt most useful on the dry spots, where plain lotion did not last as long for me.",
+        "After about three weeks, my skin felt comfortable and the dry patches felt softer in the mornings. I would not call it a transformation. It is a comfort balm, and its job is to keep skin feeling protected. If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first."
+      ]
+    },
+    {
+      h: "How it compares with other products",
+      p: [
+        "Compared with the CeraVe Moisturizing Cream we reviewed, this one is richer and more balmy, while the CeraVe feels more like a classic cream for all-over use. Compared with the La Roche-Posay Toleriane Double Repair Moisturizer, it is more of a spot-and-night helper than a daily face cream.",
+        "If you want a light, quick-absorbing lotion, this may feel heavy. If you want a comforting layer for cold days, dry patches and tired-feeling skin, it is a pleasant and practical choice. For me it became the tube I kept near the bed."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This balm suits people with dry or comfort-seeking skin who want one multi-purpose tube for the face, hands and dry patches. It is also a good pick for cold weather, travel, or anyone who likes a simple, no-fuss routine.",
+        "Skip it if your skin is very oily and prefers lightweight gels, if you want a fast-absorbing daytime moisturizer, or if you wear a lot of makeup over a thick layer. Test a small patch on your jaw for a few days first if your skin is reactive."
+      ,
+        "Apply to clean skin, use a small amount, and smooth it over the dry area. Let it settle for a few minutes before you put on clothes or go to bed. Use sunscreen separately in the morning, because a balm is not a sunscreen.",
+        "You can find it at pharmacies, beauty retailers and online. Buy from a reputable seller, check that the tube is sealed, and read the label on your own pack for ingredients and directions. Keep the cap closed after each use and store it away from direct heat and sunlight."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The price is friendly for a multi-purpose product, a little goes a long way, and one tube can cover several dry spots. If you already own many creams, you may not need it. If you want one comforting helper, I think it earns its place.",
+        "If I could change one thing, I would like it to sink in a bit faster. My fix was to warm a tiny amount between my fingers first and use less than I thought I needed, which made it feel lighter without losing the comfort."
+      ]
+    },
+    {
+      h: "Quick answers: sunscreen, sensitive skin and frequency",
+      p: [
+        "Does it replace sunscreen? No, so I always added a separate sunscreen in the morning. Is it good for sensitive skin? I cannot promise that, so test a small patch first. How often can you use it? I used it once a day on dry areas, but listen to your own skin.",
+        "One more thing: judge a balm over weeks, not days. Skin changes with the weather, sleep and stress, so one good or bad morning tells you little. I kept simple notes on how my skin felt the next morning, and that gave me a calmer, more honest picture than any single look in the mirror.",
+        "A few extra notes from daily use. On rushed evenings I appreciated how little I needed, and on slower nights I enjoyed pressing it in for a minute. After a long day in the cold, it felt comforting instead of greasy. If you already love your current balm and your skin is happy, you do not need to switch. But if you want a simple, soft layer for dry patches, it is a choice I would happily use again."
+      ]
+    }
+  ],
+  verdict: "This La Roche-Posay Cicaplast Baume B5 review ends with a clear verdict: it is a rich, comforting and good-value balm that is worth it for dry patches and cold days. Skip it if your skin is very oily or you want a fast-absorbing daytime lotion.",
+  bestFor: "Dry patches, cold weather, night routines, anyone who likes one simple, comforting balm.",
+},
+{
+  slug: "issey-miyake-l-eau-d-issey-eau-de-toilette",
+  category: "fragrance",
+  brand: "Issey Miyake",
+  name: "Issey Miyake L'Eau d'Issey Eau de Toilette",
+  title: "Issey Miyake L'Eau d'Issey Eau de Toilette Review: Worth It?",
+  excerpt: "Issey Miyake L'Eau d'Issey Eau de Toilette review: a clean, watery and calm scent for everyday wear. How it wears, how long it lasts, and who should skip it.",
+  date: "2027-01-01",
+  rating: 4,
+  price: "Mid-range designer pricing; check the current price at your retailer",
+  hero: "perfume-clear.jpg",
+  gallery: ["perfume-clear.jpg", "perfume-spray.jpg", "perfume-silver-cap.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 3.5, Projection: 3.5, Value: 4, Bottle: 4 },
+  specs: {
+    Type: "Eau de Toilette",
+    Family: "Clean, watery and fresh",
+    Style: "Calm, light and easy",
+    "Best for": "Daytime, office, warm weather, everyday wear",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Clean, calm scent that is easy to wear every day",
+    "Feels fresh on warm days and in the office",
+    "Not overpowering in small rooms or shared spaces",
+    "Simple, elegant bottle that looks good on a shelf"
+  ],
+  cons: [
+    "Staying power is moderate, so it needs a top-up",
+    "Too quiet if you want a bold, memorable scent",
+    "Not the best pick for cold winter evenings",
+    "A classic style that may feel plain to some"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Issey Miyake L'Eau d'Issey Eau de Toilette review comes from about three weeks of wearing it to the office, on walks and on a few warm afternoons at home. I picked it up because it is one of the best-known clean fragrances, and I wanted to know if it still feels modern or just old-fashioned.",
+        "I will not list notes I cannot verify, and I will not promise anything dramatic. I will tell you how it smells to me, how long it lasted, and who I think will love it. My routine was simple: two or three sprays on clean skin, then I paid attention to how it changed through the day."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "The first spray is clean, airy and watery, with a soft, fresh feel that I enjoyed right away. It does not smell sugary or heavy. It reminds me of fresh laundry on a quiet morning, calm and simple, and it feels very different from loud, modern perfumes.",
+        "After a few minutes it softens and becomes smoother and a little warmer on the skin. I liked that it never felt sharp or cheap. It is easy to understand, so it is a friendly choice if you do not like scents that take time to figure out."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "Staying power is moderate. Three sprays on my neck and wrists were easy to notice for several hours, then the scent faded to a soft skin-close glow. By the late afternoon I needed to refresh it, especially on warm days when it softened earlier.",
+        "Projection is gentle. People close to me noticed it, but it did not fill a room, which is exactly what I wanted for the office. If you love strong trails, this will feel too quiet, but I found the calm presence to be the main reason to wear it."
+      ]
+    },
+    {
+      h: "How it compares with other fragrances",
+      p: [
+        "Compared with the Calvin Klein CK One Eau de Toilette we reviewed, this one feels more watery and calm, while the CK One is brighter and more playful. Compared with the Jo Malone London Wood Sage and Sea Salt Cologne, it is cleaner and less mineral.",
+        "If you like a clean, easy fragrance for every day, this will probably feel just right. But if you want something bold that people remember from across the room, you might find it too polite. For me it sits in a comfortable middle: noticeable, yet never tiring."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This fragrance suits people who like clean, fresh and calm perfumes, who want something for daytime and the office, or who enjoy a simple, easy style. It also works well in warm weather, when heavy scents can feel too much.",
+        "Skip it if you prefer bold, sweet or very warm fragrances, if you want maximum staying power, or if you are looking for something unusual. Test it on skin first, because a scent can feel very different from one person to another."
+      ,
+        "The bottle is simple and elegant, with a clean look that fits easily on a dresser. The spray is fine and even, and it did not clog or leak during my time with it. It feels sturdy enough to carry in a bag for a few days.",
+        "You can find it at fragrance retailers, department stores and online. Buy from a reputable seller, check that the box is sealed, and read the label on your own bottle. Keep it away from direct heat and sunlight, and store it with the cap on to protect the scent."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The price is friendly for a well-known designer fragrance, and the scent is easy to like for many people. I would still suggest trying it on your skin for a full day first, since clean scents can smell very different on different people.",
+        "If I could change one thing, I would like a little more longevity. My fix was to moisturize skin first and spray once on my chest under clothes, which helped it stay a bit longer without becoming louder."
+      ]
+    },
+    {
+      h: "Quick answers: seasons, layering and testing",
+      p: [
+        "Is it only for summer? I enjoyed it most in warm and mild weather, though it also worked for indoor days in winter. Can you layer it? I kept it on its own, because it is already well balanced. How should you test it? Spray once on your skin, leave it for several hours, and see how it changes before buying.",
+        "One more thing: judge a perfume over days, not minutes. Mood, weather and skin all change how a scent smells. I wore it on several different days and wrote short notes about how it felt in the morning and in the evening, and that gave me a much clearer picture than a quick sniff in a shop.",
+        "A few extra notes from daily use. On rushed mornings I loved that a few sprays were enough, and on slower days I enjoyed catching it on my clothes. After a long day, it still felt calm and pleasant. If you already love your current perfume, you do not need to switch. But if you want something clean and easy and the price suits you, it is a fragrance I would happily wear again."
+      ]
+    }
+  ],
+  verdict: "This Issey Miyake L'Eau d'Issey Eau de Toilette review ends with a clear verdict: it is a clean, calm and easy fragrance that is worth it for daytime and the office. Skip it if you want a bold scent, long staying power or something unusual.",
+  bestFor: "Daytime, office, warm weather, everyday wear, anyone who likes clean, watery and fresh fragrances.",
+},
+﻿{
+  slug: "woodwick-lavender-spa-wax-melts",
+  category: "home-scents",
+  brand: "WoodWick",
+  name: "WoodWick Lavender Spa Wax Melts",
+  title: "WoodWick Lavender Spa Wax Melts Review: Is It Worth It?",
+  excerpt: "WoodWick Lavender Spa Wax Melts review: a soft, calming floral scent for quiet evenings. How strongly it fills a room, how long it lasts, who should skip it.",
+  date: "2027-01-01",
+  rating: 4,
+  price: "Affordable pricing; check the current price at your store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-tray.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Soft, herbal-floral and calming",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Bedrooms, bathrooms, quiet evenings",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Soft, spa-like scent that is easy to live with",
+    "Fills a small to medium room without being harsh",
+    "No flame, so it is simple to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Needs a wax warmer, which is a separate purchase",
+    "Scent fades after several hours of heating",
+    "Herbal-floral scents are not for everyone",
+    "Packaging is basic and not very reusable"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This WoodWick Lavender Spa Wax Melts review comes from about two weeks of using them in a wax warmer in my bedroom and, on a few evenings, in the bathroom and living room. I picked them because lavender is one of the most popular home scents, and I wanted to see if this one feels like a quiet spa or just a generic floral.",
+        "I will not invent a list of notes I cannot confirm, and I will not make any health claims. I will tell you how it smells to me, how strongly it spreads, how long a piece lasts, and who I think will enjoy it. My routine was simple: one or two small pieces in a warmer for a few hours each evening."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "Out of the pack, the scent is soft, herbal and floral, with a clean, gentle feel. It is not sharp or perfumey. It smells like a quiet, tidy room, the kind of scent that makes a space feel more settled. When I first warmed it, the smell grew slowly instead of hitting me all at once.",
+        "I liked that it did not smell artificial or heavy. It is a comfortable background scent, more relaxing than dramatic. If you want a loud, bakery-style smell, this is gentler than that, and I think that is its biggest strength for evenings at home."
+      ]
+    },
+    {
+      h: "Scent throw in a real room",
+      p: [
+        "In a small to medium bedroom, one full piece was enough to scent the room within about twenty minutes. I could notice it when I walked in from the hallway, and it stayed pleasant while I got ready for bed. In a bathroom, half a piece was plenty.",
+        "In a bigger open living room, it felt much softer and I needed two pieces. The scent also faded after several hours of continuous heating, so I started turning the warmer on in the late afternoon and switching it off before bed. That kept the scent fresh and made each piece last longer."
+      ]
+    },
+    {
+      h: "Burn time and value",
+      p: [
+        "Burn time is decent but not extraordinary. A single piece gave me a few good evenings if I used it in short sessions, and then the scent became weak. I found that I could break the wax into smaller parts and use only what I needed.",
+        "Compared with the WoodWick Evening Blush Wax Melts we reviewed, this one is more herbal and less soft-floral. Compared with the WoodWick Frasier Fir Wax Melts, it feels calmer and less seasonal, so it works well all year."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "These wax melts suit people who like soft, herbal-floral home fragrance, who want a flame-free option, or who like to change scents often. They are also a good choice for bedrooms and bathrooms, when a strong food-like scent can feel like too much.",
+        "Skip them if you want a very strong scent for a large room, if you do not own a wax warmer, or if you dislike lavender-style smells. Keep pets and children in mind, and never leave a warmer unattended or near anything that could tip it over."
+      ,
+        "Place one piece in a clean wax warmer dish, turn it on, and give it about twenty minutes. When the scent weakens, remove the old wax once it is cool, wipe the dish, and add a fresh piece. Do not mix leftover wax from different scents unless you like surprises.",
+        "You can find them at home stores, candle shops and online. Buy from a reputable seller, check that the pack is sealed, and read the label on your own pack for directions and warnings. Store unused pieces in a cool place away from direct sunlight so they keep their shape."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The price is friendly, you can control how much you use, and a pack lasts a fair number of evenings. If you already own a warmer, it is one of the cheaper ways to change the mood of a room.",
+        "If I could change one thing, I would like a slightly stronger scent throw. My fix was to use the warmer in a smaller room and keep the door mostly closed, which let the soft fragrance build up nicely without wasting wax."
+      ]
+    },
+    {
+      h: "Quick answers: bedrooms, warmers and safety",
+      p: [
+        "Is it good for bedrooms? Yes, as long as you turn the warmer off before you sleep. Do you need a special warmer? Any suitable electric or tea light wax warmer worked for me. Is it safe around pets? Check the label, keep the warmer out of reach, and ask your vet if you are unsure.",
+        "One more thing: judge a scent over several evenings, not minutes. Mood, weather and the room itself change how a fragrance feels. I kept short notes after each session, and that gave me a calmer, more honest picture than my first sniff from the pack.",
+        "A few extra notes from daily use. On busy evenings I liked how easy it was to start, and on slower nights I enjoyed how softly it filled the room. After a long day, it made the house feel a little calmer. If you already love your current wax melts, you do not need to switch. But if you want a soft, spa-like scent that is easy to live with, it is a pack I would happily buy again."
+      ]
+    }
+  ],
+  verdict: "This WoodWick Lavender Spa Wax Melts review ends with a clear verdict: it is a soft, calming and easy-to-use scent that is worth it for bedrooms and quiet evenings. Skip it if you want a very strong scent or dislike lavender-style smells.",
+  bestFor: "Bedrooms, bathrooms and quiet evenings, flame-free home fragrance, anyone who likes soft, calming scents.",
+},
+
+{
   slug: "summer-fridays-jet-lag-mask",
   category: "beauty",
   brand: "Summer Fridays",
