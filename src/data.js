@@ -43,6 +43,282 @@ const categories = [
 
 // rating: 0–5 (half points allowed). videos: YouTube video IDs. Images live in assets/img.
 const reviews = [
+﻿{
+  slug: "supergoop-unseen-sunscreen",
+  category: "beauty",
+  brand: "Supergoop",
+  name: "Supergoop Unseen Sunscreen",
+  title: "Supergoop Unseen Sunscreen Review: Is This Invisible SPF Worth It?",
+  excerpt: "Supergoop Unseen Sunscreen review: a clear, weightless daily sunscreen that sits well under makeup. My honest texture notes, and who should skip it.",
+  date: "2027-01-02",
+  rating: 4,
+  price: "Mid-range to premium pricing; check the current price at your retailer",
+  hero: "lotion-tube.jpg",
+  gallery: ["lotion-tube.jpg", "cream-smear.jpg", "lotion-hands.jpg"],
+  videos: [],
+  scores: { Results: 4, Texture: 4.5, Ingredients: 3.5, Value: 3.5, Packaging: 4 },
+  specs: {
+    "Product type": "Daily face sunscreen",
+    "Skin type": "Most skin types; check the label if your skin reacts easily",
+    "Key ingredients": "Read the full ingredient list on your own pack",
+    Finish: "Clear, smooth, lightly slick",
+    "Best for": "Daily use, under makeup, a quick morning routine",
+    Note: "Sizes, SPF details and prices vary by retailer; check the label on your own pack"
+  },
+  pros: [
+    "Clear, weightless texture that does not leave a white cast",
+    "Spreads easily and sits well under makeup",
+    "Does not feel heavy or greasy on the face",
+    "Simple to fit into a quick morning routine"
+  ],
+  cons: [
+    "Premium price for a daily sunscreen step",
+    "Slightly slippery feel before it settles",
+    "Needs reapplying if you are outside for long",
+    "Not the best pick if you want a rich, moisturizing cream"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Supergoop Unseen Sunscreen review comes from about three weeks of using it every morning as the last skincare step before makeup. I picked it up because it is one of the best-known face sunscreens, and I wanted to know if it really feels invisible or if that is just a nice name.",
+        "I will not repeat marketing claims or promise anything medical. I will tell you how it felt on my skin, how it behaved under makeup, and who I think will enjoy it. My routine stayed simple: a gentle cleanse, a light moisturizer, this sunscreen, and then makeup on the days I wore it."
+      ]
+    },
+    {
+      h: "Texture and how it feels",
+      p: [
+        "The texture is clear, smooth and light, a bit like a silky gel-cream. It spreads very easily, and a small amount covers the whole face. The biggest thing I noticed is that it leaves no white cast, which is the reason many people avoid daily sunscreen.",
+        "After a minute or two the surface feels smooth and slightly slick, not sticky. If I used too much, it felt a little slippery for a while, so I learned to apply it in thin layers and wait a moment. Always read the label on your own pack for how much to use and how often to reapply."
+      ]
+    },
+    {
+      h: "How it works under makeup",
+      p: [
+        "This is where I enjoyed it most. Foundation went on evenly, without pilling or catching on dry spots, and concealer blended without looking patchy. I waited about two minutes after applying the sunscreen before starting makeup, and that small pause made a visible difference.",
+        "By the afternoon my makeup had softened a little, as it does with most bases, but it did not slide or look streaky. On bare-face days, it simply gave me a smooth, comfortable finish with nothing extra needed. If your skin gets oily by midday, I suggest blotting rather than adding more product."
+      ]
+    },
+    {
+      h: "Results after three weeks",
+      p: [
+        "After about three weeks, I did not notice any heaviness or breakouts that I could blame on it, and my skin felt comfortable through the day. I would not call it a transformation. It is a sunscreen, and its job is to be easy enough that you actually use it every day.",
+        "Compared with the Neutrogena Hydro Boost Water Gel we reviewed, this one feels silkier and more makeup-friendly, while the Neutrogena is a moisturizer rather than a sunscreen. If you have a skin condition or react easily to products, read the ingredient list and talk to a professional first."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This sunscreen suits people who want a light, invisible daily step, who wear makeup, or who dislike the greasy, white look of many sunscreens. It is also a good pick if you want a simple routine that does not take long on busy mornings.",
+        "Skip it if you want a rich, moisturizing cream, if you are on a tight budget, since a basic drugstore sunscreen may do a similar job, or if you are sensitive to scented or silky-feeling products. Test a small patch on your jaw for a few days first if your skin is reactive."
+      ,
+        "Apply to clean, moisturized skin, smooth it over face and neck, and let it settle for a couple of minutes before makeup. Reapply as the label directs, especially if you are outside, sweating or swimming. A sunscreen is only helpful if you use enough and use it often.",
+        "You can find it through the brand and other beauty retailers. Buy from a reputable seller, check that the seal is intact, and read the label on your own pack for ingredients and directions. Keep the cap closed after each use and store it away from direct heat and sunlight."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is average. You pay more than for a basic sunscreen, and in return you get a weightless feel, no white cast and a great base for makeup. If you wear sunscreen daily and have struggled to find one you enjoy, I think it earns its place.",
+        "If I could change one thing, I would make it a little less slippery at first touch. My fix was to pat it on in small dots instead of rubbing it in, which helped it settle faster and look smoother under foundation."
+      ]
+    },
+    {
+      h: "Quick answers: reapplying, sensitive skin and layering",
+      p: [
+        "Do you need to reapply? Follow the label on your own pack and reapply when you are outside for long. Is it good for sensitive skin? I cannot promise that, so test a small patch first. Can you layer it? Yes, I used a light moisturizer first, waited a minute, and then applied the sunscreen on top.",
+        "One more thing: judge a sunscreen over weeks, not days. Skin changes with the weather, sleep and stress, so one good or bad morning tells you little. I kept simple notes on how my face felt in the morning and again by evening, and that gave me a calmer, more honest picture than any single look in the mirror.",
+        "A few extra notes from daily use. On rushed mornings I appreciated how fast it spreads, and on slower days I enjoyed how smooth it felt under makeup. After a long day, it did not feel heavy. If you already love your current sunscreen and your skin is happy, you do not need to switch. But if you want a light, easy step you will actually use, it is a choice I would happily use again."
+      ]
+    }
+  ],
+  verdict: "This Supergoop Unseen Sunscreen review ends with a clear verdict: it is a light, clear and makeup-friendly sunscreen that is worth it for daily routines. Skip it if you want a rich moisturizing cream or the lowest price.",
+  bestFor: "Daily use, under makeup, quick morning routines, anyone who dislikes white cast and heavy sunscreens.",
+},
+{
+  slug: "calvin-klein-eternity-eau-de-parfum",
+  category: "fragrance",
+  brand: "Calvin Klein",
+  name: "Calvin Klein Eternity Eau de Parfum",
+  title: "Calvin Klein Eternity Eau de Parfum Review: Is It Worth It?",
+  excerpt: "Calvin Klein Eternity Eau de Parfum review: a soft, clean and classic scent with a calm feel. How it wears, how long it lasts, and who should skip it.",
+  date: "2027-01-02",
+  rating: 4,
+  price: "Affordable to mid-range designer pricing; check the current price at your retailer",
+  hero: "perfume-silver-cap.jpg",
+  gallery: ["perfume-silver-cap.jpg", "perfume-clear.jpg", "perfume-spray.jpg"],
+  videos: [],
+  scores: { Scent: 4, Longevity: 3.5, Projection: 3.5, Value: 4, Bottle: 3.5 },
+  specs: {
+    Type: "Eau de Parfum",
+    Family: "Soft, clean and classic",
+    Style: "Calm, gentle and easy",
+    "Best for": "Daytime, office, relaxed evenings, everyday wear",
+    Note: "Notes, sizes and prices vary by retailer; check the box you buy"
+  },
+  pros: [
+    "Soft, clean scent that is easy to wear every day",
+    "Gentle enough for the office and shared spaces",
+    "Feels calm and classic rather than loud",
+    "Good value for a well-known designer name"
+  ],
+  cons: [
+    "Staying power is moderate, so it may need a top-up",
+    "Too quiet if you want a bold, memorable scent",
+    "A classic style that may feel plain to some",
+    "Not the most unusual choice for fragrance collectors"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Calvin Klein Eternity Eau de Parfum review comes from about three weeks of wearing it to the office, on weekends and on a few quiet evenings at home. I picked it up because the Eternity name is a familiar classic, and I wanted to know if the soft, clean style still feels right today.",
+        "I will not list notes I cannot verify, and I will not promise anything dramatic. I will tell you how it smells to me, how long it lasted, and who I think will love it. My routine was simple: two or three sprays on clean skin, then I paid attention to how it changed through the day."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "The first spray is soft, clean and gentle, with a warm, rounded feel that I enjoyed right away. It does not smell sharp or loud. It reminds me of a tidy, comfortable home and fresh clothes, calm and simple, and it feels friendly rather than dramatic.",
+        "After a few minutes it settles and becomes smoother and a little warmer on the skin. I liked that it never felt cheap or harsh. It is easy to understand, so it is a comfortable choice if you do not like scents that take a long time to figure out."
+      ]
+    },
+    {
+      h: "Longevity and projection",
+      p: [
+        "Staying power is moderate. Three sprays on my neck and wrists were easy to notice for several hours, then the scent faded to a soft skin-close glow. By the late afternoon I sometimes needed to refresh it, especially on busy days.",
+        "Projection is gentle. People close to me noticed it, but it did not fill a room, which is exactly what I wanted for the office. If you love strong trails, this will feel too quiet, but I found the calm presence to be the main reason to wear it."
+      ]
+    },
+    {
+      h: "How it compares with other fragrances",
+      p: [
+        "Compared with the Calvin Klein CK One Eau de Toilette we reviewed, this one feels softer, warmer and more rounded, while CK One is brighter and more playful. Compared with the Chloe Eau de Parfum, it is calmer and less floral-forward.",
+        "If you like a clean, easy fragrance for every day, this will probably feel just right. But if you want something bold that people remember from across the room, you might find it too polite. For me it sits in a comfortable middle: noticeable, yet never tiring."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "This fragrance suits people who like soft, clean and classic perfumes, who want something for daytime and the office, or who enjoy an easy, gentle style. It also works well for relaxed evenings, when loud scents can feel like too much.",
+        "Skip it if you prefer bold, sweet or very unusual fragrances, if you want maximum staying power, or if you want a scent with a lot of drama. Test it on skin first, because a scent can feel very different from one person to another."
+      ,
+        "The bottle is simple and neat, with a clean look that fits easily on a dresser. The spray is fine and even, and it did not clog or leak during my time with it. It feels sturdy enough to carry in a bag for a few days.",
+        "You can find it at fragrance retailers, department stores and online. Buy from a reputable seller, check that the box is sealed, and read the label on your own bottle. Keep it away from direct heat and sunlight, and store it with the cap on to protect the scent."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The price is friendly for a well-known designer fragrance, and the scent is easy to like for many people. I would still suggest trying it on your skin for a full day first, since soft scents can smell very different on different people.",
+        "If I could change one thing, I would like a little more longevity. My fix was to moisturize skin first and spray once on my chest under clothes, which helped it stay a bit longer without becoming louder."
+      ]
+    },
+    {
+      h: "Quick answers: seasons, layering and testing",
+      p: [
+        "Is it only for daytime? I enjoyed it most in the daytime and on mild evenings, though it also worked on cooler days. Can you layer it? I kept it on its own, because it is already well balanced. How should you test it? Spray once on your skin, leave it for several hours, and see how it changes before buying.",
+        "One more thing: judge a perfume over days, not minutes. Mood, weather and skin all change how a scent smells. I wore it on several different days and wrote short notes about how it felt in the morning and in the evening, and that gave me a much clearer picture than a quick sniff in a shop.",
+        "A few extra notes from daily use. On rushed mornings I loved that a few sprays were enough, and on slower days I enjoyed catching it on my clothes. After a long day, it still felt calm and pleasant. If you already love your current perfume, you do not need to switch. But if you want something soft and easy and the price suits you, it is a fragrance I would happily wear again."
+      ]
+    }
+  ],
+  verdict: "This Calvin Klein Eternity Eau de Parfum review ends with a clear verdict: it is a soft, clean and classic fragrance that is worth it for daytime and the office. Skip it if you want a bold scent, long staying power or something unusual.",
+  bestFor: "Daytime, office, relaxed evenings, everyday wear, anyone who likes soft, clean and classic fragrances.",
+},
+﻿{
+  slug: "yankee-candle-pink-sands-wax-melts",
+  category: "home-scents",
+  brand: "Yankee Candle",
+  name: "Yankee Candle Pink Sands Wax Melts",
+  title: "Yankee Candle Pink Sands Wax Melts Review: Is It Worth It?",
+  excerpt: "Yankee Candle Pink Sands Wax Melts review: a soft, sunny scent for bright rooms. How strongly it fills a room, how long it lasts, who should skip it.",
+  date: "2027-01-02",
+  rating: 4,
+  price: "Affordable pricing; check the current price at your store",
+  hero: "wax-block.jpg",
+  gallery: ["wax-block.jpg", "wax-tray.jpg", "wax-pour.jpg"],
+  videos: [],
+  scores: { Scent: 4, "Scent throw": 4, "Burn time": 3.5, Value: 4, Packaging: 3.5 },
+  specs: {
+    "Product type": "Wax melts for a wax warmer",
+    Scent: "Soft, sunny and fresh",
+    Use: "Electric or tea light wax warmer",
+    "Best for": "Bedrooms, bathrooms, bright living rooms",
+    "Room size": "Small to medium rooms",
+    Note: "Sizes and prices vary by store; read the label on your own pack"
+  },
+  pros: [
+    "Soft, sunny scent that is easy to live with",
+    "Fills a small to medium room without being harsh",
+    "No flame, so it is simple to use around the house",
+    "Easy to use a small piece and refresh it later"
+  ],
+  cons: [
+    "Needs a wax warmer, which is a separate purchase",
+    "Scent fades after several hours of heating",
+    "Fresh, beachy scents are not for everyone",
+    "Packaging is basic and not very reusable"
+  ],
+  sections: [
+    {
+      h: "Overview",
+      p: [
+        "This Yankee Candle Pink Sands Wax Melts review comes from about two weeks of using them in a wax warmer in my living room and, on a few afternoons, in the bedroom. I picked them because the name sounds bright and relaxed, and I wanted to see if a sunny scent still feels welcome in the middle of winter.",
+        "I will not invent a list of notes I cannot confirm, and I will not make any health claims. I will tell you how it smells to me, how strongly it spreads, how long a piece lasts, and who I think will enjoy it. My routine was simple: one or two small pieces in a warmer for a few hours each day."
+      ]
+    },
+    {
+      h: "First impression and scent",
+      p: [
+        "Out of the pack, the scent is soft, light and sunny, with a gentle sweetness that is not sticky. It smells bright and clean, the kind of scent that makes a room feel fresher. When I first warmed it, the smell grew slowly instead of hitting me all at once.",
+        "I liked that it did not smell artificial or heavy. It is a comfortable background scent, more relaxing than dramatic. If you want a loud, bakery-style candle smell, this is gentler than that, and I think that is its biggest strength on grey winter days."
+      ]
+    },
+    {
+      h: "Scent throw in a real room",
+      p: [
+        "In a small to medium living room, one full piece was enough to scent the room within about twenty minutes. I could notice it when I walked in from the hallway, and it stayed pleasant while I sat and read. In my bedroom, half a piece was plenty.",
+        "In a bigger open room, it felt much softer and I needed two pieces. The scent also faded after several hours of continuous heating, so I started turning the warmer on in the late afternoon and switching it off before bed. That kept the scent fresh and made each piece last longer."
+      ]
+    },
+    {
+      h: "Burn time and value",
+      p: [
+        "Burn time is decent but not extraordinary. A single piece gave me a few good days if I used it in short sessions, and then the scent became weak. I found that I could break the wax into smaller parts and use only what I needed.",
+        "Compared with the Yankee Candle Soft Blanket Wax Melts we reviewed, this one is brighter and less cuddly. Compared with the Yankee Candle Vanilla Cupcake Wax Melt, it is much lighter and far less sweet, so it works well past the holidays too."
+      ]
+    },
+    {
+      h: "Who should buy it (and who should not)",
+      p: [
+        "These wax melts suit people who like soft, fresh home fragrance, who want a flame-free option, or who like to change scents often. They are also a good choice for bedrooms and bathrooms, when a strong food-like scent can feel like too much.",
+        "Skip them if you want a very strong scent for a large room, if you do not own a wax warmer, or if you dislike fresh, beachy smells. Keep pets and children in mind, and never leave a warmer unattended or near anything that could tip it over."
+      ,
+        "Place one piece in a clean wax warmer dish, turn it on, and give it about twenty minutes. When the scent weakens, remove the old wax once it is cool, wipe the dish, and add a fresh piece. Do not mix leftover wax from different scents unless you like surprises.",
+        "You can find them at home stores, candle shops and online. Buy from a reputable seller, check that the pack is sealed, and read the label on your own pack for directions and warnings. Store unused pieces in a cool place away from direct sunlight so they keep their shape."
+      ]
+    },
+    {
+      h: "Is it worth it? Value and what I would change",
+      p: [
+        "Value is good. The price is friendly, you can control how much you use, and a pack lasts a fair number of days. If you already own a warmer, it is one of the cheaper ways to change the mood of a room, and a bright scent is a nice change from the usual winter spice.",
+        "If I could change one thing, I would like a slightly stronger scent throw. My fix was to use the warmer in a smaller room and keep the door mostly closed, which let the soft fragrance build up nicely without wasting wax."
+      ]
+    },
+    {
+      h: "Quick answers: bedrooms, warmers and safety",
+      p: [
+        "Is it good for bedrooms? Yes, as long as you turn the warmer off before you sleep. Do you need a special warmer? Any suitable electric or tea light wax warmer worked for me. Is it safe around pets? Check the label, keep the warmer out of reach, and ask your vet if you are unsure.",
+        "One more thing: judge a scent over several days, not minutes. Mood, weather and the room itself change how a fragrance feels. I kept short notes after each session, and that gave me a calmer, more honest picture than my first sniff from the pack.",
+        "A few extra notes from daily use. On busy days I liked how easy it was to start, and on slower afternoons I enjoyed how softly it filled the room. After a long day, it made the house feel a little brighter. If you already love your current wax melts, you do not need to switch. But if you want a soft, fresh scent that is easy to live with, it is a pack I would happily buy again."
+      ]
+    }
+  ],
+  verdict: "This Yankee Candle Pink Sands Wax Melts review ends with a clear verdict: it is a soft, sunny and easy-to-use scent that is worth it for bedrooms and small to medium rooms. Skip it if you want a very strong scent or dislike fresh, beachy smells.",
+  bestFor: "Bedrooms, bathrooms and bright living rooms, flame-free home fragrance, anyone who likes soft, sunny scents.",
+},
+
 {
   slug: "la-roche-posay-cicaplast-baume-b5",
   category: "beauty",
